@@ -8,7 +8,7 @@ wikiUrl: "https://wiki.graphbpms.ir/110"
 breadcrumbs: ["مدیریت سیستم","مدیریت مجوز گراف","غیر فعال کردن مجوز"]
 priority: 3
 isCanonical: true
-updatedAt: "2026-10-25T21:33:55"
+updatedAt: "2026-11-22T14:11:08"
 ---
 
 # غیر فعال کردن مجوز
@@ -21,12 +21,18 @@ updatedAt: "2026-10-25T21:33:55"
 
 برای غیر فعال کردن مجوز خود باید در صفحه اصلی دکمه ابطال مجوز را انتخاب کنید که در تصویر زیر نشان داده شده است .
 
-دکمه ابطال مجوز در صفحه اصلی
+![license20.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A39EC9A0-317D-4FD3-A21E-CE00EA3DB311.png)
+
+*دکمه ابطال مجوز در صفحه اصلی*
 
 در صورت انتخاب گرینه بله مجوز شما باطل می شود و سامانه شما ریستارت می شود
 
-تایید ابطال مجوز
+![license21.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=90F3C632-2F9D-4796-AE2B-6F7058E949BA.png)
+
+*تایید ابطال مجوز*
 
 در این مرحله شما به صفحه سیستم مدیریت مجوزهای گراف منتقل می شوید .
 
-انتقال به صفحه سیستم مدیریت مجوزهای گراف
+![licesne22.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=86BE2C5C-B8C8-4F16-81A3-ECD9C1E2A1DD.png)
+
+*انتقال به صفحه سیستم مدیریت مجوزهای گراف*

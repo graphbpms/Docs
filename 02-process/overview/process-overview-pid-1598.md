@@ -8,7 +8,7 @@ wikiUrl: "https://wiki.graphbpms.ir/1598"
 breadcrumbs: ["مدیریت و مدل‌سازی فرآیندها","شروع کار و مدیریت فرآیندها","نمای کلی مدیریت و مدل‌سازی فرآیندها"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-10-25T21:33:55"
+updatedAt: "2026-11-22T14:11:08"
 ---
 
 # نمای کلی مدیریت و مدل‌سازی فرآیندها
@@ -103,7 +103,7 @@ Event نقطه شروع، انتظار، واکنش به یک رخداد یا پ
 
 ### [استودیو — Sequence Flow و Actionها](PROCESS-03-06-FLOW-ACTIONS.html)
 
-Sequence Flow مسیر حرکت اجرای Process از یک Node به Node بعدی است. هر مسیر می‌تواند یک Action داشته باشد؛ Action انتخاب قابل ارائه به کاربر است و دارای Name، Icon و Color است. عنوان خود Sequence Flow، شناسه آن و Action مرتبط را جدا از هم تنظیم کنید. شناسه‌ای مانند Flow_05s2tc7 برای تشخیص همان اتصال در مدل به کار می‌رود.
+Sequence Flow مسیر حرکت اجرای Process از یک Node به Node بعدی است. هر مسیر می‌تواند یک Action داشته باشد؛ Action انتخاب قابل ارائه به کاربر است و دارای Name، Icon و Color است. عنوان خود Sequence Flow، شناسه آن و Action مرتبط را جدا از هم تنظیم کنید. شناسه‌ای مانند Flow\_05s2tc7 برای تشخیص همان اتصال در مدل به کار می‌رود.
 
 ### [استودیو — Variableها و انتساب داده](PROCESS-03-07-VARIABLES.html)
 

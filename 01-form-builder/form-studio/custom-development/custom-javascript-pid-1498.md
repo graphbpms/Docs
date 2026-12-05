@@ -8,7 +8,7 @@ wikiUrl: "https://wiki.graphbpms.ir/1423"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","توسعه و سفارشی‌سازی","Custom JavaScript و تنظیمات سفارشی"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-18T04:01:35"
+updatedAt: "2026-11-22T14:11:08"
 ---
 
 # Custom JavaScript و تنظیمات سفارشی
@@ -27,41 +27,29 @@ updatedAt: "2026-11-18T04:01:35"
 
 در این آموزش
 
-- [آشنایی با تب تنظیمات سفارشی در استدیو فرم ساز](#custom-settings-tab)
-
-- [مدل ذهنی توسعه Custom JS در GraphBPMS](#mental-model)
-
-- [چرخه اجرای فرم و Hookهای Custom JS](#lifecycle-hooks)
-
-- [معماری viewModel و مسیرهای دسترسی](#viewmodel)
-
-- [رویدادهای Component از مسیر _Instance](#component-events)
-
-- [الگوهای پایه کار با داده و وضعیت فیلدها](#viewmodel-patterns)
-
-- [کار مستقیم با Instance و Componentهای UI](#component-instances)
-
-- [الگوهای اختصاصی فیلدهای پیچیده در فرم ساز GraphBPMS](#complex-fields)
-
-- [absoluteMethodHelper و Integrationهای سمت Client](#absolute-method-helper)
-
-- [کار با Toast، Alert و Confirm](#toast-dialog)
-
-- [برنامه‌نویسی ناهمزمان در JavaScript](#async-js)
-
-- [اسکریپت سمت سرور C#](#server-csharp)
-
-- [پیوست — فایل نمونه کامل Custom JS در استدیو فرم ساز](#studio-custom-js-sample)
-
-- [متدهای نقشه در viewModel: لایه‌ها و عملیات هندسی](#map-layer-methods)
-
-- [متدهای اطلاع‌رسانی در absoluteMethodHelper](#notification-methods)
+-   [آشنایی با تب تنظیمات سفارشی در استدیو فرم ساز](#custom-settings-tab)
+-   [مدل ذهنی توسعه Custom JS در GraphBPMS](#mental-model)
+-   [چرخه اجرای فرم و Hookهای Custom JS](#lifecycle-hooks)
+-   [معماری viewModel و مسیرهای دسترسی](#viewmodel)
+-   [رویدادهای Component از مسیر \_Instance](#component-events)
+-   [الگوهای پایه کار با داده و وضعیت فیلدها](#viewmodel-patterns)
+-   [کار مستقیم با Instance و Componentهای UI](#component-instances)
+-   [الگوهای اختصاصی فیلدهای پیچیده در فرم ساز GraphBPMS](#complex-fields)
+-   [absoluteMethodHelper و Integrationهای سمت Client](#absolute-method-helper)
+-   [کار با Toast، Alert و Confirm](#toast-dialog)
+-   [برنامه‌نویسی ناهمزمان در JavaScript](#async-js)
+-   [اسکریپت سمت سرور C#](#server-csharp)
+-   [پیوست — فایل نمونه کامل Custom JS در استدیو فرم ساز](#studio-custom-js-sample)
+-   [متدهای نقشه در viewModel: لایه‌ها و عملیات هندسی](#map-layer-methods)
+-   [متدهای اطلاع‌رسانی در absoluteMethodHelper](#notification-methods)
 
 ## آشنایی با تب تنظیمات سفارشی در استدیو فرم ساز
 
 تب **تنظیمات سفارشی** در استدیو فرم ساز سه مسیر اصلی برای توسعه رفتار و ظاهر فرم در اختیار شما قرار می‌دهد: اسکریپت سمت سرور C#، اسکریپت سمت کلاینت JavaScript و استایل سفارشی CSS. هر بخش با Switch مربوط فعال می‌شود و از طریق دکمه **IDE** به محیط ویرایش کد همان بخش دسترسی دارید.
 
-سه بخش اصلی تب تنظیمات سفارشی: اسکریپت سمت سرور، Custom JS و Custom CSS.
+![سه بخش تنظیمات سفارشی شامل C#، JavaScript و CSS در استدیو فرم ساز](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BF4EECFE-B884-469E-8B11-1AF97055D55C)
+
+*سه بخش اصلی تب تنظیمات سفارشی: اسکریپت سمت سرور، Custom JS و Custom CSS.*
 
 ### 1) اسکریپت سمت سرور C#
 
@@ -69,7 +57,9 @@ updatedAt: "2026-11-18T04:01:35"
 
 ساختار کلاس، متدهای چرخه اجرا و نمونه‌های این بخش در فصل [اسکریپت سمت سرور C#](#server-csharp) همین مقاله توضیح داده شده است.
 
-محیط ویرایش C# Script در استدیو فرم ساز.
+![محیط IDE اسکریپت سمت سرور C# در استدیو فرم ساز](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D026DE13-031A-4F2D-9174-3EEE710AB54A)
+
+*محیط ویرایش C# Script در استدیو فرم ساز.*
 
 ### 2) اسکریپت سمت کلاینت یا Custom JS
 
@@ -77,7 +67,9 @@ updatedAt: "2026-11-18T04:01:35"
 
 در ادامه، ساختار `viewModel`، داده و وضعیت فیلدها، `_Instance`، Eventها، Hookها، Providerها و Helperهای مورد استفاده در این محیط به‌صورت کامل بررسی می‌شوند.
 
-محیط ویرایش Custom JS در استدیو فرم ساز.
+![محیط IDE مربوط به Custom JavaScript در استدیو فرم ساز](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=100C7D10-640B-4402-B4F1-18B02917D485)
+
+*محیط ویرایش Custom JS در استدیو فرم ساز.*
 
 ### 3) تنظیمات نمایشی یا Custom CSS
 
@@ -85,29 +77,33 @@ updatedAt: "2026-11-18T04:01:35"
 
 با توجه به قابلیت درج Attribute و Class برای المان‌ها و کنترل‌های فرم‌ساز، می‌توانید همان Classها را در Custom CSS هدف قرار دهید و ظاهر کنترل‌ها یا بخش‌های مختلف فرم را تغییر دهید.
 
-محیط ویرایش Custom CSS در استدیو فرم ساز.
+![محیط IDE مربوط به Custom CSS در استدیو فرم ساز](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4EC0F2D4-A2D8-4B57-A57F-D7E80186EA4B)
 
-**نکته:** اگر در فرم از **HTML Block** استفاده کنید، Classها و Styleهای آن نیز از طریق Custom CSS قابل هدف‌گیری هستند. در نتیجه می‌توانید استایل بخش‌های HTML و در صورت نیاز ظاهر کلی فرم را نیز سفارشی کنید.
+*محیط ویرایش Custom CSS در استدیو فرم ساز.*
+
+> [!NOTE]
+> **نکته:** اگر در فرم از **HTML Block** استفاده کنید، Classها و Styleهای آن نیز از طریق Custom CSS قابل هدف‌گیری هستند. در نتیجه می‌توانید استایل بخش‌های HTML و در صورت نیاز ظاهر کلی فرم را نیز سفارشی کنید.
 
 ## مدل ذهنی توسعه Custom JS در GraphBPMS
 
 برای اینکه کدهای سفارشی قابل نگهداری بمانند، بهتر است مسئله را از چهار لایه ببینید: **زمان اجرا**، **داده و وضعیت فرم**، **Component رابط کاربری** و **Integration**. این تفکیک کمک می‌کند برای هر کار از مسیر مناسب استفاده شود و کد به DOM یا Selectorهای شکننده وابسته نشود.
 
-**1. Lifecycle Hook**`onLoad`، `beforeSubmit`، Hookهای Tab/SubForm و...
+**1\. Lifecycle Hook**`onLoad`، `beforeSubmit`، Hookهای Tab/SubForm و...
 
 ←
 
-**2. viewModel**`data()` برای داده، `fields` برای وضعیت، `events` برای رویدادهای GraphBPMS
+**2\. viewModel**`data()` برای داده، `fields` برای وضعیت، `events` برای رویدادهای GraphBPMS
 
 ←
 
-**3. _Instance**فقط وقتی به Option / Method / Event خود Component نیاز دارید
+**3\. \_Instance**فقط وقتی به Option / Method / Event خود Component نیاز دارید
 
 ←
 
-**4. Integration**`absoluteMethodHelper` برای Provider و Helperهای مستندشده
+**4\. Integration**`absoluteMethodHelper` برای Provider و Helperهای مستندشده
 
-**قاعده پیشنهادی:** برای تغییر مقدار داده ابتدا `viewModel.data()` را ترجیح دهید؛ برای Visibility/ReadOnly از مسیرهای GraphBPMS استفاده کنید؛ و فقط برای قابلیت‌های خود Component سراغ `_Instance` بروید.
+> [!NOTE]
+> **قاعده پیشنهادی:** برای تغییر مقدار داده ابتدا `viewModel.data()` را ترجیح دهید؛ برای Visibility/ReadOnly از مسیرهای GraphBPMS استفاده کنید؛ و فقط برای قابلیت‌های خود Component سراغ `_Instance` بروید.
 
 ## چرخه اجرای فرم و Hookهای Custom JS
 
@@ -148,9 +144,7 @@ export const beforeSubmit = function (viewModel) {
 
 این تابع زمانی اجرا می‌شود که کاربر روی دکمه ارسال فرم کلیک کرده، اما داده‌های فرم هنوز به سرور ارسال نشده‌اند.
 
-> 
-
-**نکته مهم:** اگر این تابع مقدار `false` یا Promiseای با مقدار `false` برگرداند، فرم ارسال نمی‌شود.
+> **نکته مهم:** اگر این تابع مقدار `false` یا Promiseای با مقدار `false` برگرداند، فرم ارسال نمی‌شود.
 
 در مثال زیر، قبل از ارسال فرم از کاربر تأیید گرفته می‌شود:
 
@@ -168,7 +162,7 @@ export const beforeSubmit = function(viewModel) {
 }
 ```
 
-نتیجه تأیید قبل از ارسال فرم
+![نتیجه تأیید قبل از ارسال فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6215CF83-7DE2-4127-9639-1C8CF35D852B&download=true)
 
 ### `onSubmitSuccess`
 
@@ -180,9 +174,7 @@ export const onSubmitSuccess = function (viewModel) {
 
 این تابع زمانی اجرا می‌شود که فرم با موفقیت ارسال شده و عملیات اصلی فرم، یعنی ثبت داده در پایگاه داده، انجام شده است. از آن می‌توان برای اجرای رخداد دیگری بعد از Submit، مانند نمایش یک فرم دیگر یا شروع یک فرایند خارجی، استفاده کرد.
 
-> 
-
-**نکته مهم:** اگر این تابع مقدار `false` یا Promiseای با مقدار `false` برگرداند، صفحه Reload نخواهد شد.
+> **نکته مهم:** اگر این تابع مقدار `false` یا Promiseای با مقدار `false` برگرداند، صفحه Reload نخواهد شد.
 
 برای هدایت کاربر به Dashboard یک ثانیه بعد از ثبت موفق فرم:
 
@@ -190,7 +182,7 @@ export const onSubmitSuccess = function (viewModel) {
 export const onSubmitSuccess = function(viewModel) {
     return new Promise(resolve => {
         resolve(false);// جلوگیری از رفرش شدن صفحه
-        
+
         setTimeout(() => {
             location.href = '/Dashboard';// هدایت کاربر به صفحه داشبورد بعد از 1 ثانیه
         }, 1000);
@@ -198,7 +190,7 @@ export const onSubmitSuccess = function(viewModel) {
 }
 ```
 
-نتیجه هدایت کاربر بعد از ثبت موفق فرم
+![نتیجه هدایت کاربر بعد از ثبت موفق فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=430B734A-3782-4AB7-A519-CE6C0DF7F246&download=true)
 
 ### `onSubmitFailed`
 
@@ -212,7 +204,7 @@ export const onSubmitFailed = function (viewModel, error) {
 
 ### رویدادهای SubForm
 
-`beforeSubSubmit`
+#### `beforeSubSubmit`
 
 ```
 export const beforeSubSubmit = function (name, record, viewModel) {
@@ -220,13 +212,12 @@ export const beforeSubSubmit = function (name, record, viewModel) {
 }
 ```
 
-- **`name`**: نام فیلد تودرتو (SubForm).
-
-- **`record`**: رکوردی که کاربر قصد ارسال آن را دارد.
+-   **`name`**: نام فیلد تودرتو (SubForm).
+-   **`record`**: رکوردی که کاربر قصد ارسال آن را دارد.
 
 این تابع زمانی اجرا می‌شود که کاربر قصد ارسال رکورد در سطح SubForm را داشته باشد. اگر مقدار `false` یا Promiseای با مقدار `false` برگردانده شود، فرم ارسال نمی‌شود.
 
-`onSubSubmit`
+#### `onSubSubmit`
 
 ```
 export const onSubSubmit = function (name, record, viewModel) {
@@ -234,13 +225,12 @@ export const onSubSubmit = function (name, record, viewModel) {
 }
 ```
 
-- **`name`**: نام فیلد تودرتو (SubForm).
-
-- **`record`**: رکوردی که کاربر قصد ارسال آن را دارد.
+-   **`name`**: نام فیلد تودرتو (SubForm).
+-   **`record`**: رکوردی که کاربر قصد ارسال آن را دارد.
 
 این تابع زمانی اجرا می‌شود که فرم با موفقیت ارسال شده است؛ یعنی زمانی که عملیات اصلی فرم، ثبت داده در پایگاه داده، انجام شده است. برای مثال می‌توانید بعد از Submit رخداد دیگری اجرا کنید؛ مانند نمایش فرم دیگر یا شروع فرایند خارجی.
 
-`beforeSubDelete`
+#### `beforeSubDelete`
 
 ```
 export const beforeSubDelete = function (name, record, viewModel) {
@@ -250,7 +240,7 @@ export const beforeSubDelete = function (name, record, viewModel) {
 
 این تابع زمانی اجرا می‌شود که کاربر قصد حذف یک رکورد از SubForm را داشته باشد. اگر مقدار `false` یا Promiseای با مقدار `false` برگرداند، رکورد حذف نمی‌شود.
 
-`onSubDelete`
+#### `onSubDelete`
 
 ```
 export const onSubDelete = function (name, record, viewModel) {
@@ -258,13 +248,12 @@ export const onSubDelete = function (name, record, viewModel) {
 }
 ```
 
-- **`name`**: نام فیلد تودرتو (SubForm).
-
-- **`record`**: رکوردی که کاربر قصد ارسال آن را دارد.
+-   **`name`**: نام فیلد تودرتو (SubForm).
+-   **`record`**: رکوردی که کاربر قصد ارسال آن را دارد.
 
 این تابع زمانی اجرا می‌شود که کاربر رکوردی از SubForm را با موفقیت حذف کند.
 
-`onLoadSubForm`
+#### `onLoadSubForm`
 
 ```
 export const onLoadSubForm = function (name, record, viewModel) {
@@ -272,13 +261,12 @@ export const onLoadSubForm = function (name, record, viewModel) {
 }
 ```
 
-- **`name`**: نام فیلد تودرتو (SubForm).
-
-- **`record`**: رکوردی که کاربر قصد ارسال آن را دارد.
+-   **`name`**: نام فیلد تودرتو (SubForm).
+-   **`record`**: رکوردی که کاربر قصد ارسال آن را دارد.
 
 این تابع زمانی اجرا می‌شود که کاربر قصد افزودن رکوردی را در قالب Modal دارد؛ یعنی با باز شدن Modal افزودن رکورد.
 
-`onLoadEditSubForm`
+#### `onLoadEditSubForm`
 
 ```
 export const onLoadEditSubForm = function (name, record, viewModel) {
@@ -286,15 +274,14 @@ export const onLoadEditSubForm = function (name, record, viewModel) {
 }
 ```
 
-- **`name`**: نام فیلد تودرتو (SubForm).
-
-- **`record`**: رکوردی که کاربر قصد ارسال آن را دارد.
+-   **`name`**: نام فیلد تودرتو (SubForm).
+-   **`record`**: رکوردی که کاربر قصد ارسال آن را دارد.
 
 این تابع زمانی اجرا می‌شود که کاربر قصد ویرایش رکوردی را در قالب Modal دارد؛ یعنی با باز شدن Modal ویرایش.
 
 ### رویدادهای Tab
 
-`onTabLoad`
+#### `onTabLoad`
 
 ```
 export const onTabLoad = function (tabPanelName, tabPanelItemName, viewModel) {
@@ -308,15 +295,12 @@ export const onTabLoad = function (tabPanelName, tabPanelItemName, viewModel) {
 
 این Function به‌محض Load شدن یک Tab اجرا می‌شود. اگر فیلدی داخل Tab باشد، تا زمانی که کاربر وارد زبانه مربوطه نشود فیلدهای آن زبانه Load نمی‌شوند. به همین دلیل کدی که برای Instance چنین فیلدی در `onLoad` نوشته شود، پیش از ساخته شدن فیلد می‌تواند با خطا مواجه شود.
 
-> 
-
-**نکته بسیار مهم:** این تابع برای هر زبانه از هر Tab فقط یک بار اجرا می‌شود.
+> **نکته بسیار مهم:** این تابع برای هر زبانه از هر Tab فقط یک بار اجرا می‌شود.
 
 پارامترها:
 
-- **`tabPanelName`**: نام فیلد Tab. اگر چند فیلد Tab در فرم وجود داشته باشد، با این پارامتر می‌توانید کدهای هر Tab را تفکیک کنید.
-
-- **`tabPanelItemName`**: نام زبانه Tab که در فرم‌ساز مشخص شده است.
+-   **`tabPanelName`**: نام فیلد Tab. اگر چند فیلد Tab در فرم وجود داشته باشد، با این پارامتر می‌توانید کدهای هر Tab را تفکیک کنید.
+-   **`tabPanelItemName`**: نام زبانه Tab که در فرم‌ساز مشخص شده است.
 
 مثال: با Load شدن Tab Item دوم، روی فیلد داخلی آن Focus شود:
 
@@ -330,8 +314,9 @@ export const onTabLoad = function (tabPanelName, tabPanelItemName, viewModel) {
 }
 ```
 
-نتیجه اجرای onTabLoad و Focus روی فیلد داخل تب
-`onTabNext`
+![نتیجه اجرای onTabLoad و Focus روی فیلد داخل تب](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D5638AB6-B312-4560-9FD4-0082656F971D&download=true)
+
+#### `onTabNext`
 
 ```
 export const onTabNext = function (tabPanelName, currentTabPanelItemName, targetTabPanelItemName, viewModel) {
@@ -345,11 +330,9 @@ export const onTabNext = function (tabPanelName, currentTabPanelItemName, target
 
 این تابع زمانی اجرا می‌شود که کاربر در فیلد Tab به زبانه بعدی برود.
 
-- **`tabPanelName`**: نام فیلد Tab.
-
-- **`currentTabPanelItemName`**: نام زبانه‌ای که کاربر هم‌اکنون در آن است.
-
-- **`targetTabPanelItemName`**: نام زبانه‌ای که کاربر قصد رفتن به آن را دارد.
+-   **`tabPanelName`**: نام فیلد Tab.
+-   **`currentTabPanelItemName`**: نام زبانه‌ای که کاربر هم‌اکنون در آن است.
+-   **`targetTabPanelItemName`**: نام زبانه‌ای که کاربر قصد رفتن به آن را دارد.
 
 اگر مقدار `false` یا Promiseای با مقدار `false` برگردانده شود، کاربر به Tab بعدی نمی‌رود.
 
@@ -359,19 +342,20 @@ export const onTabNext = function (tabPanelName, currentTabPanelItemName, target
 export const onTabNext = function (tabPanelName, currentTabPanelItemName, targetTabPanelItemName, viewModel) {
     if (tabPanelName === 'TabPanel') {
         if (currentTabPanelItemName === 'TabPanelItem1') {
-            
+
             if(viewModel.data().AcceptRules() !== true) {
                 toast.show('error', 'پذیرش قوانین سامانه اجباری است');
                 return false; // جلوگیری از رفتن به تب بعدی
             }
-            
+
         }
     }
 }
 ```
 
-نتیجه جلوگیری از رفتن به تب بعدی تا زمان پذیرش قوانین
-`onTabPrevious`
+![نتیجه جلوگیری از رفتن به تب بعدی تا زمان پذیرش قوانین](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7C09E5A9-0248-462E-B189-344751A070F6&download=true)
+
+#### `onTabPrevious`
 
 ```
 export const onTabPrevious = function (tabPanelName, currentTabPanelItemName, targetTabPanelItemName, viewModel) {
@@ -385,11 +369,9 @@ export const onTabPrevious = function (tabPanelName, currentTabPanelItemName, ta
 
 این تابع زمانی اجرا می‌شود که کاربر در فیلد Tab به زبانه قبلی برود.
 
-- **`tabPanelName`**: نام فیلد Tab.
-
-- **`currentTabPanelItemName`**: نام زبانه‌ای که کاربر هم‌اکنون در آن است.
-
-- **`targetTabPanelItemName`**: نام زبانه‌ای که کاربر قصد رفتن به آن را دارد.
+-   **`tabPanelName`**: نام فیلد Tab.
+-   **`currentTabPanelItemName`**: نام زبانه‌ای که کاربر هم‌اکنون در آن است.
+-   **`targetTabPanelItemName`**: نام زبانه‌ای که کاربر قصد رفتن به آن را دارد.
 
 اگر مقدار `false` یا Promiseای با مقدار `false` برگردانده شود، کاربر به Tab قبلی نمی‌رود.
 
@@ -442,27 +424,30 @@ export const onButtonFieldClick = function (buttonName, viewModel, record) {
 }
 ```
 
-نتیجه کنترل نام کاربری پیش از اجرای عملیات دکمه
+![نتیجه کنترل نام کاربری پیش از اجرای عملیات دکمه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8C34EDA8-3AF8-4E7B-938D-B7B95CC85A91&download=true)
 
 پارامترها:
 
-- **`buttonName`**: نام فیلد دکمه‌ای که کاربر روی آن کلیک کرده است.
-
-- **`record`**: اگر فیلد دکمه داخل SubForm باشد، با این پارامتر می‌توانید به رکورد مربوطه دسترسی داشته باشید.
+-   **`buttonName`**: نام فیلد دکمه‌ای که کاربر روی آن کلیک کرده است.
+-   **`record`**: اگر فیلد دکمه داخل SubForm باشد، با این پارامتر می‌توانید به رکورد مربوطه دسترسی داشته باشید.
 
 ### Hookهای اکشن لیست رکوردها
 
 پیش از بررسی Hookهای اکشن، محل استفاده آن را در تجربه کاربر نهایی در نظر بگیرید. زمانی که یک فرم برای کاربر نهایی به‌صورت **رونوشت** در دسترس قرار می‌گیرد، کاربر آن فرم را از منوی **لیست فرم‌ها (فرم‌های من)** مشاهده می‌کند.
 
-فرم‌های رونوشت‌شده در بخش «لیست فرم‌ها» در دسترس کاربر نهایی قرار می‌گیرند.
+![منوی لیست فرم‌ها و فرم‌های در دسترس کاربر نهایی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=43323DED-E7AB-4928-A5DA-BEB4F4F2170C)
+
+*فرم‌های رونوشت‌شده در بخش «لیست فرم‌ها» در دسترس کاربر نهایی قرار می‌گیرند.*
 
 اگر فرم دارای جدول باشد، با باز کردن فرم، لیست داده‌های ثبت‌شده آن نمایش داده می‌شود.
 
-لیست داده‌های ثبت‌شده برای یک فرم دارای جدول.
+![نمای لیست داده‌های یک فرم دارای جدول در GraphBPMS](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=876227C1-76D8-4636-8430-4EB9DD2FBEC9)
+
+*لیست داده‌های ثبت‌شده برای یک فرم دارای جدول.*
 
 در حالت پیش‌فرض، اکشن‌های لیست رکوردها شامل **ویرایش** و **حذف** هستند. با Hookهای این بخش می‌توانید برای هر رکورد اکشن‌های جدید بسازید و اکشن‌های موجود مانند ویرایش یا حذف را نیز تغییر دهید.
 
-`onBuildActions`
+#### `onBuildActions`
 
 ```
 export const onBuildActions = function (container, options) {
@@ -489,7 +474,7 @@ export const onBuildActions = function (container, options) {
 
 این Hook هنگام ساخت Actionهای لیست رکوردها فراخوانی می‌شود. `options.component` به Grid جاری و `options.data` به داده رکوردی که Action برای آن ساخته می‌شود دسترسی می‌دهد. در Sample Studio، همچنین می‌توان به Actionهای زیرساختی ویرایش و حذف از طریق `.gi-edit` و `.gi-delete` دسترسی داشت.
 
-`onBeforeDelete`
+#### `onBeforeDelete`
 
 ```
 export const onBeforeDelete = function (container, options) {
@@ -533,33 +518,14 @@ export const onSubmitFailed = function (viewModel, error) {
 
 در Custom JS، `viewModel` نقطه ورود اصلی به فرم است. پیش از رفتن سراغ Instance یا DOM، مشخص کنید به **داده**، **وضعیت فیلد**، **رویداد GraphBPMS** یا **UI Component** نیاز دارید.
 
-نیاز
-مسیر پیشنهادی
-نمونه
-
-خواندن/نوشتن داده فرم
-`viewModel.data()`
-`viewModel.data().UserName()`
-
-Config و وضعیت فیلد
-`viewModel.fields`
-`viewModel.fields.UserNameConfig`
-
-API خود Component
-`..._Instance`
-`viewModel.fields.UserName_Instance.option(...)`
-
-اجرای Button Event
-`viewModel.events`
-`viewModel.events.MyButton()`
-
-داده Modal یک SubForm
-`SubFormName_Record()`
-`viewModel.MySubForm_Record()`
-
-پارامتر ورودی فرم
-`getParam(...)`
-`viewModel.getParam('RecordId')`
+| نیاز | مسیر پیشنهادی | نمونه |
+| --- | --- | --- |
+| خواندن/نوشتن داده فرم | `viewModel.data()` | `viewModel.data().UserName()` |
+| Config و وضعیت فیلد | `viewModel.fields` | `viewModel.fields.UserNameConfig` |
+| API خود Component | `..._Instance` | `viewModel.fields.UserName_Instance.option(...)` |
+| اجرای Button Event | `viewModel.events` | `viewModel.events.MyButton()` |
+| داده Modal یک SubForm | `SubFormName_Record()` | `viewModel.MySubForm_Record()` |
+| پارامتر ورودی فرم | `getParam(...)` | `viewModel.getParam('RecordId')` |
 
 برای استفاده مطمئن‌تر از Custom JS، شناخت `viewModel` مهم است. فرم‌ساز در هسته خود از Knockout.js استفاده می‌کند و مفهوم `viewModel` در اینجا به مفهوم View Model در Knockout.js اشاره دارد.
 
@@ -567,11 +533,9 @@ View Model در Knockout.js یک پل ارتباطی بین بخش نمایش (*
 
 ### View Model چگونه کار می‌کند؟
 
-- **ایجاد View Model:** یک Object جاوااسکریپت شامل Propertyها و Methodهایی که داده‌ها را نمایش می‌دهند.
-
-- **اتصال به HTML:** از طریق ویژگی‌های `data-bind` در عناصر HTML، Propertyها و Methodها به عناصر HTML مرتبط می‌شوند.
-
-- **به‌روزرسانی خودکار:** تغییرات View Model به‌صورت خودکار در عناصر HTML مرتبط منعکس می‌شود. این ویژگی **Two-way data binding** است.
+-   **ایجاد View Model:** یک Object جاوااسکریپت شامل Propertyها و Methodهایی که داده‌ها را نمایش می‌دهند.
+-   **اتصال به HTML:** از طریق ویژگی‌های `data-bind` در عناصر HTML، Propertyها و Methodها به عناصر HTML مرتبط می‌شوند.
+-   **به‌روزرسانی خودکار:** تغییرات View Model به‌صورت خودکار در عناصر HTML مرتبط منعکس می‌شود. این ویژگی **Two-way data binding** است.
 
 در Custom JS نیازی نیست View Model را خودتان بسازید یا آن را به HTML Bind کنید؛ این اتصال از قبل انجام شده است. Functionهای Custom JS پارامتری به نام `viewModel` دریافت می‌کنند و این همان View Modelای است که روی HTML فرم Bind شده است.
 
@@ -581,9 +545,7 @@ View Model در Knockout.js یک پل ارتباطی بین بخش نمایش (*
 
 تابع `getViewModel`، View Model آخرین فرم نمایش‌داده‌شده در صفحه را برمی‌گرداند.
 
-> 
-
-**هشدار:** از `getViewModel` داخل Custom JS استفاده نکنید. هدف این تابع فقط تست فرم در Console مرورگر است. ممکن است استفاده از آن در شرایط اولیه مشکلی نشان ندهد، اما اگر فرم در شرایط خاصی باز شود با مشکل مواجه شود.
+> **هشدار:** از `getViewModel` داخل Custom JS استفاده نکنید. هدف این تابع فقط تست فرم در Console مرورگر است. ممکن است استفاده از آن در شرایط اولیه مشکلی نشان ندهد، اما اگر فرم در شرایط خاصی باز شود با مشکل مواجه شود.
 
 ### Property `data`
 
@@ -597,7 +559,7 @@ View Model در Knockout.js یک پل ارتباطی بین بخش نمایش (*
 viewModel.data().UserFullName()
 ```
 
-Observable چیست؟
+#### Observable چیست؟
 
 Observable در Knockout.js به داده قابلیت اطلاع‌رسانی تغییرات می‌دهد. وقتی یک داده Observable باشد، تغییر آن به بخش‌های مرتبط برنامه اطلاع داده می‌شود؛ همان ویژگی Two-way data binding.
 
@@ -611,23 +573,20 @@ viewModel.data().UserFullName('Mahdi Hamedi')
 
 این الگو فقط مخصوص فیلد متنی نیست و برای فیلدهای دیگر مانند SubForm و فیلد عددی نیز به همین صورت استفاده می‌شود.
 
-کار با data فرم از طریق getViewModel در Console
+![کار با data فرم از طریق getViewModel در Console](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2AD1D232-D88F-44F4-AE8F-171E122D5563&download=true)
 
 ### Property `fields`
 
 برای هر فیلد فرم، مقادیری برای دسترسی به تنظیمات و Instance آن ساخته می‌شود که از طریق `fields` قابل دسترسی هستند:
 
-- **`Config`**: پیکربندی فیلد. فرم‌ساز علاوه بر Knockout.js برای کتابخانه‌های UI از DevExtreme استفاده می‌کند و این مقدار Config فیلد را نگه می‌دارد.
-
-- **`_Instance`**: فیلدهایی که با DevExtreme ساخته می‌شوند یک Object از کلاس Component مربوطه دارند. با `_Instance` می‌توانید مستقیماً به Component دسترسی داشته باشید و مطابق مستندات DevExtreme آن را تغییر دهید.
-
-- **`_Visibility`**: یک Observable با مقدار `true` یا `false` برای کنترل دستی نمایش یا عدم نمایش فیلد. اگر این مقدار را در Custom JS به‌صورت دستی کنترل کنید، قواعد نمایشی فرم‌ساز روی فیلد اثر نخواهند گذاشت.
-
-- **`_ReadOnly`**: یک Observable با مقدار `true` یا `false` برای کنترل دستی فقط‌خواندنی یا قابل‌ویرایش بودن فیلد. اگر این مقدار را در Custom JS به‌صورت دستی کنترل کنید، قواعد نمایشی فرم‌ساز روی فیلد اثر نخواهند گذاشت.
+-   **`Config`**: پیکربندی فیلد. فرم‌ساز علاوه بر Knockout.js برای کتابخانه‌های UI از DevExtreme استفاده می‌کند و این مقدار Config فیلد را نگه می‌دارد.
+-   **`_Instance`**: فیلدهایی که با DevExtreme ساخته می‌شوند یک Object از کلاس Component مربوطه دارند. با `_Instance` می‌توانید مستقیماً به Component دسترسی داشته باشید و مطابق مستندات DevExtreme آن را تغییر دهید.
+-   **`_Visibility`**: یک Observable با مقدار `true` یا `false` برای کنترل دستی نمایش یا عدم نمایش فیلد. اگر این مقدار را در Custom JS به‌صورت دستی کنترل کنید، قواعد نمایشی فرم‌ساز روی فیلد اثر نخواهند گذاشت.
+-   **`_ReadOnly`**: یک Observable با مقدار `true` یا `false` برای کنترل دستی فقط‌خواندنی یا قابل‌ویرایش بودن فیلد. اگر این مقدار را در Custom JS به‌صورت دستی کنترل کنید، قواعد نمایشی فرم‌ساز روی فیلد اثر نخواهند گذاشت.
 
 برای دسترسی، نام فیلد در ابتدای این نام‌ها قرار می‌گیرد.
 
-نمونه مقادیر ساخته‌شده برای فیلد NumberField
+![نمونه مقادیر ساخته‌شده برای فیلد NumberField](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FDDD1FFC-41EF-43A9-B576-682DFE755CBB&download=true)
 
 مثال پنهان کردن `NumberField`:
 
@@ -641,7 +600,7 @@ viewModel.fields.NumberField_Visibility(false);
 viewModel.fields.MySubForm.MyNumberField_Visibility(false);
 ```
 
-نمونه دسترسی به فیلد داخل SubForm
+![نمونه دسترسی به فیلد داخل SubForm](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C475597A-8F12-448A-96C4-D2B9D57D7750&download=true)
 
 ### Property `events`
 
@@ -653,7 +612,7 @@ viewModel.fields.MySubForm.MyNumberField_Visibility(false);
 viewModel.events.MyButtonField();
 ```
 
-اجرای دستی رویداد فیلد دکمه
+![اجرای دستی رویداد فیلد دکمه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=AB388604-452F-4BE8-B8DB-D6211EC88A11&download=true)
 
 اگر دکمه داخل SubForm باشد، باید رکورد SubForm را نیز پاس دهید. برای مثال:
 
@@ -699,13 +658,10 @@ viewModel.MySubForm_Record().MyTextBox('Mahdi Hamedi');// تنظیم مقدار
 
 نوع ماژولی که فرم در آن باز شده است را برمی‌گرداند:
 
-- `anonymous`: فرم در حالت ناشناس باز شده است.
-
-- `process`: فرم در حالت فرآیند باز شده است.
-
-- `task`: فرم در حالت وظیفه موبایلی باز شده است.
-
-- `independent`: فرم در حالت معمولی باز شده است.
+-   `anonymous`: فرم در حالت ناشناس باز شده است.
+-   `process`: فرم در حالت فرآیند باز شده است.
+-   `task`: فرم در حالت وظیفه موبایلی باز شده است.
+-   `independent`: فرم در حالت معمولی باز شده است.
 
 ### Property `formElement`
 
@@ -719,11 +675,9 @@ viewModel.formElement
 
 حالت فرم را برمی‌گرداند:
 
-- `new`: فرم در حالت جدید باز شده است.
-
-- `edit`: فرم در حالت ویرایش باز شده است.
-
-- `view`: فرم در حالت مشاهده، فقط‌خواندنی، باز شده است.
+-   `new`: فرم در حالت جدید باز شده است.
+-   `edit`: فرم در حالت ویرایش باز شده است.
+-   `view`: فرم در حالت مشاهده، فقط‌خواندنی، باز شده است.
 
 ### Property `isAnonymous`
 
@@ -763,7 +717,8 @@ viewModel.resetForm()
 
 وقتی فیلد های فرم ساز با یک Component خارجی مانند DevExtreme پیاده‌سازی شده باشد، `_Instance` مسیر دسترسی به Optionها، Methodها و Eventهای همان Component است. برای Eventها دو الگوی رایج دارید: تنظیم Handler از طریق `option('onEventName', handler)` و Subscribe کردن با `on('eventName', handler)`.
 
-**قاعده مهم:** این Eventها را به همه فیلدها تعمیم ندهید. ابتدا نوع فیلد و Component واقعی آن را مشخص کنید. Date/Time و بعضی فیلدهای اختصاصی فرم ساز GraphBPMS ساختار فراخوانی متفاوت دارند.
+> [!NOTE]
+> **قاعده مهم:** این Eventها را به همه فیلدها تعمیم ندهید. ابتدا نوع فیلد و Component واقعی آن را مشخص کنید. Date/Time و بعضی فیلدهای اختصاصی فرم ساز GraphBPMS ساختار فراخوانی متفاوت دارند.
 
 ### دو روش ثبت Event Handler
 
@@ -785,57 +740,20 @@ instance.on('focusIn', e => {
 
 ### رویدادهای پراستفاده در Editorها
 
-Event / Option
-کاربرد معمول
-داده مهم
-
-`onValueChanged` / `valueChanged`
-بعد از تغییر مقدار Component
-`e.value` و در بسیاری از Editorها `e.previousValue`
-
-`onFocusIn` / `focusIn`
-وقتی Component فوکوس می‌گیرد
-`e.component`، `e.element`، `e.event`
-
-`onFocusOut` / `focusOut`
-وقتی Component فوکوس را از دست می‌دهد
-`e.component`، `e.element`، `e.event`
-
-`onInput` / `input`
-هنگام تغییر ورودی در حالی که Editor در Focus است
-`e.event`
-
-`onKeyUp` / `keyUp`
-بعد از رها شدن کلید
-`e.event`
-
-`onPaste` / `paste`
-هنگام Paste در Editorهای پشتیبانی‌شده
-`e.event`
-
-`onCopy` / `copy`
-هنگام Copy در Editorهای پشتیبانی‌شده
-`e.event`
-
-`onCut` / `cut`
-هنگام Cut در Editorهای پشتیبانی‌شده
-`e.event`
-
-`onOptionChanged` / `optionChanged`
-بعد از تغییر یکی از Optionهای Component
-`e.name`، `e.fullName`، `e.value`
-
-`onChange` / `change`
-در TextBox وقتی مقدار با Keyboard تغییر کرده و کنترل Focus را از دست می‌دهد
-`e.event`
-
-`onEnterKey` / `enterKey`
-فشردن Enter در Editorهای پشتیبانی‌شده
-`e.event`
-
-`onUploadStarted` / `uploadStarted`
-اختصاصی FileUploader؛ شروع Upload
-`e.file`، `e.request`
+| Event / Option | کاربرد معمول | داده مهم |
+| --- | --- | --- |
+| `onValueChanged` / `valueChanged` | بعد از تغییر مقدار Component | `e.value` و در بسیاری از Editorها `e.previousValue` |
+| `onFocusIn` / `focusIn` | وقتی Component فوکوس می‌گیرد | `e.component`، `e.element`، `e.event` |
+| `onFocusOut` / `focusOut` | وقتی Component فوکوس را از دست می‌دهد | `e.component`، `e.element`، `e.event` |
+| `onInput` / `input` | هنگام تغییر ورودی در حالی که Editor در Focus است | `e.event` |
+| `onKeyUp` / `keyUp` | بعد از رها شدن کلید | `e.event` |
+| `onPaste` / `paste` | هنگام Paste در Editorهای پشتیبانی‌شده | `e.event` |
+| `onCopy` / `copy` | هنگام Copy در Editorهای پشتیبانی‌شده | `e.event` |
+| `onCut` / `cut` | هنگام Cut در Editorهای پشتیبانی‌شده | `e.event` |
+| `onOptionChanged` / `optionChanged` | بعد از تغییر یکی از Optionهای Component | `e.name`، `e.fullName`، `e.value` |
+| `onChange` / `change` | در TextBox وقتی مقدار با Keyboard تغییر کرده و کنترل Focus را از دست می‌دهد | `e.event` |
+| `onEnterKey` / `enterKey` | فشردن Enter در Editorهای پشتیبانی‌شده | `e.event` |
+| `onUploadStarted` / `uploadStarted` | اختصاصی FileUploader؛ شروع Upload | `e.file`، `e.request` |
 
 ### مثال: واکنش به تغییر مقدار فیلد متنی
 
@@ -879,31 +797,20 @@ export const onLoad = function (viewModel) {
 }
 ```
 
-> 
-
-**مرجع رسمی DevExtreme v22.2:** ساختار Eventها به Component وابسته است. برای TextBox، Eventهایی مانند `onValueChanged`، `onInput`، `onFocusIn` و `onKeyUp` مستند شده‌اند؛ FileUploader نیز Eventهای اختصاصی Upload دارد. [dxTextBox](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxTextBox/) · [dxFileUploader](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxFileUploader/)
+> **مرجع رسمی DevExtreme v22.2:** ساختار Eventها به Component وابسته است. برای TextBox، Eventهایی مانند `onValueChanged`، `onInput`، `onFocusIn` و `onKeyUp` مستند شده‌اند؛ FileUploader نیز Eventهای اختصاصی Upload دارد. [dxTextBox](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxTextBox/) · [dxFileUploader](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxFileUploader/)
 
 ## الگوهای پایه کار با داده و وضعیت فیلدها
 
 برای کار با یک فیلد در Custom JS سه مسیر اصلی وجود دارد و بهتر است قبل از نوشتن کد مشخص کنید دقیقاً کدام لایه را می‌خواهید تغییر دهید:
 
-مسیر
-برای چه کاری مناسب است؟
-نمونه
+| مسیر | برای چه کاری مناسب است؟ | نمونه |
+| --- | --- | --- |
+| `viewModel.data()` | خواندن و تغییر **داده‌ای که قرار است همراه فرم ذخیره شود** | `viewModel.data().CustomerName()` |
+| `viewModel.fields...Config / _Visibility / _ReadOnly` | کنترل State و Bindingهای GraphBPMS مانند نمایش، فقط‌خواندنی و Required | `viewModel.fields.CustomerName_Visibility(false)` |
+| `viewModel.fields..._Instance` | کار مستقیم با Component زنده؛ Option، Method و Event | `viewModel.fields.CustomerName_Instance.option('hint', '...')` |
 
-`viewModel.data()`
-خواندن و تغییر **داده‌ای که قرار است همراه فرم ذخیره شود**
-`viewModel.data().CustomerName()`
-
-`viewModel.fields...Config / _Visibility / _ReadOnly`
-کنترل State و Bindingهای GraphBPMS مانند نمایش، فقط‌خواندنی و Required
-`viewModel.fields.CustomerName_Visibility(false)`
-
-`viewModel.fields..._Instance`
-کار مستقیم با Component زنده؛ Option، Method و Event
-`viewModel.fields.CustomerName_Instance.option('hint', '...')`
-
-**راهنمای انتخاب:** برای مقدار Business Data معمولاً از `data()` شروع کنید. وقتی نیاز به رفتار UI یا قابلیت اختصاصی Component دارید سراغ `_Instance` بروید. برای Visibility/ReadOnly/Required نیز مسیرهای GraphBPMS را به تغییر مستقیم DOM ترجیح دهید.
+> [!NOTE]
+> **راهنمای انتخاب:** برای مقدار Business Data معمولاً از `data()` شروع کنید. وقتی نیاز به رفتار UI یا قابلیت اختصاصی Component دارید سراغ `_Instance` بروید. برای Visibility/ReadOnly/Required نیز مسیرهای GraphBPMS را به تغییر مستقیم DOM ترجیح دهید.
 
 ### خواندن و تغییر مقدار فیلد
 
@@ -937,9 +844,7 @@ viewModel.fields.CustomerName_Instance.option('disabled', true);
 viewModel.fields.CustomerName_Instance.option('disabled', false);
 ```
 
-> 
-
-**تفاوت مهم:** `readOnly` و `disabled` یک مفهوم واحد نیستند. در Componentهای DevExtreme، `disabled` تعامل کاربر با Component را غیرفعال می‌کند؛ `readOnly` Editor را فقط‌خواندنی می‌کند. برای منطق فرم ابتدا Stateهای GraphBPMS را در نظر بگیرید و فقط در صورت نیاز سطح Component را تغییر دهید.
+> **تفاوت مهم:** `readOnly` و `disabled` یک مفهوم واحد نیستند. در Componentهای DevExtreme، `disabled` تعامل کاربر با Component را غیرفعال می‌کند؛ `readOnly` Editor را فقط‌خواندنی می‌کند. برای منطق فرم ابتدا Stateهای GraphBPMS را در نظر بگیرید و فقط در صورت نیاز سطح Component را تغییر دهید.
 
 ### Required و Validation
 
@@ -1001,7 +906,8 @@ const customerId = viewModel.getParam('CustomerId');
 
 `_Instance` زمانی به کار می‌آید که نیاز شما از خواندن/نوشتن داده فراتر است و باید Option، Method یا Event خود Component را کنترل کنید. مسیر Instance را از GraphBPMS می‌گیریم؛ سپس فقط API همان Component را از مستند رسمی Library استفاده می‌کنیم.
 
-**[وابسته به نسخه/استقرار]** لینک‌های DevExtreme در این مقاله بر مبنای نسخه `22.2` هستند. وجود یک Option در DevExtreme به‌تنهایی به معنی قابل‌استفاده بودن آن در همه فیلدهای GraphBPMS نیست. ابتدا Mapping فیلد به Component را از همین راهنما بررسی کنید.
+> [!WARNING]
+> **\[وابسته به نسخه/استقرار\]** لینک‌های DevExtreme در این مقاله بر مبنای نسخه `22.2` هستند. وجود یک Option در DevExtreme به‌تنهایی به معنی قابل‌استفاده بودن آن در همه فیلدهای GraphBPMS نیست. ابتدا Mapping فیلد به Component را از همین راهنما بررسی کنید.
 
 ### الگوی پایه Instance
 
@@ -1045,7 +951,7 @@ export const onLoad = function (viewModel) {
 
 [مرجع رسمی dxTextBox v22.2](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxTextBox/)
 
-کنترل طول، نوع ورودی و Mask
+#### کنترل طول، نوع ورودی و Mask
 
 برای ورودی‌هایی مانند شماره همراه، کد یا داده‌های ساختاریافته، بهتر است Optionهای Component را روی همان `_Instance` تنظیم کنید. در `dxTextBox` v22.2، `maxLength` سقف کاراکتر، `mode` نوع ورودی و Keyboard موبایل، و `mask` الگوی ورود را کنترل می‌کنند.
 
@@ -1064,7 +970,8 @@ export const onLoad = function (viewModel) {
 }
 ```
 
-**نکته موبایل:** `mode` در DevExtreme روی نوع ورودی HTML و مجموعه کلیدهای Keyboard موبایل اثر می‌گذارد؛ برای نمونه `tel` برای ورودی تلفن مناسب‌تر است.
+> [!NOTE]
+> **نکته موبایل:** `mode` در DevExtreme روی نوع ورودی HTML و مجموعه کلیدهای Keyboard موبایل اثر می‌گذارد؛ برای نمونه `tel` برای ورودی تلفن مناسب‌تر است.
 
 ### فیلد عددی — `dxNumberBox`
 
@@ -1090,7 +997,7 @@ export const onLoad = function (viewModel) {
 
 [مرجع رسمی dxNumberBox v22.2](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxNumberBox/)
 
-مثال: مبلغ با جداکننده ارقام و کنترل بازه
+#### مثال: مبلغ با جداکننده ارقام و کنترل بازه
 
 ```
 export const onLoad = function (viewModel) {
@@ -1124,41 +1031,16 @@ const instance =
         .gbDatePicker('instance');
 ```
 
-Option
-کاربرد
-نمونه
-
-`disabledDates`
-روزهای غیرفعال
-`['1379/06/13', '1400/07/01']`
-
-`disabled`
-غیرفعال بودن کنترل
-`true`
-
-`readOnly`
-فقط‌خواندنی بودن
-`true`
-
-`showClearButton`
-نمایش دکمه پاک‌کردن مقدار
-`false`
-
-`startFrom`
-شروع بازه انتخاب
-`'1403/01/01'`
-
-`endsWith`
-پایان بازه انتخاب
-`'1404/01/01'`
-
-`placeholder`
-متن راهنما
-`'تاریخ را انتخاب کنید'`
-
-`includeTime`
-انتخاب زمان همراه تاریخ
-`false`
+| Option | کاربرد | نمونه |
+| --- | --- | --- |
+| `disabledDates` | روزهای غیرفعال | `['1379/06/13', '1400/07/01']` |
+| `disabled` | غیرفعال بودن کنترل | `true` |
+| `readOnly` | فقط‌خواندنی بودن | `true` |
+| `showClearButton` | نمایش دکمه پاک‌کردن مقدار | `false` |
+| `startFrom` | شروع بازه انتخاب | `'1403/01/01'` |
+| `endsWith` | پایان بازه انتخاب | `'1404/01/01'` |
+| `placeholder` | متن راهنما | `'تاریخ را انتخاب کنید'` |
+| `includeTime` | انتخاب زمان همراه تاریخ | `false` |
 
 Eventهای مستندشده برای این Component عبارت‌اند از `changeDay`، `changeMonth`، `changeYear` و `input`.
 
@@ -1173,26 +1055,14 @@ const instance =
         .gbTimePicker('instance');
 ```
 
-Option
-کاربرد
-
-`disabled`
-غیرفعال بودن کنترل
-
-`readOnly`
-فقط‌خواندنی بودن
-
-`showClearButton`
-نمایش دکمه پاک‌کردن
-
-`placeholder`
-متن راهنما
-
-`showSecound`
-نمایش ثانیه؛ نام Option در مستند فعلی با همین املاء آمده است
-
-`showMillisecond`
-نمایش میلی‌ثانیه
+| Option | کاربرد |
+| --- | --- |
+| `disabled` | غیرفعال بودن کنترل |
+| `readOnly` | فقط‌خواندنی بودن |
+| `showClearButton` | نمایش دکمه پاک‌کردن |
+| `placeholder` | متن راهنما |
+| `showSecound` | نمایش ثانیه؛ نام Option در مستند فعلی با همین املاء آمده است |
+| `showMillisecond` | نمایش میلی‌ثانیه |
 
 Event مورد استفاده برای این Component `input` است.
 
@@ -1215,7 +1085,7 @@ accept.on('valueChanged', e => {
 
 [dxCheckBox v22.2](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxCheckBox/) · [dxSwitch v22.2](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxSwitch/)
 
-مثال: CheckBox سه‌وضعیتی
+#### مثال: CheckBox سه‌وضعیتی
 
 ```
 const checkbox = viewModel.fields.Approval_Instance;
@@ -1233,7 +1103,8 @@ checkbox.on('valueChanged', e => {
 
 اگر فیلد در حالت Switch باشد، از Optionهای همان `dxSwitch` استفاده کنید؛ برای مثال `switchedOnText` و `switchedOffText` متن دو وضعیت را تغییر می‌دهند.
 
-**[وابسته به نسخه/استقرار]** خود `dxCheckBox` حالت سوم را پشتیبانی می‌کند؛ اما اگر قصد ذخیره `null` در فیلد Bit GraphBPMS را دارید، سازگاری Data Model و Validation همان Build را جداگانه تست کنید.
+> [!WARNING]
+> **\[وابسته به نسخه/استقرار\]** خود `dxCheckBox` حالت سوم را پشتیبانی می‌کند؛ اما اگر قصد ذخیره `null` در فیلد Bit GraphBPMS را دارید، سازگاری Data Model و Validation همان Build را جداگانه تست کنید.
 
 ### فیلد انتخابی — `dxSelectBox`
 
@@ -1269,11 +1140,12 @@ if (Array.isArray(items)) {
 }
 ```
 
-**نکته:** اگر فیلد از `dataSource` استفاده می‌کند، `items` را هم‌زمان تنظیم نکنید. DevExtreme استفاده هم‌زمان از `items` و `dataSource` را توصیه نمی‌کند.
+> [!NOTE]
+> **نکته:** اگر فیلد از `dataSource` استفاده می‌کند، `items` را هم‌زمان تنظیم نکنید. DevExtreme استفاده هم‌زمان از `items` و `dataSource` را توصیه نمی‌کند.
 
 [مرجع رسمی dxSelectBox v22.2](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxSelectBox/)
 
-مثال: جستجو و نمایش مقدار خوانا
+#### مثال: جستجو و نمایش مقدار خوانا
 
 ```
 const select = viewModel.fields.City_Instance;
@@ -1289,9 +1161,10 @@ select.option('valueExpr', 'Id');
 select.option('displayExpr', 'Title');
 ```
 
-**نکته:** نام‌های `Id`، `Title` و `Code` در مثال بالا نمونه‌اند و باید با Contract واقعی Data Source همان فیلد جایگزین شوند.
+> [!WARNING]
+> **نکته:** نام‌های `Id`، `Title` و `Code` در مثال بالا نمونه‌اند و باید با Contract واقعی Data Source همان فیلد جایگزین شوند.
 
-مثال: بازکردن SelectBox و Reload کردن DataSource
+#### مثال: بازکردن SelectBox و Reload کردن DataSource
 
 ```
 const select = viewModel.fields.City_Instance;
@@ -1411,7 +1284,7 @@ grid.refresh();
 
 [dxPopup v22.2](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxPopup/) · [dxDataGrid v22.2](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxDataGrid/)
 
-مثال: کنترل Popup و ستون‌های Grid
+#### مثال: کنترل Popup و ستون‌های Grid
 
 ```
 const popup =
@@ -1457,7 +1330,7 @@ export const onTabLoad = function (
 
 [مرجع رسمی dxTabPanel v22.2](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxTabPanel/)
 
-انتخاب زبانه: GraphBPMS Config یا Component
+#### انتخاب زبانه: GraphBPMS Config یا Component
 
 اگر هدف شما کنترل Flow خود GraphBPMS است، APIهای مستندشده Config مانند `next()`، `prev()` و `selectedIndex(...)` را ترجیح دهید. اگر صرفاً به Option خود Component نیاز دارید و Instance ساخته شده است، `dxTabPanel` نیز `selectedIndex` و `onSelectionChanged` دارد.
 
@@ -1494,6 +1367,8 @@ console.log(tabPanel.option('selectedIndex'));
 
 [](https://en.wikipedia.org/wiki/GeoJSON)[https://en.wikipedia.org/wiki/GeoJSON](https://en.wikipedia.org/wiki/GeoJSON)
 
+---
+
 **تشخیص تغییر مقدار نقشه:**
 
 برای بسیاری از فیلدهای مبتنی بر DevExtreme می‌توان تغییر مقدار را از Eventهایی مانند `onValueChanged` تشخیص داد، اما فیلد نقشه از مسیر Observable داده کنترل می‌شود.
@@ -1509,6 +1384,8 @@ viewModel.data().MyMapField.subscribe(newValue => {
 البته این روش برای فیلد های دیگر هم جوابگو است، اما پیشنهاد می‌شود برای فیلد های دیگر از همان روش ذکر شده استفاده کنید.
 
 در این مثال، به محض تغییر مقدار فیلد نقشه (اضافه کردن point، rectangle، حذف آنها و...) تابع ما اجرا می‌شود که مقدار جدید فیلد نقشه را در قالب GeoJSON به صورت رشته میگیرد.
+
+---
 
 **تشخیص ساخت لایه جدید:**
 
@@ -1535,6 +1412,8 @@ viewModel.data().MyMapField.subscribe(newValue => {
 در کد بالا یک آرایه به اسم oldLayers تعریف شده است که لایه هایی که کاربر از قبل ساخته را در خود نگه میدارد و طبیعتا این آرایه به طور پیش فرض خالی است.
 
 به محض اینکه مقدار فیلد نقشه تغییر کرد در ابتدا مقدار رشته ای به مقدار JSON تغییر میکند و سپس روی لایه های GeoJSON بررسی می‌شود که هر لایه ای که در آرایه oldLayers وجود نداشت پس قطعا به تازگی ساخته شده، در ابتدا آن لایه را داخل oldLayer میریزیم و سپس عملیات مورد نظر را روی آن انجام میدهیم.
+
+---
 
 **نمایش point بر اساس Lat و Lng روی نقشه:**
 
@@ -1563,6 +1442,8 @@ viewModel.data().MyMapField(JSON.stringify({
 
 در این مثال ما فقط یک point روی نقشه ایجاد کردیم، شما می‌توانید به تعداد دلخواه روی نقشه لایه ایجاد کنید.
 
+---
+
 **تغییر زوم نقشه:**
 
 برای تغییر زوم نقشه باید Instance مربوط به leaflet را داشته باشیم.
@@ -1578,6 +1459,8 @@ const myMapField__leafletInstance = viewModel.fields.MyMapField_Instance.mapInst
 ```
 myMapField__leafletInstance.setZoom(10);
 ```
+
+---
 
 **تغییر موقعیت نمایشی نقشه:**
 
@@ -1596,6 +1479,8 @@ myMapField__leafletInstance.setView({
 
 [](https://leafletjs.com/reference.html)[https://leafletjs.com/reference.html](https://leafletjs.com/reference.html)
 
+---
+
 ### Tab: چرخه عمر فیلدهای داخل زبانه (Lifecycle)
 
 در این بخش به بررسی فیلد تب میپردازیم.
@@ -1608,9 +1493,9 @@ myMapField__leafletInstance.setView({
 
 **سفارشی سازی فیلد های داخل تب:**
 
-به طور پیش فرض، موقع لود فرم تمامی فیلد های فرم لود میشوند، شامل data، _Config و... . اما در صورتی که فیلد مورد نظر شما داخل تب باشد تا زمانی که کاربر وارد آن تب نشود _Instance آن فیلد لود نخواهد شد.
+به طور پیش فرض، موقع لود فرم تمامی فیلد های فرم لود میشوند، شامل data، \_Config و... . اما در صورتی که فیلد مورد نظر شما داخل تب باشد تا زمانی که کاربر وارد آن تب نشود \_Instance آن فیلد لود نخواهد شد.
 
-به عبارتی دیگر، فیلد هایی که داخل تب هستند و تب آنها لود نشده است تمامی Config و data های آن فیلد داخل viewModel هستند به غیر از _Instance که زمانی لود می‌شود که کاربر وارد آن تب مربوطه شود.
+به عبارتی دیگر، فیلد هایی که داخل تب هستند و تب آنها لود نشده است تمامی Config و data های آن فیلد داخل viewModel هستند به غیر از \_Instance که زمانی لود می‌شود که کاربر وارد آن تب مربوطه شود.
 
 بنابراین به این نکته دقت کنید که در صورتی که در Custom JS خود می‌خواهید از Instance یک فیلد استفاده کنید حواستان باشد که آن فیلد خارج از تب باشد.
 
@@ -1628,6 +1513,8 @@ export const onTabLoad = function (tabPanelName, tabPanelItemName, viewModel) {
 
 در مثال بالا، فرم ما یک فیلد متنی با نام MyTextField دارد که داخل تب است و ما میخواهیم hint آن را تغییر دهیم.
 
+---
+
 ### Tab: کنترل زبانه‌ها از Config
 
 **نحوه دسترسی به زبانه های تب:**
@@ -1638,6 +1525,8 @@ export const onTabLoad = function (tabPanelName, tabPanelItemName, viewModel) {
 const myTabItems = viewModel.fields.MyTabFieldConfig.dataSource;
 ```
 
+---
+
 **نحوه بررسی اینکه آیا یک زبانه خاص قابل پیمایش است یا خیر:**
 
 ```
@@ -1645,6 +1534,8 @@ viewModel.fields.MyTabConfig.dataSource[0].navigable();
 ```
 
 دقت کنید که پراپرتی navigable داده نمیگیرد و فقط صرفا اینکه تب قابل پیمایش است یا خبر را برمیگرداند.
+
+---
 
 **تنظیم اجباری بودن یا نبودن فیلد های داخل زبانه تب:**
 
@@ -1654,6 +1545,8 @@ viewModel.fields.MyTabConfig.dataSource[0].isRequired(true/*or false*/);
 
 دقت کنید که در صورتی که به صورت دستی اجباری بودن یا نبودن زبانه تب را مشخص کنید دیگر قوائد نمایشی و... هیچ تاثیری روی آن نخواهند گذاشت.
 
+---
+
 **تنظیم فقط خواندنی بودن فیلد های داخل زبانه تب:**
 
 ```
@@ -1661,6 +1554,8 @@ viewModel.fields.MyTabConfig.dataSource[0].readOnly(true /* or false */);
 ```
 
 دقت کنید که در صورتی که به صورت دستی فقط خواندنی بودن یا نبودن زبانه تب را مشخص کنید دیگر قوائد نمایشی و... هیچ تاثیری روی آن نخواهند گذاشت.
+
+---
 
 **تنظیم نمایش یا عدم نمایش بودن زبانه تب:**
 
@@ -1670,11 +1565,15 @@ viewModel.fields.MyTabConfig.dataSource[0].visible(false/*or true*/);
 
 دقت کنید که در صورتی که به صورت دستی نمایش یا عدم نمایش زبانه تب را مشخص کنید دیگر قوائد نمایشی و... هیچ تاثیری روی آن نخواهند گذاشت.
 
+---
+
 **رفتن به مرحله بعدی:**
 
 ```
 viewModel.fields.MyTabConfig.next();
 ```
+
+---
 
 **رفتن به مرحله قبلی:**
 
@@ -1682,11 +1581,15 @@ viewModel.fields.MyTabConfig.next();
 viewModel.fields.MyTabConfig.prev();
 ```
 
+---
+
 **تنظیم ایندکس تب انتخاب شده:**
 
 ```
 viewModel.fields.MyTabConfig.selectedIndex(3);
 ```
+
+---
 
 **بررسی اینکه آیا رفتن به مرحله قبلی قابل انجام است یا خیر:**
 
@@ -1694,11 +1597,15 @@ viewModel.fields.MyTabConfig.selectedIndex(3);
 viewModel.fields.MyTabConfig.prevIsAvailable();// true or false
 ```
 
+---
+
 **بررسی اینکه رفتن به مرحله بعدی قابل انجام است یا خیر:**
 
 ```
 viewModel.fields.MyTabConfig.nextIsAvailable();//true or false
 ```
+
+---
 
 ### SubForm: داده رکورد، RecordState، Modal و Grid
 
@@ -1731,25 +1638,21 @@ viewModel.fields.MyTabConfig.nextIsAvailable();//true or false
 
 که البته تمامی مقادیر object ها بصورت observable هستند.
 
-در اینجا علاوه بر MyNumberField و MyTextField دو مقدار دیگر هم می‌بینیم: Id و gb_state.
+در اینجا علاوه بر MyNumberField و MyTextField دو مقدار دیگر هم می‌بینیم: Id و gb\_state.
 
 **فیلد Id چیست؟** وقتی شما یک فرمی بسازید معادل آن فرم در پایگاه داده یک جدول ذخیره خواهد شد. در صورتی که فرم شما شامل یک SubForm باشد معادل آن SubForm هم یک جدول در پایگاه داده ایجاد می‌شود که با استفاده از کلید خارجی با هم مرتبط میشوند.
 
 Id در واقع شناسه رکورد SubForm شماست که بعد از ذخیره فرم در جدول SubForm ذخیره خواهد شد.
 
-**فیلد gb_state چیست؟** این فیلد در واقع وضعیت این رکورد را مشخص میکند:
+**فیلد gb\_state چیست؟** این فیلد در واقع وضعیت این رکورد را مشخص میکند:
 
-- 
-**مقدار 1 یا RecordStateType.new:** این مقدار به این معنی است که این رکورد به تازگی ایجاد شده است و به بک اند میگوید که این رکورد بایستی در پایگاه داده ایجاد شود. بنابراین اگر با استفاده از CustomJS رکورد جدیدی بصورت دستی برای SubForm بسازید و این فیلد را به درستی مقدار دهی نکنید موقع ذخیره نهایی فرم رکورد شما در پایگاه داده ایجاد نخواهد شد. **پس به طور کلی هرموقع رکورد جدیدی برای SubForm ساختید حتما باید مقدار gb_state برابر با 1 باشد.**
+1.  **مقدار 1 یا RecordStateType.new:** این مقدار به این معنی است که این رکورد به تازگی ایجاد شده است و به بک اند میگوید که این رکورد بایستی در پایگاه داده ایجاد شود. بنابراین اگر با استفاده از CustomJS رکورد جدیدی بصورت دستی برای SubForm بسازید و این فیلد را به درستی مقدار دهی نکنید موقع ذخیره نهایی فرم رکورد شما در پایگاه داده ایجاد نخواهد شد. **پس به طور کلی هرموقع رکورد جدیدی برای SubForm ساختید حتما باید مقدار gb\_state برابر با 1 باشد.**
 
-- 
-اگر مقدار یک رکورد را در SubForm به‌صورت دستی تغییر دادید اما مقدار gb_state که قبلاً برابر با 0 بوده را به مقدار 2 تغییر ندهید، تغییر جدید در پایگاه داده ثبت نخواهد شد.
+2.  اگر مقدار یک رکورد را در SubForm به‌صورت دستی تغییر دادید اما مقدار gb\_state که قبلاً برابر با 0 بوده را به مقدار 2 تغییر ندهید، تغییر جدید در پایگاه داده ثبت نخواهد شد.
 
-- 
-**مقدار 2 یا RecordStateType.edit:** این مقدار فقط در حالت ویرایش بکار میرود و به این معنی است که این رکورد تغییراتی داشته و بک اند باید آن تغییرات را در پایگاه داده لحاظ کند.
+3.  **مقدار 2 یا RecordStateType.edit:** این مقدار فقط در حالت ویرایش بکار میرود و به این معنی است که این رکورد تغییراتی داشته و بک اند باید آن تغییرات را در پایگاه داده لحاظ کند.
 
-- 
-**مقدار 3 یا RecordStateType.del:** این مقدار فقط در حالت ویرایش به کار میرود و به این معنی است که این رکورد باید از پایگاه داده حذف شود، بنابراین اگر رکوردی در حالت ویرایش داشتید و صرفا فقط از آرایه SubForm آن را پاک کردید بعد از ذخیره فرم این رکورد همچنان در پایگاه داده وجود خواهد داشت.
+4.  **مقدار 3 یا RecordStateType.del:** این مقدار فقط در حالت ویرایش به کار میرود و به این معنی است که این رکورد باید از پایگاه داده حذف شود، بنابراین اگر رکوردی در حالت ویرایش داشتید و صرفا فقط از آرایه SubForm آن را پاک کردید بعد از ذخیره فرم این رکورد همچنان در پایگاه داده وجود خواهد داشت.
 
 **دسترسی به داده های مدال فیلد تودرتو:**
 
@@ -1759,11 +1662,11 @@ Id در واقع شناسه رکورد SubForm شماست که بعد از ذخ�
 viewModel.MySubForm_Record()
 ```
 
-وقتی شما روی دکمه جدید SubForm کلیک کنید، فرم‌ساز با توجه به فیلد های SubForm یک سری داده خام را میسازد و داخل این پراپرتی میریزد، سپس مدال باز شده و فیلد های آن به این داده ها متصل میشوند و بعد از اینکه کاربر روی دکمه ثبت کلیک شد فرم‌ساز داده هارا از _Record میخواند و داخل دیتا های اصلی (viewModel.data()) میریزد.
+وقتی شما روی دکمه جدید SubForm کلیک کنید، فرم‌ساز با توجه به فیلد های SubForm یک سری داده خام را میسازد و داخل این پراپرتی میریزد، سپس مدال باز شده و فیلد های آن به این داده ها متصل میشوند و بعد از اینکه کاربر روی دکمه ثبت کلیک شد فرم‌ساز داده هارا از \_Record میخواند و داخل دیتا های اصلی (viewModel.data()) میریزد.
 
 و برای ویرایش هم همینطور، فرم‌ساز در پس زمینه از رکوردی که قصد ویرایش آن را دارید یک کپی میگیرد و داخل این پراپرتی میریزد و ادامه ماجرا.
 
-- نکته: در حالت ویرایش یا درج رکورد به صورت اینلاین فرم‌ساز به _Record هیچ کاری ندارد و مستقیما به viewModel.data() وصل می‌شود.
+-   نکته: در حالت ویرایش یا درج رکورد به صورت اینلاین فرم‌ساز به \_Record هیچ کاری ندارد و مستقیما به viewModel.data() وصل می‌شود.
 
 **سفارشی سازی مدال فیلد تودرتو:**
 
@@ -1785,11 +1688,9 @@ mySubForm__modalInstance.option('width', '500px');
 
 جهت مشاهده لیست متد ها، آپشن ها و رویداد های Popup به این صفحه مراجعه نمایید:
 
-[](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxPopup/)[https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxPopup](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxPopup)
+[](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxPopup/)[https://js.devexpress.com/jQuery/Documentation/22\_2/ApiReference/UI\_Components/dxPopup](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxPopup)
 
-> 
-
-**مرجع فنی — v22.2:** `width` و `height` اندازه Popup را می‌پذیرند و `fullScreen` حالت تمام‌صفحه را کنترل می‌کند.
+> **مرجع فنی — v22.2:** `width` و `height` اندازه Popup را می‌پذیرند و `fullScreen` حالت تمام‌صفحه را کنترل می‌کند.
 
 **سفارشی سازی گرید فیلد تودرتو:**
 
@@ -1811,21 +1712,22 @@ mySubForm__dataGridInstance.option('columns[0].visible', false);
 
 جهت مشاهده لیست متد ها، آپشن ها و رویداد های DataGrid به این صفحه مراجعه نمایید:
 
-[](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxDataGrid/)[https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxDataGrid](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxDataGrid)
+[](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxDataGrid/)[https://js.devexpress.com/jQuery/Documentation/22\_2/ApiReference/UI\_Components/dxDataGrid](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxDataGrid)
 
-> 
+> **مرجع فنی — v22.2:** `columns` مجموعه تنظیمات ستون‌های DataGrid است و تنظیم `visible` در سطح ستون برای نمایش یا مخفی‌کردن آن استفاده می‌شود.
 
-**مرجع فنی — v22.2:** `columns` مجموعه تنظیمات ستون‌های DataGrid است و تنظیم `visible` در سطح ستون برای نمایش یا مخفی‌کردن آن استفاده می‌شود.
+---
 
 ### FileUpload: محدودیت فایل، پیام‌ها و رویدادها
 
-نمای کلی فیلد FileUpload
+![نمای کلی فیلد FileUpload](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E947B575-94B4-47B5-9A43-56A714AFE81A.png)
 
 برای کارهای مربوط به UI فیلد فایل، از `viewModel.fields.FIELD_NAME_Instance` استفاده کنید. در API پایه `dxFileUploader` می‌توان محدودیت نوع و اندازه فایل، انتخاب چندفایلی، متن‌های رابط و Eventهای انتخاب/شروع Upload را کنترل کرد.
 
-**تفکیک مهم:** این Optionها رفتار Component رابط کاربری را کنترل می‌کنند. ارسال فایل به Provider با `absoluteMethodHelper.runProvider` یک سناریوی Integration جداست که در بخش Provider توضیح داده شده است.
+> [!NOTE]
+> **تفکیک مهم:** این Optionها رفتار Component رابط کاربری را کنترل می‌کنند. ارسال فایل به Provider با `absoluteMethodHelper.runProvider` یک سناریوی Integration جداست که در بخش Provider توضیح داده شده است.
 
-خواندن فایل‌های انتخاب‌شده و شمارش آن‌ها
+#### خواندن فایل‌های انتخاب‌شده و شمارش آن‌ها
 
 ```
 const uploader = viewModel.fields.Attachments_Instance;
@@ -1835,7 +1737,7 @@ console.log('File count:', files.length);
 console.log('First file:', files[0]);
 ```
 
-محدودکردن نوع، اندازه و تعداد فایل‌ها
+#### محدودکردن نوع، اندازه و تعداد فایل‌ها
 
 ```
 const uploader = viewModel.fields.Attachments_Instance;
@@ -1851,7 +1753,7 @@ uploader.option({
 
 `minFileSize` و `maxFileSize` در DevExtreme بر حسب **Byte** هستند. `allowedFileExtensions` اعتبار Extension را کنترل می‌کند و `accept` برای فیلتر File Picker مرورگر کاربرد دارد.
 
-شخصی‌سازی متن‌های FileUploader
+#### شخصی‌سازی متن‌های FileUploader
 
 ```
 const uploader = viewModel.fields.Attachments_Instance;
@@ -1866,7 +1768,7 @@ uploader.option({
 });
 ```
 
-واکنش به انتخاب فایل و شروع Upload
+#### واکنش به انتخاب فایل و شروع Upload
 
 ```
 const uploader = viewModel.fields.Attachments_Instance;
@@ -1881,19 +1783,21 @@ uploader.option('onUploadStarted', e => {
 });
 ```
 
-**[وابسته به نسخه/استقرار]** `acceptExtensionWithSize` جزو API پایه `dxFileUploader` v22.2 نیست. اگر Build مقصد این Option را به‌صورت اختصاصی پشتیبانی نمی‌کند، از `allowedFileExtensions` و `accept` استفاده کنید.
+> [!WARNING]
+> **\[وابسته به نسخه/استقرار\]** `acceptExtensionWithSize` جزو API پایه `dxFileUploader` v22.2 نیست. اگر Build مقصد این Option را به‌صورت اختصاصی پشتیبانی نمی‌کند، از `allowedFileExtensions` و `accept` استفاده کنید.
 
 [مرجع رسمی dxFileUploader v22.2](https://js.devexpress.com/jQuery/Documentation/22_2/ApiReference/UI_Components/dxFileUploader/)
 
 ### Container: کنترل ReadOnly و Visibility
 
-**[نیازمند تأیید فنی]** این الگو به Helperها و Constantهای داخلی مانند `formHelper`، `FormBuilderStatics` و `GBFieldType` متکی است. پیش از استفاده، وجود همین APIها را در Build مقصد بررسی کنید.
+> [!WARNING]
+> **\[نیازمند تأیید فنی\]** این الگو به Helperها و Constantهای داخلی مانند `formHelper`، `FormBuilderStatics` و `GBFieldType` متکی است. پیش از استفاده، وجود همین APIها را در Build مقصد بررسی کنید.
 
 **تعریف فعال کردن و غیر فعال کردن Container :**
 
 ```
 function makeContainerReadOnly(viewModel, name, parentName, readOnlyStatus) {
-    const containerID = formHelper.getFieldObject(viewModel, name, parentName, FormBuilderStatics.Config).Id;    
+    const containerID = formHelper.getFieldObject(viewModel, name, parentName, FormBuilderStatics.Config).Id;
     const fields = Object.keys(['', null].includes(parentName) ? viewModel.fields : viewModel.fields[parentName])
         .filter(item => item.endsWith(FormBuilderStatics.Config))
         .map(item => item.slice(0, item.length - FormBuilderStatics.Config.length))
@@ -1901,16 +1805,16 @@ function makeContainerReadOnly(viewModel, name, parentName, readOnlyStatus) {
     for(const field of fields) {
         const config = formHelper.getFieldObject(viewModel, field, parentName, FormBuilderStatics.Config);
         switch(config.type) {
-            case GBFieldType.Container: 
+            case GBFieldType.Container:
                 makeContainerReadOnly(viewModel, field, parentName, readOnlyStatus);
                 break;
             case GBFieldType.HTML:
             case GBFieldType.GPS:
                 break;
             case GBFieldType.SubForm:
-                let subformFields;  
+                let subformFields;
                 if(['', null].includes(parentName)) subformFields = viewModel.fields;
-                else subformFields = viewModel.fields[parentName];                
+                else subformFields = viewModel.fields[parentName];
                 subformFields[field + FormBuilderStatics.ReadOnly](readOnlyStatus);
                 break;
             default:
@@ -1920,7 +1824,7 @@ function makeContainerReadOnly(viewModel, name, parentName, readOnlyStatus) {
     }
 }
 // نحوه فراخوانی تابع برای فعال و غیر فعال کردن Container :
-makeContainerReadOnly(viewModel, FIELD_NAME_HERE, PARENT_FIELD_NAME_HERE, READONLY_STATUS) 
+makeContainerReadOnly(viewModel, FIELD_NAME_HERE, PARENT_FIELD_NAME_HERE, READONLY_STATUS)
 ```
 
 **نمایش و عدم نمایش Container :**
@@ -1930,11 +1834,14 @@ viewModel.fields.CONTAINER_FIELD_NAME_Visibility(true); // یا false
 // CONTAINER_FIELD_NAME = نام لاتین Container
 ```
 
+---
+
 ## absoluteMethodHelper و Integrationهای سمت Client
 
 `absoluteMethodHelper` مجموعه Helperهای سمت Client GraphBPMS برای اجرای عملیات مستندشده‌ای مانند Provider و برخی عملیات فرم/فرآیند/گزارش است. در این بخش، الگوهای جاری و نمونه‌های قدیمی از هم تفکیک می‌شوند تا توسعه‌دهنده از Contract صحیح همان Build استفاده کند.
 
-**الگوی فعلی Provider:** برای Providerهای غیر Paging، API مرجع `absoluteMethodHelper.runProvider(...)` است. برای Paging از `providerDesigner.runProviderPaging(...)` استفاده می‌شود؛ این دو را یکی نکنید.
+> [!NOTE]
+> **الگوی فعلی Provider:** برای Providerهای غیر Paging، API مرجع `absoluteMethodHelper.runProvider(...)` است. برای Paging از `providerDesigner.runProviderPaging(...)` استفاده می‌شود؛ این دو را یکی نکنید.
 
 ### ابزارهای عمومی absoluteMethodHelper
 
@@ -1943,6 +1850,8 @@ viewModel.fields.CONTAINER_FIELD_NAME_Visibility(true); // یا false
 ```
 absoluteMethodHelper.getPersianDate()
 ```
+
+---
 
 ### اجرای Provider با runProvider — الگوی جاری
 
@@ -1954,7 +1863,7 @@ absoluteMethodHelper.runProvider(providerId, parameters = [])
 
 `providerId` شناسه Provider و `parameters` آرایه‌ای از Objectهای `{ name, value }` است. نام Parameter باید دقیقاً با Parameter تعریف‌شده در Provider هماهنگ باشد.
 
-Provider بدون پارامتر
+#### Provider بدون پارامتر
 
 ```
 absoluteMethodHelper
@@ -1967,7 +1876,7 @@ absoluteMethodHelper
     });
 ```
 
-Provider با پارامتر و خروجی Structured
+#### Provider با پارامتر و خروجی Structured
 
 ```
 const parameters = [
@@ -1989,9 +1898,10 @@ absoluteMethodHelper
     });
 ```
 
-**رفتار خطا در Helper جاری:** در Helper جاری، پاسخ GraphBPMS با `HasError === true` باعث Reject شدن Promise می‌شود؛ بنابراین `.catch(...)` مسیر مرجع مدیریت خطاست. الگوی قدیمی بررسی `HasError` داخل `.then(...)` ممکن است در Legacy دیده شود و باید با Build مقصد تطبیق داده شود.
+> [!WARNING]
+> **رفتار خطا در Helper جاری:** در Helper جاری، پاسخ GraphBPMS با `HasError === true` باعث Reject شدن Promise می‌شود؛ بنابراین `.catch(...)` مسیر مرجع مدیریت خطاست. الگوی قدیمی بررسی `HasError` داخل `.then(...)` ممکن است در Legacy دیده شود و باید با Build مقصد تطبیق داده شود.
 
-مثال GraphBPMS: دریافت داده و قرار دادن نتیجه در viewModel
+#### مثال GraphBPMS: دریافت داده و قرار دادن نتیجه در viewModel
 
 ```
 export const onLoad = function (viewModel) {
@@ -2021,7 +1931,7 @@ export const onLoad = function (viewModel) {
 
 در این مثال نام‌های `UserId`، `UserFullName` و `FullName` نمونه‌اند و باید با Field/Output واقعی فرم و Provider جایگزین شوند.
 
-ارسال File به Provider
+#### ارسال File به Provider
 
 Helper جاری اگر در Parameterها یک مقدار از نوع `File` تشخیص دهد، Request را خودکار به `FormData` تبدیل می‌کند؛ بنابراین در Custom JS لازم نیست FormData را دستی بسازید.
 
@@ -2047,7 +1957,7 @@ global
     });
 ```
 
-تبدیل Blob به File پیش از ارسال
+#### تبدیل Blob به File پیش از ارسال
 
 File Detection در Helper جاری با `instanceof File` انجام می‌شود. اگر خروجی شما Blob است، آن را ابتدا به File تبدیل کنید:
 
@@ -2063,7 +1973,7 @@ absoluteMethodHelper.runProvider(
 );
 ```
 
-دریافت File از Provider
+#### دریافت File از Provider
 
 اگر Provider خروجی Attachment با Header مناسب برگرداند، Helper فایل را در `result.Content` قرار می‌دهد.
 
@@ -2083,9 +1993,10 @@ absoluteMethodHelper
     });
 ```
 
-**نکته:** `saveAs` در Sample Code فعلی محصول استفاده می‌شود، اما عضو `absoluteMethodHelper` نیست. برای File Output، Endpoint مقصد باید Contract مناسب Attachment از جمله `Content-Disposition` را برگرداند.
+> [!NOTE]
+> **نکته:** `saveAs` در Sample Code فعلی محصول استفاده می‌شود، اما عضو `absoluteMethodHelper` نیست. برای File Output، Endpoint مقصد باید Contract مناسب Attachment از جمله `Content-Disposition` را برگرداند.
 
-File Input + File Output در یک فراخوانی
+#### File Input + File Output در یک فراخوانی
 
 ```
 global
@@ -2114,7 +2025,7 @@ global
     });
 ```
 
-Providerهای Paging
+#### Providerهای Paging
 
 برای Providerهای Paging از `providerDesigner.runProviderPaging(...)` استفاده می‌شود. این مسیر از `absoluteMethodHelper.runProvider(...)` جداست و برای Paging نباید این دو API با هم جایگزین شوند.
 
@@ -2141,9 +2052,10 @@ providerDesigner
     });
 ```
 
-**از Transport داخلی عبور نکنید:** برای Provider غیر Paging، فراخوانی مستقیم Endpoint داخلی با `fetch` یا `$.ajax` را جایگزین `absoluteMethodHelper.runProvider` نکنید، مگر برای Build مقصد API رسمی دیگری مستند شده باشد. Helper جاری جزئیاتی مانند Anti-forgery، JSON/FormData، Attachment و Reject کردن خطا را مدیریت می‌کند.
+> [!WARNING]
+> **از Transport داخلی عبور نکنید:** برای Provider غیر Paging، فراخوانی مستقیم Endpoint داخلی با `fetch` یا `$.ajax` را جایگزین `absoluteMethodHelper.runProvider` نکنید، مگر برای Build مقصد API رسمی دیگری مستند شده باشد. Helper جاری جزئیاتی مانند Anti-forgery، JSON/FormData، Attachment و Reject کردن خطا را مدیریت می‌کند.
 
-استفاده با `async/await`
+#### استفاده با `async/await`
 
 از آنجا که `runProvider(...)` یک Promise برمی‌گرداند، می‌توان همان Contract را با `async/await` نیز مصرف کرد. مدیریت خطا همچنان باید با `try/catch` انجام شود.
 
@@ -2177,46 +2089,27 @@ export const onButtonFieldClick = async function (buttonName, viewModel, record)
 }
 ```
 
-**روش پیشنهادی:** در Hookهایی که GraphBPMS بازگشت Promise را کنترل می‌کند، `async` می‌تواند کد را خواناتر کند. در هر دو سبک `.then/.catch` و `async/await` همان Contract Provider را حفظ کنید.
+> [!NOTE]
+> **روش پیشنهادی:** در Hookهایی که GraphBPMS بازگشت Promise را کنترل می‌کند، `async` می‌تواند کد را خواناتر کند. در هر دو سبک `.then/.catch` و `async/await` همان Contract Provider را حفظ کنید.
 
 ### کار با فرآیندها در absoluteMethodHelper
 
-اطلاعات Process جاری با `getProcessInfo()`
+#### اطلاعات Process جاری با `getProcessInfo()`
 
 `absoluteMethodHelper.getProcessInfo()` اطلاعات Context فرایندی فرم جاری را برمی‌گرداند. Propertyهای اصلی عبارت‌اند از:
 
-Property
-کاربرد
-
-`ProcessCreationID`
-شناسه ایجاد/نمونه فرایند
-
-`ProcessID`
-شناسه فرایند
-
-`ReferencesID`
-شناسه مرجع فرایند
-
-`TaskID`
-شناسه Service Task یا User Task
-
-`ElementConfigID`
-شناسه ElementConfig مربوط به User Task
-
-`EntityConfigID`
-شناسه رکورد ثبت‌شده در ProcessEntityConfig
-
-`EntityID`
-شناسه فرم
-
-`EntityMode`
-حالت نمایش فرم: جدید، ویرایش یا مشاهده
-
-`EntityTypeID`
-نوع Element فرایند
-
-`FormsRecordID`
-شناسه رکورد فرم
+| Property | کاربرد |
+| --- | --- |
+| `ProcessCreationID` | شناسه ایجاد/نمونه فرایند |
+| `ProcessID` | شناسه فرایند |
+| `ReferencesID` | شناسه مرجع فرایند |
+| `TaskID` | شناسه Service Task یا User Task |
+| `ElementConfigID` | شناسه ElementConfig مربوط به User Task |
+| `EntityConfigID` | شناسه رکورد ثبت‌شده در ProcessEntityConfig |
+| `EntityID` | شناسه فرم |
+| `EntityMode` | حالت نمایش فرم: جدید، ویرایش یا مشاهده |
+| `EntityTypeID` | نوع Element فرایند |
+| `FormsRecordID` | شناسه رکورد فرم |
 
 ```
 const processInfo = absoluteMethodHelper.getProcessInfo();
@@ -2226,67 +2119,31 @@ const taskId = processInfo.data.TaskID;
 const formRecordId = processInfo.data.FormsRecordID;
 ```
 
-شروع فرایند — روش جاری
+#### شروع فرایند — روش جاری
 
 برای شروع فرایند، متد `runProcessWithVerbosityLevel(...)` است. پارامترهای اصلی این متد:
 
-پارامتر
-کاربرد
+| پارامتر | کاربرد |
+| --- | --- |
+| `processGroupID` | شناسه گروه فرایند |
+| `variables` | متغیرهای ارسالی به فرایند به‌صورت آرایه Objectهای Name/Value |
+| `customTitle` | عنوان نمونه فرایند در کارتابل |
+| `runType` | نوع Element شروع فرایند |
+| `anonymous` | شروع فرایند بدون احراز هویت |
+| `formId` | شناسه فرم در صورت نیاز |
+| `verboseLevel` | سطح جزئیات خروجی از 0 تا 6 |
 
-`processGroupID`
-شناسه گروه فرایند
+#### سطح جزئیات خروجی با `verboseLevel`
 
-`variables`
-متغیرهای ارسالی به فرایند به‌صورت آرایه Objectهای Name/Value
-
-`customTitle`
-عنوان نمونه فرایند در کارتابل
-
-`runType`
-نوع Element شروع فرایند
-
-`anonymous`
-شروع فرایند بدون احراز هویت
-
-`formId`
-شناسه فرم در صورت نیاز
-
-`verboseLevel`
-سطح جزئیات خروجی از 0 تا 6
-
-سطح جزئیات خروجی با `verboseLevel`
-
-مقدار
-نام
-خلاصه خروجی
-
-`6`
-Full
-خروجی کامل؛ شامل جزئیات Process/Node و متغیرهای انتهایی. مقدار پیش‌فرض در صورت ارسال null.
-
-`5`
-Detailed
-جزئیات نسبتاً کامل بدون متغیرهای انتهایی.
-
-`4`
-Basic
-جزئیات محدود، از جمله ProcessCreationID و وضعیت کلی اجرا.
-
-`3`
-Minimum
-حداقل جزئیات وضعیت اجرا؛ Content در نمونه null است.
-
-`2`
-PlainLite
-وضعیت اجرا به‌همراه متغیرهای انتهایی به‌صورت آرایه Name/Value.
-
-`1`
-Lite
-مانند PlainLite، با تبدیل مقدارهای رشته‌ای JSON به ساختار اصلی آرایه/Object در صورت امکان.
-
-`0`
-BoostLite
-مانند Lite، اما خروجی متغیرها به‌صورت Dictionary از Name به Value.
+| مقدار | نام | خلاصه خروجی |
+| --- | --- | --- |
+| `6` | Full | خروجی کامل؛ شامل جزئیات Process/Node و متغیرهای انتهایی. مقدار پیش‌فرض در صورت ارسال null. |
+| `5` | Detailed | جزئیات نسبتاً کامل بدون متغیرهای انتهایی. |
+| `4` | Basic | جزئیات محدود، از جمله ProcessCreationID و وضعیت کلی اجرا. |
+| `3` | Minimum | حداقل جزئیات وضعیت اجرا؛ Content در نمونه null است. |
+| `2` | PlainLite | وضعیت اجرا به‌همراه متغیرهای انتهایی به‌صورت آرایه Name/Value. |
+| `1` | Lite | مانند PlainLite، با تبدیل مقدارهای رشته‌ای JSON به ساختار اصلی آرایه/Object در صورت امکان. |
+| `0` | BoostLite | مانند Lite، اما خروجی متغیرها به‌صورت Dictionary از Name به Value. |
 
 همین جدول برای متد شروع و ادامه فرایندِ دارای `verboseLevel` استفاده می‌شود؛ بنابراین تعریف سطوح در ادامه تکرار نمی‌شود.
 
@@ -2462,36 +2319,36 @@ BoostLite
 }
 ```
 
-مثال شروع فرایند
+#### مثال شروع فرایند
 
 ```
 absoluteMethodHelper.runProcessWithVerbosityLevel({
-        processGroupID : 4110, 
-        variables:[{Name:"variableNumber1",Value:"someValue"}], 
+        processGroupID : 4110,
+        variables:[{Name:"variableNumber1",Value:"someValue"}],
         customTitle:'a title for process creation',
         runType:RunProcessType.MessageStartEvent,
-        anonymous:false, 
-        formId:null, 
-        verboseLevel:6  
-    }).then(res => 
+        anonymous:false,
+        formId:null,
+        verboseLevel:6
+    }).then(res =>
         {
             console.log(res);
-            // جهت باز کردن فرم پس شروع فرآیند می توانید از کد های زیر استفاده کنید 
-            // const userTaskData = res.content?.Content?.TaskElementResult?.ProcessFlowModel; 
+            // جهت باز کردن فرم پس شروع فرآیند می توانید از کد های زیر استفاده کنید
+            // const userTaskData = res.content?.Content?.TaskElementResult?.ProcessFlowModel;
             // const { RecordID } = res.content?.Content?.TaskElementResult;
-            // const { ReferenceID, ProcessCreationID } = userTaskData; 
+            // const { ReferenceID, ProcessCreationID } = userTaskData;
             // _self: باز شدن فرم در پنجره فعلی (پیشفرض)
             // _blank: باز شدن فرم در پنجره / تب جدید
-            // _top: باز شدن فرم در صفحه فعلی بصورت تمام صفحه 
-            // userTaskData.target = "_self"; 
+            // _top: باز شدن فرم در صفحه فعلی بصورت تمام صفحه
+            // userTaskData.target = "_self";
             // افزودن رکورد آی دی فرم
-            // userTaskData.FormsRecordID = RecordID; 
+            // userTaskData.FormsRecordID = RecordID;
             // if (!userTaskData) {
                   // toast.show('error', 'فرآیند اجرا شده دارای فرم نمی باشد.');
                   // return;
             // };
 
-            // new serviceManager().formView(userTaskData, ReferenceID, ProcessCreationID, "i");            
+            // new serviceManager().formView(userTaskData, ReferenceID, ProcessCreationID, "i");
             })
     .catch(ex =>
         {
@@ -2499,7 +2356,7 @@ absoluteMethodHelper.runProcessWithVerbosityLevel({
         });
 ```
 
-شروع فرایند — روش Legacy برای نسخه‌های 2.1.5.131 و پایین‌تر
+#### شروع فرایند — روش Legacy برای نسخه‌های 2.1.5.131 و پایین‌تر
 
 این روش برای سامانه‌هایی با نسخه 2.1.5.131 و پایین‌تر می باشد
 
@@ -2526,28 +2383,28 @@ absoluteMethodHelper.runProcessWithVerbosityLevel({
 **formId :** شناسه فرم در صورت باز شدن فرم پس از شروع فرآیند
 
 ```
-let processGroupID = 4110; 
-let processID = 4531; 
-let roleID = curentRoleId; 
-let userID = curentUserId; 
-let fromOut = true; 
-let variables = [{Name: "variableNumber1",Value: "someValue"}]; 
-let customTitle = 'a title for process creation'; 
+let processGroupID = 4110;
+let processID = 4531;
+let roleID = curentRoleId;
+let userID = curentUserId;
+let fromOut = true;
+let variables = [{Name: "variableNumber1",Value: "someValue"}];
+let customTitle = 'a title for process creation';
 let runType = 500002;
-let anonymous = false; 
-let formId = null;  
-absoluteMethodHelper.runProcess(processGroupID,processID,roleID,userID,fromOut,variables,customTitle,runType,anonymous,formId).then(res => 
+let anonymous = false;
+let formId = null;
+absoluteMethodHelper.runProcess(processGroupID,processID,roleID,userID,fromOut,variables,customTitle,runType,anonymous,formId).then(res =>
     {
       console.log(res);
-      // const userTaskData = res.content?.Content?.TaskElementResult?.ProcessFlowModel; 
+      // const userTaskData = res.content?.Content?.TaskElementResult?.ProcessFlowModel;
       // const { RecordID } = res.content?.Content?.TaskElementResult;
-      // const { ReferenceID, ProcessCreationID } = userTaskData; 
+      // const { ReferenceID, ProcessCreationID } = userTaskData;
       // _self: باز شدن فرم در پنجره فعلی (پیشفرض)
       // _blank: باز شدن فرم در پنجره / تب جدید
-      // _top: باز شدن فرم در صفحه فعلی بصورت تمام صفحه 
-      // userTaskData.target = "_self"; 
+      // _top: باز شدن فرم در صفحه فعلی بصورت تمام صفحه
+      // userTaskData.target = "_self";
       // افزودن رکورد آی دی فرم
-      // userTaskData.FormsRecordID = RecordID; 
+      // userTaskData.FormsRecordID = RecordID;
       // if (!userTaskData) {
             // toast.show('error', 'فرآیند اجرا شده دارای فرم نمی باشد.');
             // return;
@@ -2555,13 +2412,13 @@ absoluteMethodHelper.runProcess(processGroupID,processID,roleID,userID,fromOut,v
 
       // new serviceManager().formView(userTaskData, ReferenceID, ProcessCreationID, "i");
       })
-      .catch(ex => 
+      .catch(ex =>
       {
             toast.show('error', translate('OperationFailed'), ex.message);
       });
 ```
 
-شروع فرایند به‌صورت سرویس
+#### شروع فرایند به‌صورت سرویس
 
 در این نوع فرآیند از ابتدا تا پایان هیچ نود بازدارنده ای وجود ندارد و فرآیند بدون وقفه به پایان میرسد
 
@@ -2583,16 +2440,16 @@ absoluteMethodHelper.runProcess(processGroupID,processID,roleID,userID,fromOut,v
 
 ```
 absoluteMethodHelper.runProcessWithVerbosityLevel({
-        processGroupID : 4110, 
-        variables:[{Name:"variableNumber1",Value:"someValue"}], 
+        processGroupID : 4110,
+        variables:[{Name:"variableNumber1",Value:"someValue"}],
         customTitle:'a title for process creation',
         runType:RunProcessType.MessageStartEvent,
-        anonymous:false, 
-        formId:null, 
-        verboseLevel:0  
-    }).then(res => 
+        anonymous:false,
+        formId:null,
+        verboseLevel:0
+    }).then(res =>
         {
-            console.log(res);         
+            console.log(res);
         })
     .catch(ex =>
         {
@@ -2600,24 +2457,18 @@ absoluteMethodHelper.runProcessWithVerbosityLevel({
         });
 ```
 
-ادامه فرایند با Message — روش جاری
+---
+
+#### ادامه فرایند با Message — روش جاری
 
 اگر در فرایند Message Boundary/Event مرتبط وجود داشته باشد، متد `continueProcessByMessageWithVerbosityLevel(...)` را برای ادامه فرایند آموزش می‌دهد.
 
-پارامتر
-کاربرد
-
-`processCreationID`
-شناسه نمونه فرایند
-
-`stepID`
-گام فرایند که Message Event در آن قرار دارد
-
-`variables`
-متغیرهای ارسالی به فرایند
-
-`verboseLevel`
-همان سطح جزئیات 0 تا 6 که در بخش شروع فرایند توضیح داده شد
+| پارامتر | کاربرد |
+| --- | --- |
+| `processCreationID` | شناسه نمونه فرایند |
+| `stepID` | گام فرایند که Message Event در آن قرار دارد |
+| `variables` | متغیرهای ارسالی به فرایند |
+| `verboseLevel` | همان سطح جزئیات 0 تا 6 که در بخش شروع فرایند توضیح داده شد |
 
 ```
 let processCreationID = 52160;
@@ -2626,25 +2477,25 @@ let variables = [{Name:"variableNumber1",Value:"someValue"}];
 let verboseLevel = 6;
 absoluteMethodHelper
     .continueProcessByMessageWithVerbosityLevel(processCreationID,stepID,variables,verboseLevel)
-    .then(res => 
+    .then(res =>
         {
             console.log(res);
-            // جهت باز کردن فرم پس ادامه فرآیند می توانید از کد های زیر استفاده کنید 
-            // const userTaskData = res.content?.Content?.TaskElementResult?.ProcessFlowModel; 
+            // جهت باز کردن فرم پس ادامه فرآیند می توانید از کد های زیر استفاده کنید
+            // const userTaskData = res.content?.Content?.TaskElementResult?.ProcessFlowModel;
             // const { RecordID } = res.content?.Content?.TaskElementResult;
-            // const { ReferenceID, ProcessCreationID } = userTaskData; 
+            // const { ReferenceID, ProcessCreationID } = userTaskData;
             // _self: باز شدن فرم در پنجره فعلی (پیشفرض)
             // _blank: باز شدن فرم در پنجره / تب جدید
-            // _top: باز شدن فرم در صفحه فعلی بصورت تمام صفحه 
-            // userTaskData.target = "_self"; 
+            // _top: باز شدن فرم در صفحه فعلی بصورت تمام صفحه
+            // userTaskData.target = "_self";
             // افزودن رکورد آی دی فرم
-            // userTaskData.FormsRecordID = RecordID; 
+            // userTaskData.FormsRecordID = RecordID;
             // if (!userTaskData) {
                   // toast.show('error', 'فرآیند اجرا شده دارای فرم نمی باشد.');
                   // return;
             // };
 
-            // new serviceManager().formView(userTaskData, ReferenceID, ProcessCreationID, "i");              
+            // new serviceManager().formView(userTaskData, ReferenceID, ProcessCreationID, "i");
         })
     .catch(ex =>
         {
@@ -2652,7 +2503,7 @@ absoluteMethodHelper
         });
 ```
 
-ادامه فرایند — روش Legacy برای نسخه‌های 2.1.5.131 و پایین‌تر
+#### ادامه فرایند — روش Legacy برای نسخه‌های 2.1.5.131 و پایین‌تر
 
 این روش برای سامانه‌هایی با نسخه 2.1.5.131 و پایین‌تر می باشد
 
@@ -2665,36 +2516,38 @@ absoluteMethodHelper
 **مثال :**
 
 ```
-let processCreationID = 52160; 
-let stepID = 11234; 
-let variables = [{Name:"RoleId",Value:curentRoleId}]; 
+let processCreationID = 52160;
+let stepID = 11234;
+let variables = [{Name:"RoleId",Value:curentRoleId}];
 absoluteMethodHelper
     .continueProcessWithMessage(processCreationID,stepID,variables)
-    .then(res => 
+    .then(res =>
         {
             console.log(res);
-            // جهت باز کردن فرم پس ادامه فرآیند می توانید از کد های زیر استفاده کنید 
-            // const userTaskData = res.content?.Content?.TaskElementResult?.ProcessFlowModel; 
+            // جهت باز کردن فرم پس ادامه فرآیند می توانید از کد های زیر استفاده کنید
+            // const userTaskData = res.content?.Content?.TaskElementResult?.ProcessFlowModel;
             // const { RecordID } = res.content?.Content?.TaskElementResult;
-            // const { ReferenceID, ProcessCreationID } = userTaskData; 
+            // const { ReferenceID, ProcessCreationID } = userTaskData;
             // _self: باز شدن فرم در پنجره فعلی (پیشفرض)
             // _blank: باز شدن فرم در پنجره / تب جدید
-            // _top: باز شدن فرم در صفحه فعلی بصورت تمام صفحه 
-            // userTaskData.target = "_self"; 
+            // _top: باز شدن فرم در صفحه فعلی بصورت تمام صفحه
+            // userTaskData.target = "_self";
             // افزودن رکورد آی دی فرم
-            // userTaskData.FormsRecordID = RecordID; 
+            // userTaskData.FormsRecordID = RecordID;
             // if (!userTaskData) {
                   // toast.show('error', 'فرآیند اجرا شده دارای فرم نمی باشد.');
                   // return;
             // };
 
-            // new serviceManager().formView(userTaskData, ReferenceID, ProcessCreationID, "i");              
+            // new serviceManager().formView(userTaskData, ReferenceID, ProcessCreationID, "i");
         })
     .catch(ex =>
         {
             toast.show('error', translate('OperationFailed'), ex.message);
         });
 ```
+
+---
 
 ### Throw و Catch کردن Signal Eventهای فرآیند
 
@@ -2707,11 +2560,11 @@ absoluteMethodHelper
 **مثال :**
 
 ```
-let signalKey = 'SignalNumber7'; 
+let signalKey = 'SignalNumber7';
 let variables = [{Name:"variableNumber1",Value:"someValue"}]; // متغییری که به فرآیند ارسال می شود
 absoluteMethodHelper
     .throwProcessSignal(signalKey,variables)
-    .then(res => 
+    .then(res =>
         {
             console.log(res);
         })
@@ -2721,9 +2574,11 @@ absoluteMethodHelper
         });
 ```
 
+---
+
 ### کار با گزارش و قالب چاپ در absoluteMethodHelper
 
-بازکردن گزارش جدولی
+#### بازکردن گزارش جدولی
 
 با استفاده از دستور زیر در Custom JS می توان گزارش های جدولی را باز کرد
 
@@ -2748,11 +2603,11 @@ absoluteMethodHelper
 
 **ResourceId :** شناسه منبع استفاده شده در گزارش ، این شناسه در پنل مشاهده گزارش و در بالای صفحه pop up قابل مشاهده می باشد
 
-محل نمایش ResourceId در گزارش
+![محل نمایش ResourceId در گزارش](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=08CA4A9D-69DC-4BD1-A7D3-33D367B341CB.png)
 
 در صورتی که گزارش دارای چند منبع داده باشد همانند تصویر زیر ResourceId در کنار عنوان هر منبع داده درج شده است
 
-نمایش ResourceId برای گزارش دارای چند منبع داده
+![نمایش ResourceId برای گزارش دارای چند منبع داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=AA871A9A-9FF0-4E61-9ACB-690E95990E90.png)
 
 **مثال :**
 
@@ -2768,7 +2623,9 @@ absoluteMethodHelper.openReport(
 )
 ```
 
-دریافت خروجی قالب چاپ
+---
+
+#### دریافت خروجی قالب چاپ
 
 از متد زیر برای دریافت خروجی از قالب چاپ طراحی شده برای یک گزارش استفاده می شود. خروجی قالب چاپ می تواند بصورت pdf و یا jpg توسط این متد دریافت شود.
 
@@ -2782,7 +2639,7 @@ absoluteMethodHelper.generateStimulExport(
         exportAccessId: EXPORT_ACCESS_ID,
         exportType: EXPORT_TYPE,
     }
-) 
+)
 ```
 
 پارامتر های ورودی این متد عبارتند از:
@@ -2808,9 +2665,11 @@ var paramList = [{
 absoluteMethodHelper.generateStimulExport(20, paramList, 'pdf');
 ```
 
+---
+
 ### کار با فرم در absoluteMethodHelper
 
-1.باز کردن فرم از طریق absoluteMethodHelper :
+#### 1.باز کردن فرم از طریق absoluteMethodHelper :
 
 با استفاده از تابع زیر می‌توانید فرم فرم‌ساز را باز کنید:
 
@@ -2818,45 +2677,26 @@ absoluteMethodHelper.generateStimulExport(20, paramList, 'pdf');
 absoluteMethodHelper.openForm(FormId, RecordId = -1, Options = {})
 ```
 
-- پارامتر FormId در واقع شناسه فرم شما را مشخص میکند.
-
-- پارامتر RecordId شناسه رکورد شما را مشخص میکند که اختیاری و به طور پیش فرض برابر با -1 است.
-
-- پارامتر Options به صورت Object است و یک سری تنظیماتی در اختیار شما قرار میدهد که در ادامه به آن تنظیمات اشاره میکنیم:
-
-target: در صورتی که تنظیم openMode برابر با page باشد این تنظیم مشخص میکند که فرم در صفحه فعلی باز شود یا صفحه جدید. مقادیر قابل قبول:
-
-self: صفحه فعلی
-
-- blank: صفحه جدید
-
-- openMode: مشخص میکند که فرم به چه صورتی باز شود، مقادیر قابل قبول:
-
-popup: فرم به صورت popup باز خواهد شد.
-
-- page: فرم در تب مرورگر باز خواهد شد.
-
-- onSubmitSuccess: یک تابع میگیرد و موقعی که فرم باز شده با موفقیت ارسال شود تابع اجرا خواهد شد.
-
-- popupWidth: در صورتی که تنظیم openMode برابر با popup باشد این تنظیم مشخص میکند که عرض popup چقدر باشد.
-
-- popupHeight: در صورتی که تنظیم openMode برابر با popup باشد این تنظیم مشخص میکند که ارتفاع popup چقدر باشد.
-
-- onShowing: یک تابع میگیرد و در صورتی که تنظیم openMode برابر با popup باشد آن تابع موقع نمایش داده شدن popup اجرا خواهد شد.
-
-- onShownPopup: یک تابع میگیرد و در صورتی که تنظیم openMode برابر با popup باشد آن تابع موقعی که popup کاملا نمایش داده شد اجرا خواهد شد.
-
-- onHidden: یک تابع میگیرد و در صورتی که تنظیم openMode برابر با popup باشد آن تابع موقعی که popup بسته شد اجرا خواهد شد.
-
-- onCloseByButton: یک تابع میگیرد و موقعی که فرم باز شده با استفاده از فیلد دکمه بسته شد اجرا می شود.
-
-- anonymous: مشخص میکند که آیا فرم در حالت ناشناس باز شود یا خیر.
-
-- showMode: مشخص میکند که فرم در حالت نمایشی (فقط خواندنی) باز شود یا خیر.
-
-- queryString: به صورت رشته است و در صورتی که تنظیم openMode برابر با page باشد با استفاده از این تنظیم می‌توانید به صفحه جدید باز شده query string پاس بدهید.
-
-- params: به صورت object است و با استفاده از این تنظیم می‌توانید به فرم خود پارامتر پاس بدهید و داخل فرم با استفاده از `viewModel.getParam('param name')` به پارامتر خود دسترسی داشته باشید.
+-   پارامتر FormId در واقع شناسه فرم شما را مشخص میکند.
+-   پارامتر RecordId شناسه رکورد شما را مشخص میکند که اختیاری و به طور پیش فرض برابر با -1 است.
+-   پارامتر Options به صورت Object است و یک سری تنظیماتی در اختیار شما قرار میدهد که در ادامه به آن تنظیمات اشاره میکنیم:
+    -   target: در صورتی که تنظیم openMode برابر با page باشد این تنظیم مشخص میکند که فرم در صفحه فعلی باز شود یا صفحه جدید. مقادیر قابل قبول:
+        -   self: صفحه فعلی
+        -   blank: صفحه جدید
+    -   openMode: مشخص میکند که فرم به چه صورتی باز شود، مقادیر قابل قبول:
+        -   popup: فرم به صورت popup باز خواهد شد.
+        -   page: فرم در تب مرورگر باز خواهد شد.
+    -   onSubmitSuccess: یک تابع میگیرد و موقعی که فرم باز شده با موفقیت ارسال شود تابع اجرا خواهد شد.
+    -   popupWidth: در صورتی که تنظیم openMode برابر با popup باشد این تنظیم مشخص میکند که عرض popup چقدر باشد.
+    -   popupHeight: در صورتی که تنظیم openMode برابر با popup باشد این تنظیم مشخص میکند که ارتفاع popup چقدر باشد.
+    -   onShowing: یک تابع میگیرد و در صورتی که تنظیم openMode برابر با popup باشد آن تابع موقع نمایش داده شدن popup اجرا خواهد شد.
+    -   onShownPopup: یک تابع میگیرد و در صورتی که تنظیم openMode برابر با popup باشد آن تابع موقعی که popup کاملا نمایش داده شد اجرا خواهد شد.
+    -   onHidden: یک تابع میگیرد و در صورتی که تنظیم openMode برابر با popup باشد آن تابع موقعی که popup بسته شد اجرا خواهد شد.
+    -   onCloseByButton: یک تابع میگیرد و موقعی که فرم باز شده با استفاده از فیلد دکمه بسته شد اجرا می شود.
+    -   anonymous: مشخص میکند که آیا فرم در حالت ناشناس باز شود یا خیر.
+    -   showMode: مشخص میکند که فرم در حالت نمایشی (فقط خواندنی) باز شود یا خیر.
+    -   queryString: به صورت رشته است و در صورتی که تنظیم openMode برابر با page باشد با استفاده از این تنظیم می‌توانید به صفحه جدید باز شده query string پاس بدهید.
+    -   params: به صورت object است و با استفاده از این تنظیم می‌توانید به فرم خود پارامتر پاس بدهید و داخل فرم با استفاده از `viewModel.getParam('param name')` به پارامتر خود دسترسی داشته باشید.
 
 **مثال :**
 
@@ -2871,12 +2711,14 @@ absoluteMethodHelper.openForm(
           ShowMessages();
       },
       onShowing: function (event) {
-          loaderDevko.viewModel.fields.FK_MessageTempIDConfig.value(MessageTempID); // مقدار دهی در فرم دوم که به صورت پاپ آپ باز می شود 
+          loaderDevko.viewModel.fields.FK_MessageTempIDConfig.value(MessageTempID); // مقدار دهی در فرم دوم که به صورت پاپ آپ باز می شود
           loaderDevko.viewModel.fields.FK_CitizenIdConfig.value(CitizenId);
       }
   }
 )
 ```
+
+---
 
 ## کار با Toast، Alert و Confirm
 
@@ -2888,13 +2730,10 @@ toast.show('success', 'Hello world !');
 
 پارامتر اول نوع Toast و پارامتر دوم پیام است. نوع Toast:
 
-- `success`: سبز، برای حالت موفقیت‌آمیز.
-
-- `error`: قرمز، برای خطا یا پیام مهم.
-
-- `info`: آبی، برای پیام‌های اطلاعاتی.
-
-- `warning`: زرد، برای هشدار.
+1.  `success`: سبز، برای حالت موفقیت‌آمیز.
+2.  `error`: قرمز، برای خطا یا پیام مهم.
+3.  `info`: آبی، برای پیام‌های اطلاعاتی.
+4.  `warning`: زرد، برای هشدار.
 
 ### مدیریت خطای Provider در الگوی جاری
 
@@ -2912,7 +2751,8 @@ absoluteMethodHelper
     });
 ```
 
-**[وابسته به نسخه/استقرار]** در نمونه‌های قدیمی ممکن است بررسی `result.HasError` داخل `.then(...)` دیده شود. برای Helper جاری، `.catch(...)` مرجع است.
+> [!WARNING]
+> **\[وابسته به نسخه/استقرار\]** در نمونه‌های قدیمی ممکن است بررسی `result.HasError` داخل `.then(...)` دیده شود. برای Helper جاری، `.catch(...)` مرجع است.
 
 ### نمایش Alert
 
@@ -2940,9 +2780,7 @@ DevExpress.ui.dialog.confirm('از حذف این داده اطمینان دار�
 
 [مستندات Dialog در DevExtreme](https://js.devexpress.com/jQuery/Documentation/ApiReference/Common/Utils/ui/dialog/)
 
-> 
-
-**مرجع فنی:** `alert(message, title)` یک PromiseLike برمی‌گرداند که بعد از بستن Alert تکمیل می‌شود. `confirm(message, title)` نیز PromiseLike برمی‌گرداند و نتیجه آن Boolean است؛ همین رفتار مبنای استفاده از `.done(isOK => ...)` در نمونه‌های بالا است.
+> **مرجع فنی:** `alert(message, title)` یک PromiseLike برمی‌گرداند که بعد از بستن Alert تکمیل می‌شود. `confirm(message, title)` نیز PromiseLike برمی‌گرداند و نتیجه آن Boolean است؛ همین رفتار مبنای استفاده از `.done(isOK => ...)` در نمونه‌های بالا است.
 
 ## برنامه‌نویسی ناهمزمان در JavaScript
 
@@ -2962,19 +2800,16 @@ DevExpress.ui.dialog.confirm('از حذف این داده اطمینان دار�
 
 ### چرا برنامه نویسی ناهمزمان مهم است؟
 
-- کارایی بهتر: اگر برنامه شما برای دریافت داده از یک سرور منتظر بماند، در این مدت هیچ کار دیگری انجام نخواهد داد. اما با برنامه نویسی ناهمزمان، برنامه می‌تواند در همین حین به انجام کارهای دیگر بپردازد.
-
-- رابط کاربری روان‌تر: در برنامه‌های تحت وب، اگر درخواست‌های سرور زمان زیادی ببرد، رابط کاربری برای کاربر یخ می‌زند. با ناهمزمانی، کاربر می‌تواند در حین بارگذاری داده‌ها، با سایر بخش‌های برنامه تعامل داشته باشد.
+-   کارایی بهتر: اگر برنامه شما برای دریافت داده از یک سرور منتظر بماند، در این مدت هیچ کار دیگری انجام نخواهد داد. اما با برنامه نویسی ناهمزمان، برنامه می‌تواند در همین حین به انجام کارهای دیگر بپردازد.
+-   رابط کاربری روان‌تر: در برنامه‌های تحت وب، اگر درخواست‌های سرور زمان زیادی ببرد، رابط کاربری برای کاربر یخ می‌زند. با ناهمزمانی، کاربر می‌تواند در حین بارگذاری داده‌ها، با سایر بخش‌های برنامه تعامل داشته باشد.
 
 ### چگونه ناهمزمان بودن را در JavaScript پیاده‌سازی می‌کنیم؟
 
 JavaScript روش‌های مختلفی برای پیاده‌سازی ناهمزمان بودن دارد، از جمله:
 
-- Callbacks: قدیمی‌ترین روش برای مدیریت ناهمزمان بودن است.
-
-- Promises: روشی مدرن‌تر و قدرتمندتر برای مدیریت ناهمزمان بودن است.
-
-- Async/Await: سینتکسی ساده‌تر برای کار با Promises است.
+-   Callbacks: قدیمی‌ترین روش برای مدیریت ناهمزمان بودن است.
+-   Promises: روشی مدرن‌تر و قدرتمندتر برای مدیریت ناهمزمان بودن است.
+-   Async/Await: سینتکسی ساده‌تر برای کار با Promises است.
 
 ### برنامه نویسی ناهمزمان با استفاده از Callback function
 
@@ -3007,11 +2842,9 @@ Promise در JavaScript یک شیء است که نشان‌دهنده نتیجه
 
 یک Promise می‌تواند در سه حالت مختلف باشد:
 
-- Pending: عملیات هنوز در حال انجام است و نتیجه مشخص نیست.
-
-- Fulfilled: عملیات با موفقیت انجام شده و نتیجه مشخص شده است.
-
-- Rejected: عملیاتی با شکست مواجه شده و خطایی رخ داده است.
+-   Pending: عملیات هنوز در حال انجام است و نتیجه مشخص نیست.
+-   Fulfilled: عملیات با موفقیت انجام شده و نتیجه مشخص شده است.
+-   Rejected: عملیاتی با شکست مواجه شده و خطایی رخ داده است.
 
 مثال:
 
@@ -3044,19 +2877,15 @@ fetchData('https://foo.bar/...')
 
 همانطور که در مثال بالا مشاهده میکنید برای استفاده از یک Promise، از متدهای then() و catch() استفاده می‌کنیم.
 
-- then(): زمانی که Promise با موفقیت انجام شد، این تابع فراخوانی می‌شود.
-
-- catch(): زمانی که Promise با شکست مواجه شد، این تابع فراخوانی می‌شود.
-
-- finally(): این تابع در هر زمانی اجرا می‌شود، چه Promise با موفق اجرا شود چه با شکست مواجه شود.
+-   then(): زمانی که Promise با موفقیت انجام شد، این تابع فراخوانی می‌شود.
+-   catch(): زمانی که Promise با شکست مواجه شد، این تابع فراخوانی می‌شود.
+-   finally(): این تابع در هر زمانی اجرا می‌شود، چه Promise با موفق اجرا شود چه با شکست مواجه شود.
 
 ### مزایای Promise:
 
-- خوانایی بهتر: کدهای ناهمزمان را به صورت زنجیره‌ای و خواناتر می‌نویسیم.
-
-- مدیریت بهتر خطاها: با استفاده از catch() می‌توانیم خطاهای رخ داده را به راحتی مدیریت کنیم.
-
-- قابلیت ترکیب: می‌توانیم چندین Promise را با هم ترکیب کنیم.
+-   خوانایی بهتر: کدهای ناهمزمان را به صورت زنجیره‌ای و خواناتر می‌نویسیم.
+-   مدیریت بهتر خطاها: با استفاده از catch() می‌توانیم خطاهای رخ داده را به راحتی مدیریت کنیم.
+-   قابلیت ترکیب: می‌توانیم چندین Promise را با هم ترکیب کنیم.
 
 ### Async/Await:
 
@@ -3201,7 +3030,7 @@ async function loadIndependentData() {
 }
 ```
 
-اجرای هم‌زمان Providerهای مستقل
+#### اجرای هم‌زمان Providerهای مستقل
 
 وقتی عملیات دوم به نتیجه عملیات اول وابسته است، اجرای ترتیبی با `await` خوانایی بیشتری نسبت به Promiseهای تودرتو دارد.
 
@@ -3230,7 +3059,7 @@ async function loadDependentData(viewModel) {
 }
 ```
 
-اجرای ترتیبی دو عملیات وابسته
+#### اجرای ترتیبی دو عملیات وابسته
 
 در این الگو، Hook تا مشخص‌شدن نتیجه Confirm یک Promise برمی‌گرداند و مقدار Boolean نهایی تعیین می‌کند ارسال ادامه پیدا کند یا متوقف شود.
 
@@ -3245,7 +3074,7 @@ export const beforeSubmit = async function (viewModel) {
 }
 ```
 
-توقف Submit تا دریافت Confirm
+#### توقف Submit تا دریافت Confirm
 
 ### الگوهای ناهمزمان در Custom JS GraphBPMS
 
@@ -3259,17 +3088,17 @@ export const beforeSubmit = async function (viewModel) {
 public class FormScript :BaseFormScript
 {
     public override ResponseModel PreLoad()
-    {   
+    {
         var result = new ResponseModel();
         return result;
     }
     public override ResponseModel BeforeSave()
-    {   
+    {
         var result = new ResponseModel();
         return result;
     }
     public override ResponseModel AfterSave()
-    {   
+    {
         var result = new ResponseModel();
         return result;
     }
@@ -3282,52 +3111,52 @@ public class FormScript :BaseFormScript
     {
         var result = new ResponseModel();
         return result;
-    }   
+    }
 }
 ```
 
 ### متدهای اسکریپت سمت سرور
 
-`PreLoad`
+#### `PreLoad`
 
 قبل از باز شدن فرم اجرا می‌شود و در آن می‌توانید به Query String، شناسه کاربر و شناسه نقش دسترسی داشته باشید.
 
 ```
 public override ResponseModel PreLoad()
-{   
+{
       var result = new ResponseModel();
       //scripts
       return result;
 }
 ```
 
-`BeforeSave`
+#### `BeforeSave`
 
 قبل از ارسال داده‌های فرم به Server و ذخیره آن‌ها فراخوانی می‌شود. در این متد می‌توانید به داده‌های فرم و مقدار فیلدها دسترسی داشته باشید.
 
 ```
 public override ResponseModel BeforeSave()
-{   
+{
       var result = new ResponseModel();
       // scripts
       return result;
 }
 ```
 
-`AfterSave`
+#### `AfterSave`
 
 زمانی اجرا می‌شود که فرم با موفقیت ثبت شود.
 
 ```
 public override ResponseModel AfterSave()
-{   
+{
       var result = new ResponseModel();
       // scripts
       return result;
 }
 ```
 
-`BeforeDelete`
+#### `BeforeDelete`
 
 قبل از حذف رکورد فرم اجرا می‌شود.
 
@@ -3339,7 +3168,7 @@ public override ResponseModel BeforeDelete()
 }
 ```
 
-`AfterDelete`
+#### `AfterDelete`
 
 پس از حذف رکورد فرم اجرا می‌شود.
 
@@ -3353,71 +3182,70 @@ public override ResponseModel AfterDelete()
 
 ### دسترسی به داده‌های فرم در اسکریپت سمت سرور
 
-تنظیم شناسه رکورد پیش‌فرض فرم
+#### تنظیم شناسه رکورد پیش‌فرض فرم
 
 ```
 Functions["SetRecordId"].DynamicInvoke(value);
-// value برابر است با مقدار شناسه رکورد فرم 
+// value برابر است با مقدار شناسه رکورد فرم
 ```
 
-> 
+> اگر برای فرم شناسه رکورد پیش‌فرض تنظیم کرده باشید، فرم در حالت ویرایش باز می‌شود.
 
-اگر برای فرم شناسه رکورد پیش‌فرض تنظیم کرده باشید، فرم در حالت ویرایش باز می‌شود.
-
-دریافت شناسه کاربر
+#### دریافت شناسه کاربر
 
 ```
 var userid = (int)Functions["GetUserID"].DynamicInvoke();
 ```
 
-دریافت شناسه نقش
+#### دریافت شناسه نقش
 
 ```
 var roleid = (int)Functions["GetRoleID"].DynamicInvoke();
 ```
 
-دریافت شناسه سازمان
+#### دریافت شناسه سازمان
 
 ```
 var OrganizationID = (int)Functions["GetOrganizationID"].DynamicInvoke();
 ```
 
-دریافت شناسه فرم
+#### دریافت شناسه فرم
 
 ```
 var formid = (int)Functions["GetFormId"].DynamicInvoke();
 ```
 
-دریافت شناسه رکورد فرم
+#### دریافت شناسه رکورد فرم
 
 ```
 var recordid = (int)Functions["GetRecordId"].DynamicInvoke();
 ```
 
-دریافت Query String
+#### دریافت Query String
 
 ```
-string value = (string)Functions["GetQueryString"].DynamicInvoke("key"); 
+string value = (string)Functions["GetQueryString"].DynamicInvoke("key");
 // در این مثال کلید برابر با key  و مقدار برابر با value  می باشد
 ```
 
-دریافت اطلاعات Task
+#### دریافت اطلاعات Task
 
 ```
 var task = (dynamic)Functions["GetTask"].DynamicInvoke();
 var taskFormTitle = (string)task.FormTitle; // عنوان Task
 ```
 
-**[نیازمند تأیید فنی]** مسیر دقیق دریافت شناسه Task در Build مقصد باید تأیید شود. از `task.FormTitle` فقط برای عنوان Task استفاده کنید و آن را مسیر Task ID در نظر نگیرید.
+> [!WARNING]
+> **\[نیازمند تأیید فنی\]** مسیر دقیق دریافت شناسه Task در Build مقصد باید تأیید شود. از `task.FormTitle` فقط برای عنوان Task استفاده کنید و آن را مسیر Task ID در نظر نگیرید.
 
-دریافت مقدار پیش‌فرض فیلد در فرم
+#### دریافت مقدار پیش‌فرض فیلد در فرم
 
 ```
 var FormData = (JObject)Functions["GetFormData"].DynamicInvoke();
 var value  = (string)FormData["TextField"]; // TextField نام فیلد در پایگاه داده
 ```
 
-تغییر مقدار پیش‌فرض فیلد در فرم
+#### تغییر مقدار پیش‌فرض فیلد در فرم
 
 ```
 var form = (dynamic)Functions["GetForm"].DynamicInvoke();
@@ -3426,14 +3254,14 @@ form["TextField"].TextSetting.DefaultValue = "hello"; //TextField نام فیل�
 
 ### تنظیمات فیلدهای فرم در C# Script
 
-اجباری کردن فیلد
+#### اجباری کردن فیلد
 
 ```
 var form = (dynamic)Functions["GetForm"].DynamicInvoke();
 form["TextField"].Validation.Required = true;
 ```
 
-فقط‌خواندنی کردن فیلد
+#### فقط‌خواندنی کردن فیلد
 
 ```
 var form = (dynamic)Functions["GetForm"].DynamicInvoke();
@@ -3444,7 +3272,7 @@ form["TextField"].Global.Readonly = true;
 
 ```
 var Parameters = new Dictionary<string,string>();
-Parameters.Add("ProviderId","1"); // شناسه منبع داده 
+Parameters.Add("ProviderId","1"); // شناسه منبع داده
 Parameters.Add("ParameterName1","ParameterValue1"); // پارامتر ورودی  منبع داده
 Parameters.Add("ParameterName2","ParameterValue2"); // پارامتر ورودی منبع داده
 var RunProviderResult = (DataTable)Functions["RunProvider"].DynamicInvoke(Parameters);
@@ -3460,15 +3288,14 @@ ProcessParameters.Add("Process","500001"); // شناسه فرآیند
 ProcessParameters.Add("ProcessGroup","2"); // شناسه گروه فرآیند
 ProcessParameters.Add("RunType","500002"); // نوع المان شروع فرآیند
 ProcessParameters.Add("UserID","123"); // کاربر شروع کننده فرآیند
-ProcessParameters.Add("RoleID","123"); // نقش شروع کننده فرآیند 
+ProcessParameters.Add("RoleID","123"); // نقش شروع کننده فرآیند
 ProcessParameters.Add("ProcessTitle","Title"); // عنوان فرآیند
-ProcessParameters.Add("KeepContinue","false"); 
+ProcessParameters.Add("KeepContinue","false");
 var re = Functions["RunProcess"].DynamicInvoke(ProcessParameters);
 ```
 
-- اگر از `ProcessGroup` استفاده کرده‌اید، استفاده از `Process` لازم نیست.
-
-- برای شروع از نوع Message، در توضیح این بخش مقدار `50002` برای `RunType` ذکر شده است، در حالی که نمونه کد مقدار `500002` دارد. این دو مقدار متفاوت‌اند و پیش از استفاده باید مقدار صحیح برای نسخه سامانه تأیید شود.
+-   اگر از `ProcessGroup` استفاده کرده‌اید، استفاده از `Process` لازم نیست.
+-   برای شروع از نوع Message، در توضیح این بخش مقدار `50002` برای `RunType` ذکر شده است، در حالی که نمونه کد مقدار `500002` دارد. این دو مقدار متفاوت‌اند و پیش از استفاده باید مقدار صحیح برای نسخه سامانه تأیید شود.
 
 ## پیوست — فایل نمونه کامل Custom JS در استدیو فرم ساز
 
@@ -3999,81 +3826,35 @@ export const onBeforeDelete = function (container, options) {
 
 برای آشنایی با ساختار داده GeoJSON، تشخیص تغییر مقدار نقشه و دریافت Instance کتابخانه Leaflet، به بخش [الگوهای اختصاصی فیلدهای پیچیده در فرم ساز GraphBPMS](#complex-fields) مراجعه کنید.
 
- 
-
 ### مفاهیم لایه‌ها و پارامترهای ورودی متدها
 
 برای فراخوانی هر متد روی نقشه، باید نام فیلد نقشه و شناسه لایه‌ای که در تنظیمات فیلد تعریف شده است را بدانید. در همه نمونه‌کدهای این بخش فرض شده نام فیلد نقشه `mapField` است و فراخوانی‌ها از طریق `viewModel` انجام می‌شوند.
 
-پارامتر ورودی
-نوع داده
-مفهوم و راهنمای تنظیم
+| پارامتر ورودی | نوع داده | مفهوم و راهنمای تنظیم |
+| --- | --- | --- |
+| `fieldName` | String | نام یکتای فیلد نقشه در فرم؛ مانند `"mapField"`. |
+| `fieldParentName` | String | null | اگر فیلد در فرم اصلی است مقدار `null` بگذارید. اگر داخل SubForm است، نام همان SubForm (مانند `"details"`) را قرار دهید. |
+| `layerId` | String | شناسه لایه‌ای که در تنظیمات فیلد نقشه برای آن تعریف شده است (مثال: `"pointLayer"`). |
+| `layerId1` / `layerId2` | String | شناسه دو لایه‌ای که قصد مقایسه، ترکیب یا بررسی تداخل آن‌ها را دارید. |
+| `radiusInMeters` | Number | شعاع دایره بر حسب متر (مثال: `100` به معنی شعاع 100 متر). |
+| `keepPreviousLayers` | Boolean | تعیین وضعیت لایه‌های اولیه پس از عملیات هندسی؛ `true` یعنی لایه‌های اصلی حفظ شوند و `false` یعنی لایه‌های مبنا حذف شوند و فقط لایه نتیجه باقی بماند. |
 
-`fieldName`
-String
-نام یکتای فیلد نقشه در فرم؛ مانند `"mapField"`.
-
-`fieldParentName`
-String | null
-اگر فیلد در فرم اصلی است مقدار `null` بگذارید. اگر داخل SubForm است، نام همان SubForm (مانند `"details"`) را قرار دهید.
-
-`layerId`
-String
-شناسه لایه‌ای که در تنظیمات فیلد نقشه برای آن تعریف شده است (مثال: `"pointLayer"`).
-
-`layerId1` / `layerId2`
-String
-شناسه دو لایه‌ای که قصد مقایسه، ترکیب یا بررسی تداخل آن‌ها را دارید.
-
-`radiusInMeters`
-Number
-شعاع دایره بر حسب متر (مثال: `100` به معنی شعاع 100 متر).
-
-`keepPreviousLayers`
-Boolean
-تعیین وضعیت لایه‌های اولیه پس از عملیات هندسی؛ `true` یعنی لایه‌های اصلی حفظ شوند و `false` یعنی لایه‌های مبنا حذف شوند و فقط لایه نتیجه باقی بماند.
-
-**نمونه تنظیم در SubForm:** اگر فیلد نقشه در SubFormی به نام `details` قرار داشته باشد، پارامتر دوم را به‌جای `null` به‌صورت `"details"` پاس دهید.
-
- 
+> [!NOTE]
+> **نمونه تنظیم در SubForm:** اگر فیلد نقشه در SubFormی به نام `details` قرار داشته باشد، پارامتر دوم را به‌جای `null` به‌صورت `"details"` پاس دهید.
 
 ### انتخاب متد نقشه بر اساس سناریو
 
 جدول زیر بر اساس نیاز شما، نام دقیق متد را مشخص می‌کند:
 
-نیازمندی یا عملیات مورد نظر
-نام متد در viewModel
-نوع خروجی / اثر روی نقشه
-
-تبدیل یک عارضه نقطه‌ای به محدوده دایره‌ای با شعاع مشخص
-`convertPointLayerToCircleLayer`
-جایگزینی لایه نقطه با لایه دایره
-
-محاسبه بخش مشترک و همپوشان دو لایه (اشتراک هندسی)
-`intersectLayers`
-تولید لایه حاصل از تقاطع
-
-کم کردن محدوده لایه دوم از لایه اول (تفاضل هندسی)
-`differenceLayers`
-تولید بخش‌های لایه اول منهای دوم
-
-یکپارچه‌سازی و ترکیب دو محدوده در یک لایه واحد (اجتماع هندسی)
-`unionLayers`
-تولید لایه یکپارچه ترکیبی
-
-حذف کامل یک لایه از صفحه نقشه
-`removeLayer`
-پاک شدن لایه از حافظه و نقشه
-
-بررسی وجود همپوشانی فیزیکی بین دو لایه
-`areTwoLayersOverlap`
-Boolean (`true` / `false`)
-
-روشن/خاموش کردن نمایش فواصل، ابعاد، مساحت یا نزدیک‌ترین عارضه
-`toggle...` (6 متد)
-تغییر وضعیت بصری المان‌های کمکی
-
- 
+| نیازمندی یا عملیات مورد نظر | نام متد در viewModel | نوع خروجی / اثر روی نقشه |
+| --- | --- | --- |
+| تبدیل یک عارضه نقطه‌ای به محدوده دایره‌ای با شعاع مشخص | `convertPointLayerToCircleLayer` | جایگزینی لایه نقطه با لایه دایره |
+| محاسبه بخش مشترک و همپوشان دو لایه (اشتراک هندسی) | `intersectLayers` | تولید لایه حاصل از تقاطع |
+| کم کردن محدوده لایه دوم از لایه اول (تفاضل هندسی) | `differenceLayers` | تولید بخش‌های لایه اول منهای دوم |
+| یکپارچه‌سازی و ترکیب دو محدوده در یک لایه واحد (اجتماع هندسی) | `unionLayers` | تولید لایه یکپارچه ترکیبی |
+| حذف کامل یک لایه از صفحه نقشه | `removeLayer` | پاک شدن لایه از حافظه و نقشه |
+| بررسی وجود همپوشانی فیزیکی بین دو لایه | `areTwoLayersOverlap` | Boolean (`true` / `false`) |
+| روشن/خاموش کردن نمایش فواصل، ابعاد، مساحت یا نزدیک‌ترین عارضه | `toggle...` (6 متد) | تغییر وضعیت بصری المان‌های کمکی |
 
 ### تبدیل لایه نقطه‌ای به دایره (ایجاد بافر محدوده)
 
@@ -4089,30 +3870,22 @@ viewModel.convertPointLayerToCircleLayer(
 );
 ```
 
-**نکته فنی:** متد `convertPointLayerToCircleLayer` منحصراً برای لایه‌های از جنس نقطه (Point) طراحی شده است و نتیجه بلافاصله جایگزین لایه قبلی می‌شود.
-
- 
+> [!NOTE]
+> **نکته فنی:** متد `convertPointLayerToCircleLayer` منحصراً برای لایه‌های از جنس نقطه (Point) طراحی شده است و نتیجه بلافاصله جایگزین لایه قبلی می‌شود.
 
 ### عملیات هندسی دو لایه (اشتراک، تفاضل، اجتماع)
 
 سه متد این بخش دو لایه مجزا را به‌عنوان ورودی دریافت می‌کنند و بر اساس نظریه مجموعه‌ها لایه جدیدی تولید می‌کنند:
 
-عملیات هندسی
-مفهوم خروجی
-
-اشتراک (`intersect`)
-منحصراً محدوده مشترک بین لایه A و لایه B باقی می‌ماند.
-
-تفاضل (`difference`)
-بخش‌هایی از لایه A که درون لایه B قرار ندارند باقی می‌ماند (A - B).
-
-اجتماع (`union`)
-مجموع مساحت‌های پوشش‌داده‌شده توسط A و B یکپارچه می‌شود.
+| عملیات هندسی | مفهوم خروجی |
+| --- | --- |
+| اشتراک (`intersect`) | منحصراً محدوده مشترک بین لایه A و لایه B باقی می‌ماند. |
+| تفاضل (`difference`) | بخش‌هایی از لایه A که درون لایه B قرار ندارند باقی می‌ماند (A - B). |
+| اجتماع (`union`) | مجموع مساحت‌های پوشش‌داده‌شده توسط A و B یکپارچه می‌شود. |
 
 رفتار پارامتر `keepPreviousLayers` در هر سه عملیات یکسان است: اگر `true` باشد، لایه‌های ورودی حذف نمی‌شوند و لایه جدید به آن‌ها اضافه می‌شود؛ اگر `false` باشد، لایه‌های ورودی حذف می‌شوند و لایه حاصل جایگزین آن‌ها می‌شود.
 
- 
-اشتراک دو لایه: `intersectLayers`
+#### اشتراک دو لایه: `intersectLayers`
 
 ```
 viewModel.intersectLayers(
@@ -4120,8 +3893,7 @@ viewModel.intersectLayers(
 );
 ```
 
- 
-تفاضل دو لایه: `differenceLayers`
+#### تفاضل دو لایه: `differenceLayers`
 
 ```
 viewModel.differenceLayers(
@@ -4129,10 +3901,10 @@ viewModel.differenceLayers(
 );
 ```
 
-**اهمیت ترتیب لایه‌ها در تفاضل:** عملیات تفاضل خاصیت جابه‌جایی ندارد؛ عبارت `layer1` منهای `layer2` کاملاً با `layer2` منهای `layer1` متفاوت است. لایه مبنایی که می‌خواهید بخش‌های مازاد آن کسر شود را همیشه در پارامتر اول (`layerId1`) قرار دهید.
+> [!WARNING]
+> **اهمیت ترتیب لایه‌ها در تفاضل:** عملیات تفاضل خاصیت جابه‌جایی ندارد؛ عبارت `layer1` منهای `layer2` کاملاً با `layer2` منهای `layer1` متفاوت است. لایه مبنایی که می‌خواهید بخش‌های مازاد آن کسر شود را همیشه در پارامتر اول (`layerId1`) قرار دهید.
 
- 
-اجتماع دو لایه: `unionLayers`
+#### اجتماع دو لایه: `unionLayers`
 
 ```
 viewModel.unionLayers(
@@ -4140,11 +3912,9 @@ viewModel.unionLayers(
 );
 ```
 
- 
-
 ### حذف لایه و بررسی همپوشانی
 
-حذف یک لایه مشخص از نقشه: `removeLayer`
+#### حذف یک لایه مشخص از نقشه: `removeLayer`
 
 اگر لازم باشد لایه‌ای پس از اتمام پردازش یا انتخاب گزینه‌ای خاص توسط کاربر از روی نقشه برداشته شود:
 
@@ -4152,10 +3922,10 @@ viewModel.unionLayers(
 viewModel.removeLayer("mapField", null, "layer1");
 ```
 
-**شناسه لایه در برابر GUID:** برای حذف یا ارجاع به لایه، فقط نام یا شناسه تعریف‌شده در تنظیمات فیلد نقشه (`layerId`) را وارد کنید؛ نیازی به استخراج GUID داخلی عارضه نیست.
+> [!NOTE]
+> **شناسه لایه در برابر GUID:** برای حذف یا ارجاع به لایه، فقط نام یا شناسه تعریف‌شده در تنظیمات فیلد نقشه (`layerId`) را وارد کنید؛ نیازی به استخراج GUID داخلی عارضه نیست.
 
- 
-بررسی تداخل و همپوشانی دو لایه: `areTwoLayersOverlap`
+#### بررسی تداخل و همپوشانی دو لایه: `areTwoLayersOverlap`
 
 این متد بررسی می‌کند که آیا دو لایه بخش مشترک، تصادم یا همپوشانی دارند یا خیر. خروجی آن مقدار Boolean است (`true` / `false`) و برای شروط اعتبارسنجی (Validation) فرم بسیار کاربردی است:
 
@@ -4163,104 +3933,64 @@ viewModel.removeLayer("mapField", null, "layer1");
 const overlaps = viewModel.areTwoLayersOverlap(
     "mapField", null, "layer1", "layer2"
 );
- 
+
 if (overlaps) {
     alert("خطا: محدوده انتخاب‌شده با لایه ممنوعه همپوشانی دارد!");
 }
 ```
 
- 
-
 ### متدهای تغییر وضعیت نمایش اطلاعات (Toggle)
 
 نام متدهای این گروه با پیشوند `toggle` شروع می‌شود و عملکرد آن‌ها سوئیچی (روشن/خاموش) است؛ با اولین اجرا مقدار روی نقشه نمایش داده می‌شود و با اجرای مجدد پنهان می‌گردد.
 
-متد
-کاربرد
-
-`toggleDistanceForLayers`
-نمایش فاصله بین دو لایه
-
-`toggleNearestForLayer`
-نمایش نزدیک‌ترین لایه
-
-`toggleShowAreaForLayer`
-نمایش مساحت لایه (Area)
-
-`toggleShowRadiusForLayer`
-نمایش شعاع لایه دایره‌ای
-
-`toggleShowCircleCenterCoordinates`
-نمایش مختصات مرکز دایره
-
-`toggleShowLengthForLayer`
-نمایش طول لایه خطی
+| متد | کاربرد |
+| --- | --- |
+| `toggleDistanceForLayers` | نمایش فاصله بین دو لایه |
+| `toggleNearestForLayer` | نمایش نزدیک‌ترین لایه |
+| `toggleShowAreaForLayer` | نمایش مساحت لایه (Area) |
+| `toggleShowRadiusForLayer` | نمایش شعاع لایه دایره‌ای |
+| `toggleShowCircleCenterCoordinates` | نمایش مختصات مرکز دایره |
+| `toggleShowLengthForLayer` | نمایش طول لایه خطی |
 
 ```
 // نمایش فاصله بین دو لایه
 viewModel.toggleDistanceForLayers("mapField", null, "layer1", "layer2");
- 
+
 // نمایش نزدیک‌ترین لایه
 viewModel.toggleNearestForLayer("mapField", null, "point2");
- 
+
 // نمایش مساحت لایه
 viewModel.toggleShowAreaForLayer("mapField", null, "circleLayer");
- 
+
 // نمایش شعاع لایه دایره‌ای
 viewModel.toggleShowRadiusForLayer("mapField", null, "circleLayer");
- 
+
 // نمایش مختصات مرکز دایره
 viewModel.toggleShowCircleCenterCoordinates("mapField", null, "circleLayer");
- 
+
 // نمایش طول لایه خطی
 viewModel.toggleShowLengthForLayer("mapField", null, "lineLayer");
 ```
-
- 
 
 ### عیب‌یابی متدهای نقشه در زمان اجرا
 
 اگر در Console خطا دیدید یا دستورها اجرا نشدند، موارد زیر را به ترتیب بررسی کنید:
 
-مورد کنترلی
-علت احتمالی
-راهکار اصلاحی
-
-نام فیلد نقشه
-فیلد با نام داده‌شده یافت نمی‌شود.
-مطمئن شوید مقدار `fieldName` دقیقاً و با رعایت حروف کوچک و بزرگ با نام فیلد در فرم‌ساز یکسان است.
-
-محل فیلد (والد)
-خطای ارجاع به فیلدهای درون SubForm.
-در فرم اصلی مقدار `fieldParentName` را حتماً `null` بگذارید؛ در صورت قرارگیری در SubForm، نام دقیق آن را به‌صورت رشته درج کنید.
-
-شناسه لایه (`layerId`)
-لایه مورد نظر در کامپوننت نقشه ثبت نشده است.
-بررسی کنید شناسه واردشده دقیقاً در تنظیمات لایه‌های فیلد نقشه ایجاد شده باشد.
-
-نوع و ورودی عملیات
-ناهماهنگی نوع لایه با عملیات درخواستی.
-برای تبدیل به دایره، لایه باید حتماً Point باشد. در متد تفاضل، ترتیب لایه مبنا و لایه کسرشونده را بازبینی کنید.
-
-ناپدید شدن لایه‌ها
-حذف ناخواسته لایه‌های قبلی یا خاموش شدن نمایش.
-در متدهای ترکیب هندسی، مقدار `keepPreviousLayers` را کنترل کنید (`true` بگذارید). در متدهای `toggle`، اجرای مکرر وضعیت را خاموش می‌کند.
-
- 
+| مورد کنترلی | علت احتمالی | راهکار اصلاحی |
+| --- | --- | --- |
+| نام فیلد نقشه | فیلد با نام داده‌شده یافت نمی‌شود. | مطمئن شوید مقدار `fieldName` دقیقاً و با رعایت حروف کوچک و بزرگ با نام فیلد در فرم‌ساز یکسان است. |
+| محل فیلد (والد) | خطای ارجاع به فیلدهای درون SubForm. | در فرم اصلی مقدار `fieldParentName` را حتماً `null` بگذارید؛ در صورت قرارگیری در SubForm، نام دقیق آن را به‌صورت رشته درج کنید. |
+| شناسه لایه (`layerId`) | لایه مورد نظر در کامپوننت نقشه ثبت نشده است. | بررسی کنید شناسه واردشده دقیقاً در تنظیمات لایه‌های فیلد نقشه ایجاد شده باشد. |
+| نوع و ورودی عملیات | ناهماهنگی نوع لایه با عملیات درخواستی. | برای تبدیل به دایره، لایه باید حتماً Point باشد. در متد تفاضل، ترتیب لایه مبنا و لایه کسرشونده را بازبینی کنید. |
+| ناپدید شدن لایه‌ها | حذف ناخواسته لایه‌های قبلی یا خاموش شدن نمایش. | در متدهای ترکیب هندسی، مقدار `keepPreviousLayers` را کنترل کنید (`true` بگذارید). در متدهای `toggle`، اجرای مکرر وضعیت را خاموش می‌کند. |
 
 ### نکات کلیدی
 
-- برای شناسایی فیلد نقشه از **fieldName** و برای مشخص کردن لایه‌ها از **layerId** استفاده کنید.
-
-- در فرم اصلی، همیشه **fieldParentName** برابر `null` است.
-
-- در عملیات تفاضل هندسی (`differenceLayers`)، ترتیب لایه اول و دوم نتیجه را کاملاً تغییر می‌دهد.
-
-- برای حفظ لایه‌های اولیه پس از عملیات هندسی، مقدار **keepPreviousLayers** را برابر `true` قرار دهید.
-
-- همه متدهای با پیشوند **toggle** عملکرد سوئیچی (نمایش / عدم نمایش) دارند.
-
- 
+-   برای شناسایی فیلد نقشه از **fieldName** و برای مشخص کردن لایه‌ها از **layerId** استفاده کنید.
+-   در فرم اصلی، همیشه **fieldParentName** برابر `null` است.
+-   در عملیات تفاضل هندسی (`differenceLayers`)، ترتیب لایه اول و دوم نتیجه را کاملاً تغییر می‌دهد.
+-   برای حفظ لایه‌های اولیه پس از عملیات هندسی، مقدار **keepPreviousLayers** را برابر `true` قرار دهید.
+-   همه متدهای با پیشوند **toggle** عملکرد سوئیچی (نمایش / عدم نمایش) دارند.
 
 ## متدهای اطلاع‌رسانی در absoluteMethodHelper و رویه‌های پویا (Dynamic Notifications)
 
@@ -4272,78 +4002,58 @@ viewModel.toggleShowLengthForLayer("mapField", null, "lineLayer");
 
 برای درک نحوه ارسال پیام در GraphBPMS، باید با ساختار صفحه **«مدیریت رویه‌های اطلاع‌رسانی»** در پنل راهبری پلتفرم آشنا شوید. رویه‌ها در سیستم به دو گروه اصلی تقسیم می‌شوند:
 
-۱) رویه‌های زیرساختی ثابت (Built-in / Native Procedures)
+#### ۱) رویه‌های زیرساختی ثابت (Built-in / Native Procedures)
 
 دو رویه هسته‌ای و پیش‌فرض در کلیه استقرارهای GraphBPMS به‌صورت ثابت، از پیش‌تعریف‌شده و **غیرقابل حذف** وجود دارند:
 
-نام رویه
-شناسه ثابت (ID)
-نوع رویه
-محل نمایش و کارکرد
+| نام رویه | شناسه ثابت (ID) | نوع رویه | محل نمایش و کارکرد |
+| --- | --- | --- | --- |
+| **Portal** | `1` | سیستمی (پرتال) | نمایش اعلان در بخش آیکون زنگوله بالای پورتال وب (اعلان درون‌برنامه‌ای کاربر). |
+| **OS** | `2` | سیستمی (سیستم‌عامل) | ارسال اعلان سیستمی روی دسکتاپ یا Notification Bar گوشی کاربر از طریق Web Push مرورگر. |
 
-**Portal**
-`1`
-سیستمی (پرتال)
-نمایش اعلان در بخش آیکون زنگوله بالای پورتال وب (اعلان درون‌برنامه‌ای کاربر).
-
-**OS**
-`2`
-سیستمی (سیستم‌عامل)
-ارسال اعلان سیستمی روی دسکتاپ یا Notification Bar گوشی کاربر از طریق Web Push مرورگر.
-
-۲) رویه‌های پویای سازمانی (User-Defined Dynamic Procedures)
+#### ۲) رویه‌های پویای سازمانی (User-Defined Dynamic Procedures)
 
 پلتفرم GraphBPMS به دو رویه فوق محدود نیست. راهبران و توسعه‌دهندگان سازمان می‌توانند در صفحه «مدیریت رویه‌های اطلاع‌رسانی» با کلیک روی دکمه **«جدید»**، به تعداد نامحدود رویه اطلاع‌رسانی پویا تعریف کنند.
 
-**شناسه‌های عددی متغیر در رویه‌های پویا:** شناسه عددی (`procedureId`) رویه‌های پویا برخلاف پرتال (1) و سیستم‌عامل (2)، یک مقدار افزایشی (Auto-Increment) در جدول پایگاه‌داده است و بسته به تقدم ساخت رویه‌ها در هر محیط یا هر سرور، می‌تواند مقادیر متفاوتی (نظیر 3، 4، 5، 12 یا ...) باشد. توسعه‌دهنده باید پیش از فراخوانی، شناسه رویه ایجادشده را از ستون «شناسه» در جدول مدیریت رویه‌ها مشاهده و در کدهای خود تنظیم کند.
+> [!WARNING]
+> **شناسه‌های عددی متغیر در رویه‌های پویا:** شناسه عددی (`procedureId`) رویه‌های پویا برخلاف پرتال (1) و سیستم‌عامل (2)، یک مقدار افزایشی (Auto-Increment) در جدول پایگاه‌داده است و بسته به تقدم ساخت رویه‌ها در هر محیط یا هر سرور، می‌تواند مقادیر متفاوتی (نظیر 3، 4، 5، 12 یا ...) باشد. توسعه‌دهنده باید پیش از فراخوانی، شناسه رویه ایجادشده را از ستون «شناسه» در جدول مدیریت رویه‌ها مشاهده و در کدهای خود تنظیم کند.
 
 ### انواع رویه‌های پویا و فیلدهای فرم پیکربندی
 
 هنگام ایجاد یک رویه جدید در سامانه، پنجره ایجاد بسته به **«نوع»** انتخابی، فیلدهای مشخصی را در اختیار شما قرار می‌دهد:
 
-الف) رویه از نوع «منبع داده» (Data Source)
+#### الف) رویه از نوع «منبع داده» (Data Source)
 
 در این حالت، ارسال اعلان به یک **منبع داده (Data Source)** و **Provider** تعریف‌شده در سامانه (نظیر وب‌سرویس پیامک، درگاه ایمیل، وب‌هوک پیام‌رسان‌های بله/ایتا/تلگرام، یا وب‌سرویس‌های سازمانی REST/SOAP) واگذار می‌شود.
 
 فیلدهای فرم ایجاد در پرتال:
 
-- **نام:** عنوان توصیفی رویه (مثلاً «پیامک»، «پست الکترونیک»، «بازو بله»).
+-   **نام:** عنوان توصیفی رویه (مثلاً «پیامک»، «پست الکترونیک»، «بازو بله»).
+-   **نوع:** انتخاب گزینه `منبع داده`.
+-   **منبع داده:** انتخاب منبع داده مورد نظر از میان Data Sourceهای سامانه.
+-   **انتخاب Provider:** تعیین Provider اجرایی منبع داده.
+-   **قالب:** انتخاب قالب متنی اطلاع‌رسانی متصل به این رویه.
+-   **توضیحات:** شرح کارکرد رویه.
+-   **پیش‌فرض:** تعیین وضعیت پیش‌فرض بودن رویه.
 
-- **نوع:** انتخاب گزینه `منبع داده`.
+> [!NOTE]
+> **مکانیزم پارامترهای کاملاً پویا در رویه منبع داده:** کلیدها و مقادیری که در شیء `parameters` در زمان کدنویسی ارسال می‌کنید، دقیقاً به عنوان **پارامترهای ورودی Provider انتخابی** عمل می‌کنند. بنابراین نام فیلدها در `parameters` باید دقیقاً با نام پارامترهای ورودی تعریف‌شده در آن Provider (با رعایت حساسیت به حروف بزرگ و کوچک) یکسان باشد.
 
-- **منبع داده:** انتخاب منبع داده مورد نظر از میان Data Sourceهای سامانه.
-
-- **انتخاب Provider:** تعیین Provider اجرایی منبع داده.
-
-- **قالب:** انتخاب قالب متنی اطلاع‌رسانی متصل به این رویه.
-
-- **توضیحات:** شرح کارکرد رویه.
-
-- **پیش‌فرض:** تعیین وضعیت پیش‌فرض بودن رویه.
-
-**مکانیزم پارامترهای کاملاً پویا در رویه منبع داده:** کلیدها و مقادیری که در شیء `parameters` در زمان کدنویسی ارسال می‌کنید، دقیقاً به عنوان **پارامترهای ورودی Provider انتخابی** عمل می‌کنند. بنابراین نام فیلدها در `parameters` باید دقیقاً با نام پارامترهای ورودی تعریف‌شده در آن Provider (با رعایت حساسیت به حروف بزرگ و کوچک) یکسان باشد.
-
-ب) رویه از نوع «فرآیند» (Process)
+#### ب) رویه از نوع «فرآیند» (Process)
 
 در این حالت، با تحریک رویه، یک پیام ساده ارسال نمی‌شود، بلکه **یک فرآیند سازمانی (BPMN Workflow)** در موتور فرآیندساز GraphBPMS آغاز یا تحریک می‌گردد (مانند فرآیند آغاز اسپرینت، ارجاع خودکار کار به مدیران، یا فرآیند گردش اسناد).
 
 فیلدهای فرم ایجاد در پرتال:
 
-- **نام:** عنوان رویه فرآیندی (مثلاً «ایمیل به مدیران برای اسپرینت جدید»).
+-   **نام:** عنوان رویه فرآیندی (مثلاً «ایمیل به مدیران برای اسپرینت جدید»).
+-   **نوع:** انتخاب گزینه `فرآیند`.
+-   **فرآیند:** انتخاب دیاگرام فرآیند مورد نظر از فهرست فرآیندهای منتشرشده سامانه.
+-   **انتخاب فرآیند:** تعیین نگاشت فرآیندی.
+-   **قالب:** انتخاب قالب اعلان متصل به فرآیند.
+-   **توضیحات:** شرح عملکرد فرآیند.
+-   **پیش‌فرض:** وضعیت پیش‌فرض.
 
-- **نوع:** انتخاب گزینه `فرآیند`.
-
-- **فرآیند:** انتخاب دیاگرام فرآیند مورد نظر از فهرست فرآیندهای منتشرشده سامانه.
-
-- **انتخاب فرآیند:** تعیین نگاشت فرآیندی.
-
-- **قالب:** انتخاب قالب اعلان متصل به فرآیند.
-
-- **توضیحات:** شرح عملکرد فرآیند.
-
-- **پیش‌فرض:** وضعیت پیش‌فرض.
-
-گروه اطلاع‌رسانی (NotificationGroupId)
+#### گروه اطلاع‌رسانی (NotificationGroupId)
 
 برای تفکیک موضوعی پیام‌ها (نظیر پیام‌های مالی، اعلان‌های فرآیندی، هشدارهای امنیتی و پیام‌های عمومی)، شناسه عددی گروه اعلان در مشخصه `NotificationGroupId` قرار می‌گیرد. در صورت عدم تنظیم، سامانه گروه پیش‌فرض پورتال را اعمال می‌کند.
 
@@ -4351,37 +4061,23 @@ viewModel.toggleShowLengthForLayer("mapField", null, "lineLayer");
 
 در کدهای سفارشی کلاینت، دو روش اصلی برای ارسال اعلان در دسترس است:
 
-- **استفاده از متد رسمی `absoluteMethodHelper.sendNotifications`:** روش استاندارد و توصیه‌شده در کلیه فرم‌ها و فرآیندهای استودیو.
-
-- **فراخوانی مستقیم اندپوینت با AJAX (`$.ajax`):** ارسال مستقیم به اندپوینت `POST /DynamicNotification/SendNotifications`؛ این روش در ماژول‌های فرانت‌اند مستقل (Decoupled Modules) برای کنترل کامل روی ترنسپورت شبکه و مدیریت دسته‌ای خطاها کاربرد دارد.
+1.  **استفاده از متد رسمی `absoluteMethodHelper.sendNotifications`:** روش استاندارد و توصیه‌شده در کلیه فرم‌ها و فرآیندهای استودیو.
+2.  **فراخوانی مستقیم اندپوینت با AJAX (`$.ajax`):** ارسال مستقیم به اندپوینت `POST /DynamicNotification/SendNotifications`؛ این روش در ماژول‌های فرانت‌اند مستقل (Decoupled Modules) برای کنترل کامل روی ترنسپورت شبکه و مدیریت دسته‌ای خطاها کاربرد دارد.
 
 ### متد پایه `sendNotifications` و ساختار آرایه `sendTo`
 
 متد `absoluteMethodHelper.sendNotifications` کامل‌ترین و انعطاف‌پذیرترین متد اطلاع‌رسانی سامانه است که قابلیت ارسال هم‌زمان به چندین کاربر و چندین رویه مختلف (سیستمی و پویا) را دارد.
 
-مشخصات شیء ورودی متد:
+#### مشخصات شیء ورودی متد:
 
-ویژگی (Property)
-نوع داده
-توضیحات
+| ویژگی (Property) | نوع داده | توضیحات |
+| --- | --- | --- |
+| `subject` | String | عنوان اعلان؛ مثال: `"پیام جدید"` یا `"یادآوری جلسه"`. |
+| `body` | String | متن اصلی اعلان یا محتوای پیش‌فرض پیام. |
+| `url` | String | آدرس مقصد هنگام کلیک کاربر روی اعلان (مخصوص پرتال و وب‌پوش؛ در سایر رویه‌ها رشته خالی `""` قرار می‌گیرد). |
+| `sendTo` | Array | آرایه‌ای از گیرندگان و رویه‌ها که هر آیتم شامل `procedureId` و `parameters` است. |
 
-`subject`
-String
-عنوان اعلان؛ مثال: `"پیام جدید"` یا `"یادآوری جلسه"`.
-
-`body`
-String
-متن اصلی اعلان یا محتوای پیش‌فرض پیام.
-
-`url`
-String
-آدرس مقصد هنگام کلیک کاربر روی اعلان (مخصوص پرتال و وب‌پوش؛ در سایر رویه‌ها رشته خالی `""` قرار می‌گیرد).
-
-`sendTo`
-Array
-آرایه‌ای از گیرندگان و رویه‌ها که هر آیتم شامل `procedureId` و `parameters` است.
-
-ساختار هر آیتم در آرایه `sendTo`:
+#### ساختار هر آیتم در آرایه `sendTo`:
 
 ```
 {
@@ -4394,7 +4090,7 @@ Array
 
 ### الگوها و مثال‌های کاربردی کدنویسی
 
-مثال ۱: ارسال هم‌زمان به رویه‌های سیستمی (پرتال و وب‌پوش دسکتاپ)
+#### مثال ۱: ارسال هم‌زمان به رویه‌های سیستمی (پرتال و وب‌پوش دسکتاپ)
 
 در رویه‌های ثابت سیستمی (شناسه 1 و 2)، پارامترهای استاندارد شامل `RecipientUserId` (گیرنده کاربر)، `RecipientRoleId` (گیرنده بر مبنای نقش)، `Icon` (آیکون اعلان) و `NotificationGroupId` (گروه اعلان) هستند:
 
@@ -4426,7 +4122,7 @@ const result = await absoluteMethodHelper.sendNotifications({
 });
 ```
 
-مثال ۲: ارسال به رویه‌های پویای مبتنی بر «منبع داده» (مانند پیامک، پیام‌رسان یا ایمیل)
+#### مثال ۲: ارسال به رویه‌های پویای مبتنی بر «منبع داده» (مانند پیامک، پیام‌رسان یا ایمیل)
 
 فرض کنید در پنل مدیریت رویه‌ها، رویه‌ای از نوع منبع داده برای ارسال پیام ایجاد کرده‌اید که شناسه عددی آن در جدول رویه‌ها مثلاً عدد `X` ثبت شده است. بسته به Provider متصل به آن منبع داده، فیلدهای شیء `parameters` را متناظر با ورودی‌های آن Provider مقداردهی می‌کنید:
 
@@ -4507,7 +4203,7 @@ await absoluteMethodHelper.sendNotifications({
 });
 ```
 
-مثال ۳: فراخوانی رویه پویای مبتنی بر «فرآیند» (BPMN Workflow Trigger)
+#### مثال ۳: فراخوانی رویه پویای مبتنی بر «فرآیند» (BPMN Workflow Trigger)
 
 هنگامی که رویه‌ای از نوع **فرآیند** (مانند رویه «ایمیل به مدیران برای اسپرینت جدید») ایجاد می‌شود، فراخوانی آن یک نمونه از فرآیند را در موتور گردش کار استارت می‌زند. فیلدهای شیء `parameters` به عنوان متغیرهای فرآیند (Process Variables) به گره آغازین فرآیند تحویل داده می‌شوند:
 
@@ -4537,7 +4233,7 @@ await absoluteMethodHelper.sendNotifications({
 });
 ```
 
-مثال ۴: ارسال ترکیبی و چندکاناله (Multi-Channel Routing)
+#### مثال ۴: ارسال ترکیبی و چندکاناله (Multi-Channel Routing)
 
 یکی از بزرگ‌ترین مزایای ساختار `sendTo` این است که می‌توانید در یک فراخوانی واحد، پیام را به طور هم‌زمان به رویه‌های سیستمی و رویه‌های پویای منبع داده ارسال نمایید:
 
@@ -4601,7 +4297,8 @@ await absoluteMethodHelper.sendNotificationsByOSProcedureBasedOnRole({
 });
 ```
 
-**محدودیت متدهای میان‌بر:** این چهار متد صرفاً برای رویه ۱ (Portal) و رویه ۲ (OS) پیاده‌سازی شده‌اند و فیلد `NotificationGroupId` را نمی‌پذیرند. برای ارسال به رویه‌های پویا (منبع داده، پیامک، ایمیل، فرآیند) یا تفکیک گروه اعلان، الزامی است از متد جامع `sendNotifications` همراه با ساختار `sendTo` استفاده نمایید.
+> [!WARNING]
+> **محدودیت متدهای میان‌بر:** این چهار متد صرفاً برای رویه ۱ (Portal) و رویه ۲ (OS) پیاده‌سازی شده‌اند و فیلد `NotificationGroupId` را نمی‌پذیرند. برای ارسال به رویه‌های پویا (منبع داده، پیامک، ایمیل، فرآیند) یا تفکیک گروه اعلان، الزامی است از متد جامع `sendNotifications` همراه با ساختار `sendTo` استفاده نمایید.
 
 ### معماری و الگوی ارسال مستقیم با AJAX
 
@@ -4651,17 +4348,14 @@ const sendNotificationAjax = payload =>
         });
     });
 
-### مدیریت اجرای ناهمزمان، کنترل خطا و استانداردهای پایداری
-
+مدیریت اجرای ناهمزمان، کنترل خطا و استانداردهای پایداری
 هنگام ارسال اعلان‌ها در کدهای کلاینت، رعایت اصول زیر ضامن پایداری سیستم خواهد بود:
 
-- **استفاده الزامی از `await`:** کلیه متدهای اطلاع‌رسانی شبکه مبتنی بر Promise هستند؛ فراخوانی آنها باید با `await` و درون تابع `async` انجام شود.
+استفاده الزامی از await: کلیه متدهای اطلاع‌رسانی شبکه مبتنی بر Promise هستند؛ فراخوانی آنها باید با await و درون تابع async انجام شود.
+کد وضعیت HTTP 200: بازگشت وضعیت 200 از سرور به معنای پذیرش و تحویل درخواست به صف پردازش پورتال است. تحویل فیزیکی به درگاه‌های مخابراتی یا سرورهای خارجی به وضعیت شبکه آن سرویس‌دهنده‌ها بستگی دارد.
+ایزولاسیون خطا با بلوک try ... catch: به دلیل وابستگی کانال‌های خارجی (پیامک، ایمیل، وب‌هوک) به سرویس‌دهنده‌های ثالث، خطای شبکه یا قطعی یکی از این درگاه‌ها هرگز نباید مانع از ثبت رکورد فرم اصلی شود؛ بنابراین فراخوانی را همیشه در بلوک try ... catch ایزوله نمایید:
 
-- **کد وضعیت HTTP 200:** بازگشت وضعیت 200 از سرور به معنای پذیرش و تحویل درخواست به صف پردازش پورتال است. تحویل فیزیکی به درگاه‌های مخابراتی یا سرورهای خارجی به وضعیت شبکه آن سرویس‌دهنده‌ها بستگی دارد.
-
-- **ایزولاسیون خطا با بلوک `try ... catch`:** به دلیل وابستگی کانال‌های خارجی (پیامک، ایمیل، وب‌هوک) به سرویس‌دهنده‌های ثالث، خطای شبکه یا قطعی یکی از این درگاه‌ها هرگز نباید مانع از ثبت رکورد فرم اصلی شود؛ بنابراین فراخوانی را همیشه در بلوک `try ... catch` ایزوله نمایید:
-
-`try {
+try {
     const response = await absoluteMethodHelper.sendNotifications({
         subject: "اعلان سیستمی",
         body: "عملیات با موفقیت انجام شد.",
@@ -4678,6 +4372,5 @@ const sendNotificationAjax = payload =>
     // خطای ارسال ثبت می‌شود اما روند ذخیره‌سازی داده‌های اصلی فرم مختل نمی‌گردد
     console.warn("خطا در ارسال اعلان:", error);
 }
-```
 
-`
+```

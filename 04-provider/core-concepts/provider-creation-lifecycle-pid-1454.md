@@ -8,7 +8,7 @@ wikiUrl: "https://wiki.graphbpms.ir/1454"
 breadcrumbs: ["مدیریت منابع داده Provider","آشنایی و شروع کار","چرخه عمومی ساخت Provider"]
 priority: 3
 isCanonical: true
-updatedAt: "2026-10-25T21:33:55"
+updatedAt: "2026-11-22T14:11:08"
 ---
 
 # چرخه عمومی ساخت Provider
@@ -18,33 +18,23 @@ updatedAt: "2026-10-25T21:33:55"
 > 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1454](https://wiki.graphbpms.ir/1454)
 
 # چرخه عمومی ساخت Provider
+
 در این آموزش
-- [4. مراحل مشترک ایجاد Provider](#wiki-provider-lifecycle-section-01)
 
-## 4. مراحل مشترک ایجاد Provider
+-   [4\. مراحل مشترک ایجاد Provider](#wiki-provider-lifecycle-section-01)
 
-- ورود به «مدیریت منابع داده».
+## 4\. مراحل مشترک ایجاد Provider
 
-- انتخاب «ایجاد منبع داده جدید».
-
-- انتخاب خانواده منبع: بانک اطلاعاتی یا وب سرویس.
-
-- انتخاب نوع Provider.
-
-- تعیین عنوان.
-
-- انتخاب منبع پایه در صورت نیاز: Database Connection یا WSDL Service.
-
-- تعریف Query / Procedure / Function / REST / Entity.
-
-- تعیین پارامترهای ورودی.
-
-- تست Provider.
-
-- تعیین یا استخراج فیلدهای خروجی.
-
-- تنظیم Paging در صورت نیاز.
-
-- مشاهده Summary.
-
-- ذخیره.
+1.  ورود به «مدیریت منابع داده».
+2.  انتخاب «ایجاد منبع داده جدید».
+3.  انتخاب خانواده منبع: بانک اطلاعاتی یا وب سرویس.
+4.  انتخاب نوع Provider.
+5.  تعیین عنوان.
+6.  انتخاب منبع پایه در صورت نیاز: Database Connection یا WSDL Service.
+7.  تعریف Query / Procedure / Function / REST / Entity.
+8.  تعیین پارامترهای ورودی.
+9.  تست Provider.
+10.  تعیین یا استخراج فیلدهای خروجی.
+11.  تنظیم Paging در صورت نیاز.
+12.  مشاهده Summary.
+13.  ذخیره.

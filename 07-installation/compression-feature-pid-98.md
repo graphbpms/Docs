@@ -1,6 +1,6 @@
 ---
 id: 98
-title: "قابلیت Compression "
+title: "قابلیت Compression"
 englishTitle: "IIS Compression & Static Asset Optimization"
 category: "07-installation"
 wikiPath: "98"
@@ -8,10 +8,10 @@ wikiUrl: "https://wiki.graphbpms.ir/98"
 breadcrumbs: ["نصب و بروزرسانی سامانه","قابلیت Compression"]
 priority: 3
 isCanonical: true
-updatedAt: "2026-10-25T21:33:55"
+updatedAt: "2026-11-22T14:11:08"
 ---
 
-# قابلیت Compression 
+# قابلیت Compression
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `نصب و بروزرسانی سامانه` ❯ `قابلیت Compression`  
@@ -21,10 +21,14 @@ updatedAt: "2026-10-25T21:33:55"
 
 با توجه به اینکه Compression در سامانه های گراف راه اندازی شده است شما می توانید برای فعال سازی این قابلیت باید وارد IIS شده
 
-ورود به IIS
+![copressonimage.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=92E73C2D-33E1-4246-80F6-21B340CBD90C.png)
+
+*ورود به IIS*
 
 بر روی Compression کلیک کنید
 
-انتخاب گزینه Compression در IIS
+![compressiin.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=36742D2C-301C-4216-A9F4-6B71BE24F561.png)
+
+*انتخاب گزینه Compression در IIS*
 
 و مطابق عکس بالا مقادیر را برای compression تنظیم کنید

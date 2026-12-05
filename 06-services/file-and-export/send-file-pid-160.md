@@ -8,7 +8,7 @@ wikiUrl: "https://wiki.graphbpms.ir/160"
 breadcrumbs: ["سرویس های عمومی گراف","SendFile"]
 priority: 6
 isCanonical: true
-updatedAt: "2026-10-25T21:33:55"
+updatedAt: "2026-11-22T14:11:08"
 ---
 
 # SendFile
@@ -25,41 +25,17 @@ updatedAt: "2026-10-25T21:33:55"
 
 ## مقادیر ورودی
 
-توضیحات
-Position
-Allow null
-Parameter type
-Parameter name
-
-توکن احراز هویت
-Header
-False
-String
-`privateToken`
-
-فایل به فرمت base64
-Body
-False
-String
-`fileContent`
-
-نام فایل به همراه نوع فایل مانند profile.jpg
-Body
-False
-String
-`filename`
+| توضیحات | Position | Allow null | Parameter type | Parameter name |
+| --- | --- | --- | --- | --- |
+| توکن احراز هویت | Header | False | String | `privateToken` |
+| فایل به فرمت base64 | Body | False | String | `fileContent` |
+| نام فایل به همراه نوع فایل مانند profile.jpg | Body | False | String | `filename` |
 
 ## مقادیر خروجی
 
-توضیحات
-Nullable
-Result property type
-Result property name
-
-شناسه فایل در آرشیو
-True
-String
-`Result`
+| توضیحات | Nullable | Result property type | Result property name |
+| --- | --- | --- | --- |
+| شناسه فایل در آرشیو | True | String | `Result` |
 
 جهت مشاهده مستندات استفاده از سرویس های عمومی گراف بر روی لینک زیر کلیک کنید
 

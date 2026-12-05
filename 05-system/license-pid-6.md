@@ -6,9 +6,9 @@ category: "05-system"
 wikiPath: "License"
 wikiUrl: "https://wiki.graphbpms.ir/License"
 breadcrumbs: ["مدیریت سیستم","مدیریت مجوز گراف"]
-priority: 2
+priority: 1
 isCanonical: true
-updatedAt: "2026-10-25T21:33:55"
+updatedAt: "2026-11-23T21:28:40"
 ---
 
 # مدیریت مجوز گراف
@@ -16,5 +16,4 @@ updatedAt: "2026-10-25T21:33:55"
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت سیستم` ❯ `مدیریت مجوز گراف`  
 > 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/License](https://wiki.graphbpms.ir/License)
-
 

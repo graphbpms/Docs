@@ -8,7 +8,7 @@ wikiUrl: "https://wiki.graphbpms.ir/1472"
 breadcrumbs: ["مدیریت منابع داده Provider","اجرای Provider در کد","Error Handling، Transport داخلی، Paging و Lifecycle فرم"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-10-25T21:33:55"
+updatedAt: "2026-11-22T14:11:08"
 ---
 
 # Error Handling، Transport داخلی، Paging و Lifecycle فرم
@@ -18,37 +18,36 @@ updatedAt: "2026-10-25T21:33:55"
 > 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1472](https://wiki.graphbpms.ir/1472)
 
 # Error Handling، Transport داخلی، Paging و Lifecycle فرم
-در این آموزش
-- [44. رفتار خطا در Helper جاری](#wiki-runtime-advanced-section-01)
-- [45. تفاوت با نمونه‌های قدیمی Wiki](#wiki-runtime-advanced-section-02)
-- [46. چه چیزهایی را runProvider خودش انجام می‌دهد؟](#wiki-runtime-advanced-section-03)
-- [47. providerDesigner.runProviderPaging](#wiki-runtime-advanced-section-05)
-- [48. Mapping پارامترهای Paging](#wiki-runtime-advanced-section-07)
-- [48. Custom JS در سطح فرم و محل استفاده از absoluteMethodHelper](#wiki-runtime-advanced-section-08)
-- [49. اجرای Provider در onLoad](#wiki-runtime-advanced-section-09)
-- [50. اجرای Provider قبل از Submit](#wiki-runtime-advanced-section-10)
-- [51. اجرای Provider بعد از Submit موفق](#wiki-runtime-advanced-section-11)
 
-## 44. رفتار خطا در Helper جاری
+در این آموزش
+
+-   [44\. رفتار خطا در Helper جاری](#wiki-runtime-advanced-section-01)
+-   [45\. تفاوت با نمونه‌های قدیمی Wiki](#wiki-runtime-advanced-section-02)
+-   [46\. چه چیزهایی را runProvider خودش انجام می‌دهد؟](#wiki-runtime-advanced-section-03)
+-   [47\. providerDesigner.runProviderPaging](#wiki-runtime-advanced-section-05)
+-   [48\. Mapping پارامترهای Paging](#wiki-runtime-advanced-section-07)
+-   [48\. Custom JS در سطح فرم و محل استفاده از absoluteMethodHelper](#wiki-runtime-advanced-section-08)
+-   [49\. اجرای Provider در onLoad](#wiki-runtime-advanced-section-09)
+-   [50\. اجرای Provider قبل از Submit](#wiki-runtime-advanced-section-10)
+-   [51\. اجرای Provider بعد از Submit موفق](#wiki-runtime-advanced-section-11)
+
+## 44\. رفتار خطا در Helper جاری
 
 در نسخه فعلی بررسی‌شده اگر Response JSON دارای:
 
-```
+```js
 HasError === true
-
 ```
 
 باشد، Helper:
 
-- MessageException را برای نمایش آماده می‌کند؛
-
-- `toast.showResult(result)` را اجرا می‌کند؛
-
-- Promise را Reject می‌کند.
+1.  MessageException را برای نمایش آماده می‌کند؛
+2.  `toast.showResult(result)` را اجرا می‌کند؛
+3.  Promise را Reject می‌کند.
 
 الگوی پیشنهادی برای همین Build:
 
-```
+```js
 absoluteMethodHelper
     .runProvider(PROVIDER_ID)
     .then(result => {
@@ -58,16 +57,15 @@ absoluteMethodHelper
         // GraphBPMS error or network error
         console.error(error);
     });
-
 ```
 
-## 45. تفاوت با نمونه‌های قدیمی Wiki
+## 45\. تفاوت با نمونه‌های قدیمی Wiki
 
-**[وابسته به نسخه/استقرار]**
+**\[وابسته به نسخه/استقرار\]**
 
 در بعضی نمونه‌های Wiki الگوی زیر دیده می‌شود:
 
-```
+```js
 absoluteMethodHelper
     .runProvider(...)
     .then(result => {
@@ -76,54 +74,46 @@ absoluteMethodHelper
             return;
         }
     });
-
 ```
 
 اما Helper فعلی ارسالی `HasError` را Reject می‌کند.
 
 برای پروژه Legacy رفتار Helper همان نسخه کنترل شود؛ برای Build جاری ارسالی، `.catch` جزو الگوی استاندارد است.
 
-## 46. چه چیزهایی را `runProvider` خودش انجام می‌دهد؟
+## 46\. چه چیزهایی را `runProvider` خودش انجام می‌دهد؟
 
 Helper خودش:
 
-- درخواست را به `/Provider/RunProvider` می‌فرستد؛
-
-- Anti-forgery Token را از صفحه دریافت و در Header قرار می‌دهد؛
-
-- برای Request معمولی JSON می‌فرستد؛
-
-- برای Request دارای File از `FormData` استفاده می‌کند؛
-
-- Attachment Response را به `File` تبدیل می‌کند؛
-
-- خطای GraphBPMS را Reject می‌کند.
+-   درخواست را به `/Provider/RunProvider` می‌فرستد؛
+-   Anti-forgery Token را از صفحه دریافت و در Header قرار می‌دهد؛
+-   برای Request معمولی JSON می‌فرستد؛
+-   برای Request دارای File از `FormData` استفاده می‌کند؛
+-   Attachment Response را به `File` تبدیل می‌کند؛
+-   خطای GraphBPMS را Reject می‌کند.
 
 ### نتیجه
 
 در Custom JS مستقیماً Endpoint داخلی را با `fetch` یا `$.ajax` فراخوانی نکنید، مگر API رسمی دیگری برای همان Build مستند شده باشد. API استانداردتر:
 
-```
+```js
 absoluteMethodHelper.runProvider(...)
-
 ```
 
 است.
 
-## 47. `providerDesigner.runProviderPaging`
+## 47\. `providerDesigner.runProviderPaging`
 
 نمونه JavaScript تولیدشده توسط Provider Details برای Providerهای Paging از:
 
-```
+```js
 providerDesigner.runProviderPaging(...)
-
 ```
 
 استفاده می‌کند.
 
 امضای مشاهده‌شده:
 
-```
+```js
 providerDesigner.runProviderPaging(
     providerId,
     parameters,
@@ -133,12 +123,11 @@ providerDesigner.runProviderPaging(
     pagingFilters,
     pagingOrders
 )
-
 ```
 
 نمونه:
 
-```
+```js
 providerDesigner
     .runProviderPaging(
         PROVIDER_ID,
@@ -165,78 +154,47 @@ providerDesigner
     .catch(error => {
         console.warn(error);
     });
-
 ```
 
 ### نکته مهم
 
 `runProviderPaging` در فایل `absoluteMethodHelper.js` فعلی مشاهده نشد.
 
-```
+```text
 Non-Paging Provider
     → absoluteMethodHelper.runProvider
 
 Paging Provider
     → providerDesigner.runProviderPaging
        در Sample Generator فعلی محصول
-
 ```
 
 این دو API را یکی نکنید.
 
-## 48. Mapping پارامترهای Paging
+## 48\. Mapping پارامترهای Paging
 
 اگر Provider با `PagingUseParameters` تنظیم شده باشد، UI فعلی پارامترهای Paging را از لیست پارامترهای عادی جدا می‌کند و از آرگومان‌های Paging مقداردهی می‌کند تا Parameter دوبار ارسال نشود.
 
-## 48. Custom JS در سطح فرم و محل استفاده از absoluteMethodHelper
+## 48\. Custom JS در سطح فرم و محل استفاده از absoluteMethodHelper
 
-در Form Builder سامانه GraphBPMS برای هر فرم می‌توان فایل `Custom JS` تعریف کرد.
-این فایل محل نوشتن منطق‌های JavaScript اختصاصی همان فرم است و از طریق مجموعه‌ای از Hookهای Lifecycle
-به چرخه اجرای فرم متصل می‌شود. این Hookها در زمان‌های مشخصی از عمر فرم فراخوانی می‌شوند؛
-بنابراین می‌توان منطق مورد نیاز را دقیقاً در زمان Load، قبل از Submit، بعد از Submit موفق، هنگام خطای Submit
-و سایر نقاط مستندشده اجرا کرد.
+در Form Builder سامانه GraphBPMS برای هر فرم می‌توان فایل `Custom JS` تعریف کرد. این فایل محل نوشتن منطق‌های JavaScript اختصاصی همان فرم است و از طریق مجموعه‌ای از Hookهای Lifecycle به چرخه اجرای فرم متصل می‌شود. این Hookها در زمان‌های مشخصی از عمر فرم فراخوانی می‌شوند؛ بنابراین می‌توان منطق مورد نیاز را دقیقاً در زمان Load، قبل از Submit، بعد از Submit موفق، هنگام خطای Submit و سایر نقاط مستندشده اجرا کرد.
 
-**رابطه با Provider:**
-از آنجا که `absoluteMethodHelper` در Custom JS فرم قابل استفاده است،
-متد `absoluteMethodHelper.runProvider(...)` نیز می‌تواند داخل همین Lifecycle Hookها فراخوانی شود.
-در نتیجه اجرای Provider محدود به یک دکمه یا رویداد خاص نیست و می‌توان آن را در نقطه مناسب از چرخه فرم قرار داد.
+**رابطه با Provider:** از آنجا که `absoluteMethodHelper` در Custom JS فرم قابل استفاده است، متد `absoluteMethodHelper.runProvider(...)` نیز می‌تواند داخل همین Lifecycle Hookها فراخوانی شود. در نتیجه اجرای Provider محدود به یک دکمه یا رویداد خاص نیست و می‌توان آن را در نقطه مناسب از چرخه فرم قرار داد.
 
-Hook
-زمان اجرا
-نمونه کاربرد Provider
+| Hook | زمان اجرا | نمونه کاربرد Provider |
+| --- | --- | --- |
+| `onLoad` | پس از Load شدن فرم | دریافت داده اولیه، وضعیت‌ها، تنظیمات یا پرکردن/کنترل فیلدها بر اساس خروجی Provider. |
+| `beforeSubmit` | بعد از اقدام کاربر برای ارسال فرم و قبل از ارسال داده به Server | اعتبارسنجی سمت Client با Provider و تصمیم درباره ادامه یا توقف Submit. این Hook می‌تواند `false` یا Promise با مقدار `false` برگرداند. |
+| `onSubmitSuccess` | بعد از Submit موفق فرم | اجرای عملیات تکمیلی وابسته به ثبت موفق فرم؛ برای مثال اجرای Provider دیگری که فقط پس از ذخیره موفق باید انجام شود. |
+| `onSubmitFailed` | در صورت شکست Submit | اجرای منطق تکمیلی یا ثبت/نمایش اطلاعات مرتبط با خطا، در صورت نیاز. |
 
-`onLoad`
-پس از Load شدن فرم
-دریافت داده اولیه، وضعیت‌ها، تنظیمات یا پرکردن/کنترل فیلدها بر اساس خروجی Provider.
+**نکته نام‌گذاری:** برای سناریوی «بعد از ارسال موفق»، Hook مستند GraphBPMS با نام `onSubmitSuccess` استفاده می‌شود.
 
-`beforeSubmit`
-بعد از اقدام کاربر برای ارسال فرم و قبل از ارسال داده به Server
-اعتبارسنجی سمت Client با Provider و تصمیم درباره ادامه یا توقف Submit. این Hook می‌تواند `false` یا Promise با مقدار `false` برگرداند.
+Form Custom JS ← Lifecycle Hook ← absoluteMethodHelper ← runProvider(...) ← Provider Result
 
-`onSubmitSuccess`
-بعد از Submit موفق فرم
-اجرای عملیات تکمیلی وابسته به ثبت موفق فرم؛ برای مثال اجرای Provider دیگری که فقط پس از ذخیره موفق باید انجام شود.
+## 49\. اجرای Provider در `onLoad`
 
-`onSubmitFailed`
-در صورت شکست Submit
-اجرای منطق تکمیلی یا ثبت/نمایش اطلاعات مرتبط با خطا، در صورت نیاز.
-
-**نکته نام‌گذاری:**
-برای سناریوی «بعد از ارسال موفق»، Hook مستند GraphBPMS با نام `onSubmitSuccess` استفاده می‌شود.
-
-Form Custom JS
-←
-Lifecycle Hook
-←
-absoluteMethodHelper
-←
-runProvider(...)
-←
-Provider Result
-
-## 49. اجرای Provider در `onLoad`
-
-```
+```js
 export const onLoad = function (viewModel) {
     absoluteMethodHelper
         .runProvider(PROVIDER_ID)
@@ -252,26 +210,22 @@ export const onLoad = function (viewModel) {
             console.error(error);
         });
 };
-
 ```
 
 کاربرد:
 
-- دریافت داده اولیه؛
-
-- بررسی وضعیت؛
-
-- دریافت تنظیمات؛
-
-- Load یک منبع خارجی.
+-   دریافت داده اولیه؛
+-   بررسی وضعیت؛
+-   دریافت تنظیمات؛
+-   Load یک منبع خارجی.
 
 Provider سنگین را بی‌دلیل در `onLoad` اجرا نکنید؛ این کار زمان باز شدن فرم را افزایش می‌دهد.
 
-## 50. اجرای Provider قبل از Submit
+## 50\. اجرای Provider قبل از Submit
 
 اگر نتیجه Provider باید تعیین کند فرم ارسال شود یا نه:
 
-```
+```js
 export const beforeSubmit = function (viewModel) {
     return absoluteMethodHelper
         .runProvider(
@@ -308,18 +262,15 @@ export const beforeSubmit = function (viewModel) {
             return false;
         });
 };
-
 ```
 
 این الگو با Lifecycle Promise-based فرم سازگار است.
 
-## 51. اجرای Provider بعد از Submit موفق
+## 51\. اجرای Provider بعد از Submit موفق
 
-اگر اجرای Provider باید فقط بعد از ثبت موفق فرم انجام شود، محل مناسب Hook
-`onSubmitSuccess` است. در این حالت ابتدا Submit اصلی فرم با موفقیت انجام می‌شود و سپس
-منطق تکمیلی شما اجرا خواهد شد.
+اگر اجرای Provider باید فقط بعد از ثبت موفق فرم انجام شود، محل مناسب Hook `onSubmitSuccess` است. در این حالت ابتدا Submit اصلی فرم با موفقیت انجام می‌شود و سپس منطق تکمیلی شما اجرا خواهد شد.
 
-```
+```js
 export const onSubmitSuccess = function (viewModel) {
     absoluteMethodHelper
         .runProvider(
@@ -338,10 +289,6 @@ export const onSubmitSuccess = function (viewModel) {
             console.error(error);
         });
 };
-
 ```
 
-**انتخاب Hook مناسب مهم است:**
-اگر نتیجه Provider باید تعیین کند که فرم اصلاً ارسال شود یا نه، از `beforeSubmit` استفاده کنید.
-اگر Provider فقط پس از Submit موفق باید اجرا شود، از `onSubmitSuccess` استفاده کنید.
-اجرای Provider سنگین در `onLoad` نیز باید فقط زمانی انجام شود که واقعاً برای شروع کار فرم لازم است.
+**انتخاب Hook مناسب مهم است:** اگر نتیجه Provider باید تعیین کند که فرم اصلاً ارسال شود یا نه، از `beforeSubmit` استفاده کنید. اگر Provider فقط پس از Submit موفق باید اجرا شود، از `onSubmitSuccess` استفاده کنید. اجرای Provider سنگین در `onLoad` نیز باید فقط زمانی انجام شود که واقعاً برای شروع کار فرم لازم است.

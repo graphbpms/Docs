@@ -8,7 +8,7 @@ wikiUrl: "https://wiki.graphbpms.ir/1494"
 breadcrumbs: ["مدیریت منابع داده Provider","FAQ و مرجع توسعه‌دهنده","نمونه Integration برای File → File"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-10-25T21:33:55"
+updatedAt: "2026-11-22T14:11:08"
 ---
 
 # نمونه Integration برای File → File
@@ -18,14 +18,16 @@ updatedAt: "2026-10-25T21:33:55"
 > 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1494](https://wiki.graphbpms.ir/1494)
 
 # نمونه Integration برای File → File
-در این آموزش
-- [88. الگوی Integration برای File → File](#wiki-file-integration-section-01)
 
-## 88. الگوی Integration برای File → File
+در این آموزش
+
+-   [88\. الگوی Integration برای File → File](#wiki-file-integration-section-01)
+
+## 88\. الگوی Integration برای File → File
 
 الگوی File → File از نظر مسیر Input/Output قابل استفاده است. برای تست Contract یک Endpoint واقعی یا آزمایشگاهی، می‌توان Provider کم‌ریسک زیر را ساخت:
 
-```
+```text
 Name:
 EchoOrTransformFile
 
@@ -43,25 +45,21 @@ file   File   form-data
 
 Response:
 File
-
 ```
 
 Endpoint تست:
 
-- File را دریافت کند؛
+1.  File را دریافت کند؛
+2.  همان File یا نسخه Transform‌شده را برگرداند؛
+3.  Header مناسب را تنظیم کند:
 
-- همان File یا نسخه Transform‌شده را برگرداند؛
-
-- Header مناسب را تنظیم کند:
-
-```
+```text
 Content-Disposition: attachment; filename="output.bin"
-
 ```
 
 Client:
 
-```
+```js
 global
     .getFileFromUser({
         accept: '*'
@@ -83,16 +81,14 @@ global
             result.Content.name
         );
     });
-
 ```
 
 این Test Case یکجا اثبات می‌کند:
 
-```
+```text
 File Picker
 → File Input
 → multipart/form-data
 → File Output
 → Download
-
 ```

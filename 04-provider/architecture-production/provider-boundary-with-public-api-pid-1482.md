@@ -8,7 +8,7 @@ wikiUrl: "https://wiki.graphbpms.ir/1482"
 breadcrumbs: ["مدیریت منابع داده Provider","طراحی معماری و Production","مرز Provider با Public API"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-10-25T21:33:55"
+updatedAt: "2026-11-22T14:11:08"
 ---
 
 # مرز Provider با Public API
@@ -18,27 +18,27 @@ updatedAt: "2026-10-25T21:33:55"
 > 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1482](https://wiki.graphbpms.ir/1482)
 
 # مرز Provider با Public API
-در این آموزش
-- [75. Provider با Shared API فرق دارد](#wiki-provider-public-api-section-01)
 
-## 75. Provider با Shared API فرق دارد
+در این آموزش
+
+-   [75\. Provider با Shared API فرق دارد](#wiki-provider-public-api-section-01)
+
+## 75\. Provider با Shared API فرق دارد
 
 Provider:
 
-```
+```text
 Consumer داخل GraphBPMS
    → Provider
    → DB / REST / WSDL
-
 ```
 
 Shared/Public Graph API:
 
-```
+```text
 External Application
    → GraphBPMS Public API
    → Login / RunProcess / ...
-
 ```
 
 برای Integration خارجی که قرار است خود GraphBPMS را کنترل کند، Public API مستندشده مطرح است. برای اینکه Form/Custom JS یا ماژول داخلی GraphBPMS داده‌ای را از منبع بخواند یا عملیاتی را اجرا کند، Provider مطرح است.

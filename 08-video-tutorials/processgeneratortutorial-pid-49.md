@@ -17,4 +17,3 @@ updatedAt: "2026-10-25T21:33:55"
 > 🧭 **سلسله‌مراتب موضوعی:** `فیلم های آموزشی` ❯ `ماژول فرآیند`  
 > 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/ProcessGeneratorTutorial](https://wiki.graphbpms.ir/ProcessGeneratorTutorial)
 
-

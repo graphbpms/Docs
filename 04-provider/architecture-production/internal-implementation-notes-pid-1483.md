@@ -8,7 +8,7 @@ wikiUrl: "https://wiki.graphbpms.ir/1483"
 breadcrumbs: ["مدیریت منابع داده Provider","طراحی معماری و Production","Internal Implementation Notes"]
 priority: 3
 isCanonical: true
-updatedAt: "2026-10-25T21:33:55"
+updatedAt: "2026-11-22T14:11:08"
 ---
 
 # Internal Implementation Notes
@@ -18,14 +18,16 @@ updatedAt: "2026-10-25T21:33:55"
 > 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1483](https://wiki.graphbpms.ir/1483)
 
 # Internal Implementation Notes
-در این آموزش
-- [76. Endpointهای داخلی مشاهده‌شده](#wiki-internal-notes-section-01)
 
-## 76. Endpointهای داخلی مشاهده‌شده
+در این آموزش
+
+-   [76\. Endpointهای داخلی مشاهده‌شده](#wiki-internal-notes-section-01)
+
+## 76\. Endpointهای داخلی مشاهده‌شده
 
 در کد UI فعلی Endpointهایی مانند موارد زیر دیده می‌شوند:
 
-```
+```text
 /Provider/RunProvider
 /Provider/SaveProviderConfig
 /Provider/GetProvidersList
@@ -37,7 +39,6 @@ updatedAt: "2026-10-25T21:33:55"
 /Provider/ExecuteWebService
 /Provider/GetSystemicEntities
 /Provider/GetGbForm
-
 ```
 
 ### هشدار
@@ -46,6 +47,5 @@ updatedAt: "2026-10-25T21:33:55"
 
 تا وقتی مستند Public API مستقلی برای آن‌ها وجود ندارد:
 
-- مستقیم فراخوانی نشوند؛
-
-- `absoluteMethodHelper` و APIهای مستند محصول ترجیح داده شوند.
+-   مستقیم فراخوانی نشوند؛
+-   `absoluteMethodHelper` و APIهای مستند محصول ترجیح داده شوند.

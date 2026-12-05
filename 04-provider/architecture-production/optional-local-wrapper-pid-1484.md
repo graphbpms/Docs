@@ -8,7 +8,7 @@ wikiUrl: "https://wiki.graphbpms.ir/1484"
 breadcrumbs: ["مدیریت منابع داده Provider","طراحی معماری و Production","Wrapper محلی اختیاری"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-10-25T21:33:55"
+updatedAt: "2026-11-22T14:11:08"
 ---
 
 # Wrapper محلی اختیاری
@@ -18,16 +18,18 @@ updatedAt: "2026-10-25T21:33:55"
 > 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1484](https://wiki.graphbpms.ir/1484)
 
 # Wrapper محلی اختیاری
+
 در این آموزش
-- [77. Wrapper برای Structured Provider](#wiki-wrapper-section-01)
 
-## 77. Wrapper برای Structured Provider
+-   [77\. Wrapper برای Structured Provider](#wiki-wrapper-section-01)
 
-**[راهکار عمومی JavaScript]**
+## 77\. Wrapper برای Structured Provider
+
+**\[راهکار عمومی JavaScript\]**
 
 اگر پروژه Providerهای Structured زیادی دارد:
 
-```
+```js
 function runDataProvider(
     providerId,
     parameters
@@ -43,12 +45,11 @@ function runDataProvider(
             );
         });
 }
-
 ```
 
 استفاده:
 
-```
+```js
 runDataProvider(
     PROVIDER_ID,
     [
@@ -60,16 +61,14 @@ runDataProvider(
 ).then(rows => {
     console.log(rows);
 });
-
 ```
 
 ### محدودیت
 
 این Wrapper فقط برای Structured Data مناسب است. برای File Provider استفاده نشود، چون File در:
 
-```
+```js
 result.Content
-
 ```
 
 قرار دارد.

@@ -8,7 +8,7 @@ wikiUrl: "https://wiki.graphbpms.ir/163"
 breadcrumbs: ["نصب و بروزرسانی سامانه","تنظیمات WebConfig"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-11-02T02:05:08"
+updatedAt: "2026-11-22T14:11:08"
 ---
 
 # تنظیمات WebConfig
@@ -95,11 +95,9 @@ MVC3 و MVC4 از اعتبارسنجی بدون مزاحمت سمت کلاینت
 
 این یک تنظیم پیکربندی است که در اپلیکیشن‌های Self-hosted OWIN استفاده می‌شود. این تنظیم کنترل می‌کند که OWIN چگونه کلاس Startup مسئول راه‌اندازی اپلیکیشن شما را کشف کند:
 
-- **Value:** این تنظیم می‌تواند `true` (پیش‌فرض) یا `false` باشد.
-
-- **True (پیش‌فرض):** کشف خودکار را فعال می‌کند. OWIN کلاسی با Attribute `OwinStartup` در اسمبلی‌های شما جستجو می‌کند. این کلاس برای پیکربندی Pipeline اپلیکیشن استفاده می‌شود.
-
-- **False:** کشف خودکار را غیرفعال می‌کند. باید کلاس Startup را با تنظیم دیگری به نام `owin:AppStartup` به‌صورت دستی مشخص کنید.
+-   **Value:** این تنظیم می‌تواند `true` (پیش‌فرض) یا `false` باشد.
+-   **True (پیش‌فرض):** کشف خودکار را فعال می‌کند. OWIN کلاسی با Attribute `OwinStartup` در اسمبلی‌های شما جستجو می‌کند. این کلاس برای پیکربندی Pipeline اپلیکیشن استفاده می‌شود.
+-   **False:** کشف خودکار را غیرفعال می‌کند. باید کلاس Startup را با تنظیم دیگری به نام `owin:AppStartup` به‌صورت دستی مشخص کنید.
 
 ```
 <add key="owin:AutomaticAppStartup" value="true"/>
@@ -269,11 +267,9 @@ ShouldLogAgent true/false => true به معنای درج لاگ برای User Br
 
 سطح جزئیات لاگ:
 
-- فقط نمایش «Error»
-
-- نمایش آخرین پیام Exception
-
-- نمایش StackTrace
+1.  فقط نمایش «Error»
+2.  نمایش آخرین پیام Exception
+3.  نمایش StackTrace
 
 ```
 <add key="LogVerbosityLevel" value="3"/>
@@ -379,9 +375,8 @@ ShouldLogAgent true/false => true به معنای درج لاگ برای User Br
 
 تنظیم پیکربندی در اپلیکیشن‌های ASP.NET که حداکثر تعداد درخواست‌های همزمان مجاز برای هر نشست کاربر را کنترل می‌کند.
 
-- **هدف:** جلوگیری از overwhelm شدن سرور با درخواست‌های بیش از حد از یک کاربر.
-
-- **پیش‌فرض:** ASP.NET 4.6.2 و پایین‌تر: بدون محدودیت. ASP.NET 4.7 و بالاتر: 50.
+-   **هدف:** جلوگیری از overwhelm شدن سرور با درخواست‌های بیش از حد از یک کاربر.
+-   **پیش‌فرض:** ASP.NET 4.6.2 و پایین‌تر: بدون محدودیت. ASP.NET 4.7 و بالاتر: 50.
 
 ```
 <add key="aspnet:RequestQueueLimitPerSession" value="2147483647"/>
@@ -393,17 +388,12 @@ ShouldLogAgent true/false => true به معنای درج لاگ برای User Br
 
 با توجه به گزینه‌های موجود می‌توانید سطح امنیت کلمه عبور کاربر در زمان ساخت اکانت را مشخص کنید:
 
-- **Blank:** رمز عبور خالی (فقط خالی و/یا فاصله)
-
-- **VeryWeak:** خیلی کوتاه (کمتر از 5 حرف)، فقط حروف یک‌حالته یا فقط اعداد
-
-- **Weak:** حداقل 8 حرف، یک شرط قوی برآورده شده است (حداقل 8 حرف با 1 یا بیشتر حروف بزرگ، حروف کوچک، اعداد و کاراکترهای خاص)
-
-- **Medium:** حداقل 8 حرف، دو شرط قوی برآورده شده است
-
-- **Strong:** حداقل 8 حرف، سه شرط قوی برآورده شده است
-
-- **VeryStrong:** حداقل 16 حرف، تمام شرایط قوی برآورده شده است
+-   **Blank:** رمز عبور خالی (فقط خالی و/یا فاصله)
+-   **VeryWeak:** خیلی کوتاه (کمتر از 5 حرف)، فقط حروف یک‌حالته یا فقط اعداد
+-   **Weak:** حداقل 8 حرف، یک شرط قوی برآورده شده است (حداقل 8 حرف با 1 یا بیشتر حروف بزرگ، حروف کوچک، اعداد و کاراکترهای خاص)
+-   **Medium:** حداقل 8 حرف، دو شرط قوی برآورده شده است
+-   **Strong:** حداقل 8 حرف، سه شرط قوی برآورده شده است
+-   **VeryStrong:** حداقل 16 حرف، تمام شرایط قوی برآورده شده است
 
 ```
 <add key="PasswordDifficultyScore" value="Strong"/>
@@ -453,25 +443,25 @@ ShouldLogAgent true/false => true به معنای درج لاگ برای User Br
 <add key="SSOTehranWebConfigSettingEnabled" value="true"/>
 ```
 
-### AppClientID_tehran
+### AppClientID\_tehran
 
 ```
 <add key="AppClientID_tehran" value=""/>
 ```
 
-### AppSecretKey_tehran
+### AppSecretKey\_tehran
 
 ```
 <add key="AppSecretKey_tehran" value=""/>
 ```
 
-### Authority_URL_Tehran
+### Authority\_URL\_Tehran
 
 ```
 <add key="Authority_URL_Tehran" value=""/>
 ```
 
-### Redirect_URL_Tehran
+### Redirect\_URL\_Tehran
 
 ```
 <add key="Redirect_URL_Tehran" value=""/>
@@ -481,43 +471,37 @@ ShouldLogAgent true/false => true به معنای درج لاگ برای User Br
 
 این تنظیمات می‌توانند در پیکربندی IIS نیز تنظیم شوند. در صورتی که از هاست اشتراکی استفاده می‌کنید یا به IIS دسترسی ندارید، می‌توانید این تنظیمات را اینجا اعمال کنید.
 
-### Global_X_FRAME_Setting
+### Global\_X\_FRAME\_Setting
 
 هدر HTTP X-Frame-Options می‌تواند برای نشان دادن اینکه آیا مرورگر باید اجازه رندر یک صفحه را در `<frame>`، `<iframe>`، `<embed>` یا `<object>` داشته باشد یا خیر، استفاده شود. سایت‌ها می‌توانند از این برای جلوگیری از حملات Clickjacking استفاده کنند:
 
-- **DENY:** صفحه نمی‌تواند در Frame نمایش داده شود، صرف‌نظر از سایتی که تلاش می‌کند این کار را انجام دهد.
-
-- **SAMEORIGIN:** صفحه فقط در صورتی می‌تواند نمایش داده شود که همه Frameهای والد same origin با خود صفحه باشند.
+-   **DENY:** صفحه نمی‌تواند در Frame نمایش داده شود، صرف‌نظر از سایتی که تلاش می‌کند این کار را انجام دهد.
+-   **SAMEORIGIN:** صفحه فقط در صورتی می‌تواند نمایش داده شود که همه Frameهای والد same origin با خود صفحه باشند.
 
 ```
 <add key="Global_X_FRAME_Setting" value="SAMEORIGIN"/>
 ```
 
-### X_XSS_Protection
+### X\_XSS\_Protection
 
 هدر HTTP X-XSS-Protection یک ویژگی در Internet Explorer، Chrome و Safari است که از بارگذاری صفحات هنگام تشخیص حملات Cross-Site Scripting (XSS) جلوگیری می‌کند:
 
-- `0` => فیلتر XSS را غیرفعال می‌کند.
-
-- `1` => فیلتر XSS را فعال می‌کند. اگر حمله XSS تشخیص داده شود، مرورگر صفحه را پاک‌سازی می‌کند.
-
-- `1; mode=block` => فیلتر XSS را فعال می‌کند. به‌جای پاک‌سازی صفحه، مرورگر از رندر صفحه جلوگیری می‌کند اگر حمله تشخیص داده شود.
-
-- `1; report=<reporting-uri>` => (فقط Chromium) فیلتر XSS را فعال می‌کند. صفحه را پاک‌سازی کرده و نقض را گزارش می‌دهد.
+-   `0` => فیلتر XSS را غیرفعال می‌کند.
+-   `1` => فیلتر XSS را فعال می‌کند. اگر حمله XSS تشخیص داده شود، مرورگر صفحه را پاک‌سازی می‌کند.
+-   `1; mode=block` => فیلتر XSS را فعال می‌کند. به‌جای پاک‌سازی صفحه، مرورگر از رندر صفحه جلوگیری می‌کند اگر حمله تشخیص داده شود.
+-   `1; report=<reporting-uri>` => (فقط Chromium) فیلتر XSS را فعال می‌کند. صفحه را پاک‌سازی کرده و نقض را گزارش می‌دهد.
 
 ```
 <add key="X_XSS_Protection" value="1; mode=block"/>
 ```
 
-### Content_Security_Policy
+### Content\_Security\_Policy
 
 به‌طور پیش‌فرض روی آن‌ها اعمال می‌شود. این منابعی را که می‌توانند کدی مانند `<script>` بارگذاری کنند محدود می‌کند و شیوه‌های بالقوه ناامن مانند استفاده از `eval()` را ممنوع می‌کند.
 
-- پیش‌فرض: `"script-src 'self'; object-src 'self';"`
-
-- Manifest V2 syntax: `"content_security_policy": "script-src 'self' https://graphbpms.com; object-src 'self'"`
-
-- Manifest V3 syntax: Manifest V3 اجازه URLهای Remote در `script-src` صفحات Extension را نمی‌دهد.
+-   پیش‌فرض: `"script-src 'self'; object-src 'self';"`
+-   Manifest V2 syntax: `"content_security_policy": "script-src 'self' https://graphbpms.com; object-src 'self'"`
+-   Manifest V3 syntax: Manifest V3 اجازه URLهای Remote در `script-src` صفحات Extension را نمی‌دهد.
 
 ```
 <add key="Content_Security_Policy" value="object-src 'none';"/>
@@ -527,27 +511,20 @@ ShouldLogAgent true/false => true به معنای درج لاگ برای User Br
 
 هدر HTTP Referrer-Policy کنترل می‌کند که چه مقدار اطلاعات Referrer (ارسال‌شده با هدر Referer) باید در درخواست‌ها گنجانده شود:
 
-- **no-referrer:** هدر Referer حذف می‌شود.
-
-- **no-referrer-when-downgrade:** Origin، Path و QueryString را در Referer ارسال می‌کند وقتی سطح امنیت پروتکل یکسان است یا بهبود می‌یابد.
-
-- **origin:** فقط Origin را در هدر Referer ارسال می‌کند.
-
-- **origin-when-cross-origin:** برای درخواست same-origin، Origin، Path و QueryString را ارسال می‌کند.
-
-- **same-origin:** Origin، Path و QueryString را برای درخواست‌های same-origin ارسال می‌کند.
-
-- **strict-origin:** فقط Origin را وقتی سطح امنیت پروتکل یکسان است ارسال می‌کند.
-
-- **strict-origin-when-cross-origin (پیش‌فرض):** Origin، Path و QueryString را برای درخواست same-origin ارسال می‌کند.
-
-- **unsafe-url:** Origin، Path و QueryString را برای هر درخواستی ارسال می‌کند.
+-   **no-referrer:** هدر Referer حذف می‌شود.
+-   **no-referrer-when-downgrade:** Origin، Path و QueryString را در Referer ارسال می‌کند وقتی سطح امنیت پروتکل یکسان است یا بهبود می‌یابد.
+-   **origin:** فقط Origin را در هدر Referer ارسال می‌کند.
+-   **origin-when-cross-origin:** برای درخواست same-origin، Origin، Path و QueryString را ارسال می‌کند.
+-   **same-origin:** Origin، Path و QueryString را برای درخواست‌های same-origin ارسال می‌کند.
+-   **strict-origin:** فقط Origin را وقتی سطح امنیت پروتکل یکسان است ارسال می‌کند.
+-   **strict-origin-when-cross-origin (پیش‌فرض):** Origin، Path و QueryString را برای درخواست same-origin ارسال می‌کند.
+-   **unsafe-url:** Origin، Path و QueryString را برای هر درخواستی ارسال می‌کند.
 
 ```
 <add key="Referrer-Policy" value="no-referrer"/>
 ```
 
-### X_Content_Type_Options
+### X\_Content\_Type\_Options
 
 هدر پاسخ HTTP X-Content-Type-Options یک نشانگر است که توسط سرور برای نشان دادن اینکه MIME Typeهای اعلام‌شده در هدرهای Content-Type باید دنبال شوند و تغییر نکنند استفاده می‌شود. هدر `nosniff` یک درخواست را مسدود می‌کند اگر مقصد درخواست از نوع Style باشد و MIME Type `text/css` نباشد، یا از نوع Script باشد و MIME Type یک MIME Type JavaScript نباشد.
 
@@ -629,27 +606,20 @@ ShouldLogAgent true/false => true به معنای درج لاگ برای User Br
 
 سیستم محدودیت نرخ در لایه Middleware خط‌لوله اجرایی برنامه مستقر است و هر درخواست ورودی را پیش از ورود به اکشن‌ها و کنترلرهای BPMS بررسی می‌کند:
 
-- اگر برای مسیر درخواست هیچ قانونی تعریف نشده باشد، درخواست بدون تاخیر مستقیماً به کنترلر می‌رسد.
-
-- اگر حداقل یک قانون برای مسیر وجود داشته باشد، متد HTTP تطبیق داده می‌شود و شروط پویا (Condition) ارزیابی می‌شوند.
-
-- هویت کلاینت تشخیص داده می‌شود: آدرس IP کلاینت (با پشتیبانی از پروکسی و `X-Forwarded-For`) یا شناسه کاربر لاگین‌شده (`UserId`).
-
-- شمارنده درخواست‌ها در پنجره زمانی افزایش می‌یابد. اگر سهمیه مجاز باشد، هدرهای `X-RateLimit-*` به پاسخ افزوده می‌شود و درخواست عبور می‌کند.
-
-- اگر سهمیه تمام شده باشد، درخواست بلافاصله قطع می‌شود (بدون ورود به BPMS) و پاسخ `429 Too Many Requests` همراه با هدرهای `Retry-After` و `X-RateLimit-Reset` و پیام خطای سفارشی برگردانده می‌شود.
+-   اگر برای مسیر درخواست هیچ قانونی تعریف نشده باشد، درخواست بدون تاخیر مستقیماً به کنترلر می‌رسد.
+-   اگر حداقل یک قانون برای مسیر وجود داشته باشد، متد HTTP تطبیق داده می‌شود و شروط پویا (Condition) ارزیابی می‌شوند.
+-   هویت کلاینت تشخیص داده می‌شود: آدرس IP کلاینت (با پشتیبانی از پروکسی و `X-Forwarded-For`) یا شناسه کاربر لاگین‌شده (`UserId`).
+-   شمارنده درخواست‌ها در پنجره زمانی افزایش می‌یابد. اگر سهمیه مجاز باشد، هدرهای `X-RateLimit-*` به پاسخ افزوده می‌شود و درخواست عبور می‌کند.
+-   اگر سهمیه تمام شده باشد، درخواست بلافاصله قطع می‌شود (بدون ورود به BPMS) و پاسخ `429 Too Many Requests` همراه با هدرهای `Retry-After` و `X-RateLimit-Reset` و پیام خطای سفارشی برگردانده می‌شود.
 
 ### روش‌های تنظیم محدودیت نرخ
 
 محدودیت نرخ در چهار محل قابل تنظیم است:
 
-- **Web.Config:** کلید `RateLimitEndpoints` در `appSettings` (همین صفحه).
-
-- **تنظیمات سیستم (SystemConfiguration):** رکورد `RateLimitEndpoints` در جدول `SystemConfiguration` با مقدار JSON؛ تغییرات آن بدون ریست سرور و به‌صورت زنده اعمال می‌شود.
-
-- **وب‌سرویس منبع داده (Provider سرویس‌باس):** بخش «محدودیت نرخ درخواست» در فرم سرویس‌باس.
-
-- **وب‌سرویس فرآیند (Process ESB):** پنجره تنظیمات وب‌سرویس فرآیند در طراح فرآیند BPMN.
+-   **Web.Config:** کلید `RateLimitEndpoints` در `appSettings` (همین صفحه).
+-   **تنظیمات سیستم (SystemConfiguration):** رکورد `RateLimitEndpoints` در جدول `SystemConfiguration` با مقدار JSON؛ تغییرات آن بدون ریست سرور و به‌صورت زنده اعمال می‌شود.
+-   **وب‌سرویس منبع داده (Provider سرویس‌باس):** بخش «محدودیت نرخ درخواست» در فرم سرویس‌باس.
+-   **وب‌سرویس فرآیند (Process ESB):** پنجره تنظیمات وب‌سرویس فرآیند در طراح فرآیند BPMN.
 
 تنظیماتی که در فرم Provider و ESB وارد می‌شوند در جدول یا ستون جداگانه ذخیره نمی‌شوند، بلکه با نام `ServiceBus_{Id}` درون همان کلید `RateLimitEndpoints` در `SystemConfiguration` ثبت می‌شوند. برای جزئیات هر روش به مستند مربوط به آن مراجعه کنید.
 
@@ -657,7 +627,7 @@ ShouldLogAgent true/false => true به معنای درج لاگ برای User Br
 
 قوانین در مقدار کلید `RateLimitEndpoints` نوشته می‌شوند و دو فرمت پشتیبانی می‌شود. موتور `RateLimitEndpointManager` هنگام بارگذاری، اگر مقدار با `[` شروع و با `]` تمام شود، آن را به‌صورت خودکار JSON در نظر می‌گیرد.
 
-روش اول: فرمت رشته‌ای (تفکیک با سمی‌کالن)
+#### روش اول: فرمت رشته‌ای (تفکیک با سمی‌کالن)
 
 قوانین با کاراکتر `;` یا شکست خط (Newline) از هم جدا می‌شوند. خطوطی که با `#` شروع شوند کامنت هستند و نادیده گرفته می‌شوند. ساختار هر قانون:
 
@@ -665,19 +635,13 @@ ShouldLogAgent true/false => true به معنای درج لاگ برای User Br
 [METHOD ]PATH:LIMIT:WINDOW_IN_SECONDS[:LIMIT_BY_USER[:MESSAGE[:CONDITION]]]
 ```
 
-- **METHOD (اختیاری):** متد اختصاصی مانند `POST`، `GET`، `PUT` یا `DELETE`. در صورت عدم ذکر، قانون روی همه متدها اعمال می‌شود.
-
-- **PATH (اجباری):** مسیر اندپوینت در سامانه. اسلش ابتدایی به‌صورت خودکار نرمال می‌شود. مثال: `/Process/RunProcess`
-
-- **LIMIT (اجباری):** حداکثر تعداد درخواست مجاز در بازه زمانی (عدد صحیح بزرگ‌تر از صفر).
-
-- **WINDOW_IN_SECONDS (اجباری):** طول بازه زمانی بر حسب ثانیه (عدد صحیح بزرگ‌تر از صفر).
-
-- **LIMIT_BY_USER (اختیاری):** مقدار `true` یا `false` (پیش‌فرض: `false`). با `false` سهمیه‌بندی بر پایه آدرس IP کلاینت (با پشتیبانی از پروکسی و `X-Forwarded-For`) و با `true` بر اساس شناسه کاربر لاگین‌شده (`UserId`) انجام می‌شود.
-
-- **MESSAGE (اختیاری):** متن خطای سفارشی یا کلید ترجمه از فایل‌های منابع زبان. عبارت `{0}` با ثانیه‌های باقیمانده جایگزین می‌شود.
-
-- **CONDITION (اختیاری):** شرط ارزیابی محتوای درخواست (بدنه JSON، فرم، کوئری یا هدر). جزئیات در بخش «شروط پویا» آمده است.
+-   **METHOD (اختیاری):** متد اختصاصی مانند `POST`، `GET`، `PUT` یا `DELETE`. در صورت عدم ذکر، قانون روی همه متدها اعمال می‌شود.
+-   **PATH (اجباری):** مسیر اندپوینت در سامانه. اسلش ابتدایی به‌صورت خودکار نرمال می‌شود. مثال: `/Process/RunProcess`
+-   **LIMIT (اجباری):** حداکثر تعداد درخواست مجاز در بازه زمانی (عدد صحیح بزرگ‌تر از صفر).
+-   **WINDOW\_IN\_SECONDS (اجباری):** طول بازه زمانی بر حسب ثانیه (عدد صحیح بزرگ‌تر از صفر).
+-   **LIMIT\_BY\_USER (اختیاری):** مقدار `true` یا `false` (پیش‌فرض: `false`). با `false` سهمیه‌بندی بر پایه آدرس IP کلاینت (با پشتیبانی از پروکسی و `X-Forwarded-For`) و با `true` بر اساس شناسه کاربر لاگین‌شده (`UserId`) انجام می‌شود.
+-   **MESSAGE (اختیاری):** متن خطای سفارشی یا کلید ترجمه از فایل‌های منابع زبان. عبارت `{0}` با ثانیه‌های باقیمانده جایگزین می‌شود.
+-   **CONDITION (اختیاری):** شرط ارزیابی محتوای درخواست (بدنه JSON، فرم، کوئری یا هدر). جزئیات در بخش «شروط پویا» آمده است.
 
 نمونه قانون ساده (حداکثر ۵ درخواست در ۶۰ ثانیه روی متد POST):
 
@@ -723,7 +687,7 @@ ShouldLogAgent true/false => true به معنای درج لاگ برای User Br
 "/>
 ```
 
-روش دوم: فرمت JSON
+#### روش دوم: فرمت JSON
 
 مقدار همین کلید را می‌توان مستقیماً به‌صورت آرایه‌ای از آبجکت‌های JSON مقداردهی کرد:
 
@@ -770,31 +734,24 @@ ShouldLogAgent true/false => true به معنای درج لاگ برای User Br
 
 با استفاده از Condition می‌توان قانون را فقط برای درخواست‌هایی اعمال کرد که محتوای آن‌ها شرط مورد نظر را برآورده کند. موتور ارزیابی شروط از ساختارهای تودرتو و آرایه‌ها پشتیبانی می‌کند. پیشوندهای تعیین‌کننده منبع داده:
 
-- **بدنه JSON:** پیشوندهای `Body:`، `Json:`، `Payload:` یا مستقیماً نام فیلد. مثال: `Content.EndVariables[0].Value == true`
-
-- **داده‌های فرم:** پیشوندهای `FormData:`، `Form:`، `FormUrlEncoded:`. مثال: `FormData:action == "submit"`
-
-- **پارامترهای آدرس (Query String):** پیشوندهای `Query:`، `QueryString:`، `QueryParams:`. مثال: `Query:isHeavy == "true"`
-
-- **هدرهای درخواست:** پیشوندهای `Headers:`، `Header:`. مثال: `Headers:X-Client-Tier == "VIP"`
+-   **بدنه JSON:** پیشوندهای `Body:`، `Json:`، `Payload:` یا مستقیماً نام فیلد. مثال: `Content.EndVariables[0].Value == true`
+-   **داده‌های فرم:** پیشوندهای `FormData:`، `Form:`، `FormUrlEncoded:`. مثال: `FormData:action == "submit"`
+-   **پارامترهای آدرس (Query String):** پیشوندهای `Query:`، `QueryString:`، `QueryParams:`. مثال: `Query:isHeavy == "true"`
+-   **هدرهای درخواست:** پیشوندهای `Headers:`، `Header:`. مثال: `Headers:X-Client-Tier == "VIP"`
 
 عملگرهای پشتیبانی‌شده:
 
-- **مقایسه‌ای:** `==`، `!=`، `>`، `<`، `>=`، `<=`
-
-- **متنی و مجموعه‌ای:** `contains` (شامل بودن زیررشته یا عضویت در آرایه)
-
-- **منطقی:** `&&` (و منطقی) و `||` (یا منطقی)
+-   **مقایسه‌ای:** `==`، `!=`، `>`، `<`، `>=`، `<=`
+-   **متنی و مجموعه‌ای:** `contains` (شامل بودن زیررشته یا عضویت در آرایه)
+-   **منطقی:** `&&` (و منطقی) و `||` (یا منطقی)
 
 ### اولویت‌بندی و قانون بازگشتی (Fallback)
 
 وقتی چند قانون برای یک مسیر تعریف شده باشد، موتور آن‌ها را به این ترتیب ارزیابی می‌کند:
 
-- ابتدا قوانین دارای شرط (Condition) بررسی می‌شوند. در بین آن‌ها، قانونی که متد اختصاصی دارد (مثلاً `POST`) بر قانون با متد عمومی تقدم دارد.
-
-- در صورت برقراری شرط یک قانون، همان قانون انتخاب می‌شود و بررسی پایان می‌یابد.
-
-- اگر هیچ‌یک از شروط برقرار نباشد، قانون عمومی بدون شرط به‌عنوان سهمیه پایه (Fallback) اعمال می‌شود.
+1.  ابتدا قوانین دارای شرط (Condition) بررسی می‌شوند. در بین آن‌ها، قانونی که متد اختصاصی دارد (مثلاً `POST`) بر قانون با متد عمومی تقدم دارد.
+2.  در صورت برقراری شرط یک قانون، همان قانون انتخاب می‌شود و بررسی پایان می‌یابد.
+3.  اگر هیچ‌یک از شروط برقرار نباشد، قانون عمومی بدون شرط به‌عنوان سهمیه پایه (Fallback) اعمال می‌شود.
 
 ### اندپوینت‌های پیش‌فرض
 
@@ -802,69 +759,44 @@ ShouldLogAgent true/false => true به معنای درج لاگ برای User Br
 
 **احراز هویت و فرم‌های عمومی (مبنا: آدرس IP):**
 
-- `/Login/Authenticate`: ۱۰ درخواست / ۱ ثانیه. حفاظت در برابر حملات حدس کلمه عبور (Brute-Force).
-
-- `/Login/CheckUserNameExists`: ۱۰ درخواست / ۱ ثانیه. جلوگیری از سرشماری نام کاربری (Username Enumeration).
-
-- `/Login/RegisterNewUser`: ۱۰ درخواست / ۱ ثانیه. جلوگیری از ساخت انبوه حساب کاربری توسط بات‌ها.
-
-- `/AnonymousForm/Submit`: ۱۰ درخواست / ۱ ثانیه. کنترل بار ارسال داده فرم‌های عمومی ناشناس.
-
-- `/AnonymousForm/GenerateCaptcha`: ۱۰ درخواست / ۱ ثانیه. جلوگیری از بار سنگین پردازنده در رندر مداوم کپچا.
-
-- `/AnonymousForm/CheckCaptchaCodeWithToken`: ۱۰ درخواست / ۱ ثانیه. جلوگیری از آزمون و خطای توکن کپچا.
-
-- `/AnonymousForm/CheckCaptchaCode`: ۱۰ درخواست / ۱ ثانیه. اعتبارسنجی کپچا در فرم‌های عادی بدون توکن.
-
-- `/AnonymousForm/RunProcess`: ۲۰ درخواست / ۶۰ ثانیه. جلوگیری از ایجاد بیش از حد پرونده فرآیندی توسط کاربران ناشناس.
-
-- `/AnonymousForm/ContinueProcess`: ۳۰ درخواست / ۶۰ ثانیه. کنترل گام‌های پیشبرد فرآیند ناشناس.
+-   `/Login/Authenticate`: ۱۰ درخواست / ۱ ثانیه. حفاظت در برابر حملات حدس کلمه عبور (Brute-Force).
+-   `/Login/CheckUserNameExists`: ۱۰ درخواست / ۱ ثانیه. جلوگیری از سرشماری نام کاربری (Username Enumeration).
+-   `/Login/RegisterNewUser`: ۱۰ درخواست / ۱ ثانیه. جلوگیری از ساخت انبوه حساب کاربری توسط بات‌ها.
+-   `/AnonymousForm/Submit`: ۱۰ درخواست / ۱ ثانیه. کنترل بار ارسال داده فرم‌های عمومی ناشناس.
+-   `/AnonymousForm/GenerateCaptcha`: ۱۰ درخواست / ۱ ثانیه. جلوگیری از بار سنگین پردازنده در رندر مداوم کپچا.
+-   `/AnonymousForm/CheckCaptchaCodeWithToken`: ۱۰ درخواست / ۱ ثانیه. جلوگیری از آزمون و خطای توکن کپچا.
+-   `/AnonymousForm/CheckCaptchaCode`: ۱۰ درخواست / ۱ ثانیه. اعتبارسنجی کپچا در فرم‌های عادی بدون توکن.
+-   `/AnonymousForm/RunProcess`: ۲۰ درخواست / ۶۰ ثانیه. جلوگیری از ایجاد بیش از حد پرونده فرآیندی توسط کاربران ناشناس.
+-   `/AnonymousForm/ContinueProcess`: ۳۰ درخواست / ۶۰ ثانیه. کنترل گام‌های پیشبرد فرآیند ناشناس.
 
 **کارتابل و فرآیندها (مبنا: شناسه کاربر `UserId`):**
 
-- `/Process/SubmitContinueProcess`: ۶۰ درخواست / ۶۰ ثانیه. ثبت نهایی و پیشبرد کارتابل.
-
-- `/Process/ContinueProcess`: ۶۰ درخواست / ۶۰ ثانیه. پیشبرد گام‌به‌گام فرآیندها.
-
-- `/Process/SubmitForm`: ۶۰ درخواست / ۶۰ ثانیه. ارسال و ذخیره داده فرم‌های پویا.
-
-- `/Process/RunProcess`: ۳۰ درخواست / ۶۰ ثانیه. شروع فرآیند جدید و جلوگیری از ثبت تکراری ناشی از دبل‌کلیک.
-
-- `/Process/ContinueProcessByMobileTask`: ۶۰ درخواست / ۶۰ ثانیه. پیشبرد تسک‌ها از اپلیکیشن موبایل یا PWA.
-
-- `/Process/ContinueProcessWithMessage`: ۴۰ درخواست / ۶۰ ثانیه. ارسال پیام به رویدادهای میانی پیام.
-
-- `/Process/ContinueProcessByMessageWithVerbosityLevel`: ۴۰ درخواست / ۶۰ ثانیه. ارسال پیام با تعیین سطح لاگ.
-
-- `/Process/TriggerContinueProcess`: ۴۰ درخواست / ۶۰ ثانیه. تریگر پیشبرد خودکار مراحل متوقف‌شده.
-
-- `/Process/ProcessFlowManager`: ۳۰ درخواست / ۶۰ ثانیه. عملیات مدیریتی جریان اجرای فرآیند و شاخه‌های موازی.
-
-- `/Process/ThrowSignal`: ۲۰ درخواست / ۶۰ ثانیه. ارسال سیگنال‌های فرآیندی.
-
-- `/Process/RevertProcess`: ۲۰ درخواست / ۶۰ ثانیه. بازگردانی و رد پرونده به مراحل پیشین.
-
-- `/Process/StartReccuringProcess`: ۲۰ درخواست / ۶۰ ثانیه. شروع فرآیندهای دوره‌ای و زمان‌بندی‌شده.
+-   `/Process/SubmitContinueProcess`: ۶۰ درخواست / ۶۰ ثانیه. ثبت نهایی و پیشبرد کارتابل.
+-   `/Process/ContinueProcess`: ۶۰ درخواست / ۶۰ ثانیه. پیشبرد گام‌به‌گام فرآیندها.
+-   `/Process/SubmitForm`: ۶۰ درخواست / ۶۰ ثانیه. ارسال و ذخیره داده فرم‌های پویا.
+-   `/Process/RunProcess`: ۳۰ درخواست / ۶۰ ثانیه. شروع فرآیند جدید و جلوگیری از ثبت تکراری ناشی از دبل‌کلیک.
+-   `/Process/ContinueProcessByMobileTask`: ۶۰ درخواست / ۶۰ ثانیه. پیشبرد تسک‌ها از اپلیکیشن موبایل یا PWA.
+-   `/Process/ContinueProcessWithMessage`: ۴۰ درخواست / ۶۰ ثانیه. ارسال پیام به رویدادهای میانی پیام.
+-   `/Process/ContinueProcessByMessageWithVerbosityLevel`: ۴۰ درخواست / ۶۰ ثانیه. ارسال پیام با تعیین سطح لاگ.
+-   `/Process/TriggerContinueProcess`: ۴۰ درخواست / ۶۰ ثانیه. تریگر پیشبرد خودکار مراحل متوقف‌شده.
+-   `/Process/ProcessFlowManager`: ۳۰ درخواست / ۶۰ ثانیه. عملیات مدیریتی جریان اجرای فرآیند و شاخه‌های موازی.
+-   `/Process/ThrowSignal`: ۲۰ درخواست / ۶۰ ثانیه. ارسال سیگنال‌های فرآیندی.
+-   `/Process/RevertProcess`: ۲۰ درخواست / ۶۰ ثانیه. بازگردانی و رد پرونده به مراحل پیشین.
+-   `/Process/StartReccuringProcess`: ۲۰ درخواست / ۶۰ ثانیه. شروع فرآیندهای دوره‌ای و زمان‌بندی‌شده.
 
 **سرویس‌های اشتراکی (مبنا: آدرس IP):**
 
-- `/SharedApi/RunProcess`: ۱۲۰ درخواست / ۶۰ ثانیه. شروع فرآیند از سامانه‌های ثالث.
-
-- `/SharedApi/ContinueProcessWithMessage`: ۱۲۰ درخواست / ۶۰ ثانیه. ارسال پیام سرویس‌های سازمانی به فرآیندها.
-
-- `/SharedApi/ContinueProcessByMessageWithVerbosityLevel`: ۱۲۰ درخواست / ۶۰ ثانیه. ارسال پیام با جزئیات لاگ در وب‌سرویس‌های برون‌سازمانی.
-
-- `/SharedApi/ThrowProcessSignal`: ۶۰ درخواست / ۶۰ ثانیه. ارسال سیگنال‌های بین‌سازمانی.
-
-- `/SharedApi/RunProcessWithTimer`: ۳۰۰ درخواست / ۶۰ ثانیه. عملیات دسته‌ای (Batch) با تایمرهای پیشرفته.
-
-- `/SharedApi/ContinueProcessWithTimer`: ۳۰۰ درخواست / ۶۰ ثانیه. پیشبرد فرآیندها با کنترل زمان انقضای تایمر.
+-   `/SharedApi/RunProcess`: ۱۲۰ درخواست / ۶۰ ثانیه. شروع فرآیند از سامانه‌های ثالث.
+-   `/SharedApi/ContinueProcessWithMessage`: ۱۲۰ درخواست / ۶۰ ثانیه. ارسال پیام سرویس‌های سازمانی به فرآیندها.
+-   `/SharedApi/ContinueProcessByMessageWithVerbosityLevel`: ۱۲۰ درخواست / ۶۰ ثانیه. ارسال پیام با جزئیات لاگ در وب‌سرویس‌های برون‌سازمانی.
+-   `/SharedApi/ThrowProcessSignal`: ۶۰ درخواست / ۶۰ ثانیه. ارسال سیگنال‌های بین‌سازمانی.
+-   `/SharedApi/RunProcessWithTimer`: ۳۰۰ درخواست / ۶۰ ثانیه. عملیات دسته‌ای (Batch) با تایمرهای پیشرفته.
+-   `/SharedApi/ContinueProcessWithTimer`: ۳۰۰ درخواست / ۶۰ ثانیه. پیشبرد فرآیندها با کنترل زمان انقضای تایمر.
 
 **محیط تست شبیه‌ساز (مبنا: شناسه کاربر `UserId`):**
 
-- `/ProcessTestEnvironment/RunProcess`: ۶۰ درخواست / ۶۰ ثانیه. اجرای شبیه‌ساز فرآیند در محیط طراحی و دیباگ BPMN.
-
-- `/ProcessTestEnvironment/MoveProcess`: ۱۲۰ درخواست / ۶۰ ثانیه. انتقال دستی توکن فرآیند روی گره‌های شبیه‌ساز.
+-   `/ProcessTestEnvironment/RunProcess`: ۶۰ درخواست / ۶۰ ثانیه. اجرای شبیه‌ساز فرآیند در محیط طراحی و دیباگ BPMN.
+-   `/ProcessTestEnvironment/MoveProcess`: ۱۲۰ درخواست / ۶۰ ثانیه. انتقال دستی توکن فرآیند روی گره‌های شبیه‌ساز.
 
 ### پاسخ هنگام عبور از سقف مجاز (429)
 
@@ -889,9 +821,8 @@ X-RateLimit-Reset: 1729345200
 
 ### نکات تکمیلی
 
-- تغییر در Web.Config توسط IIS بازخوانی می‌شود و نیازی به کامپایل مجدد فایل‌های DLL ندارد، اما موجب ریست شدن دامنه کاربردی (AppDomain) و خروج موقت کاربران آنلاین می‌شود. برای اعمال زنده تغییرات بدون ریست، از روش «تنظیمات سیستم» (`SystemConfiguration`) استفاده کنید.
-
-- اگر محدودیت بر مبنای IP است و کاربران شبکه محلی با یک IP خروجی (NAT/Proxy) دیده می‌شوند، ممکن است خطای ۴۲۹ برای همه آن‌ها صادر شود. در این حالت یا قانون را بر مبنای کاربر (`LimitByUser = true`) تنظیم کنید، یا هدر `X-Forwarded-For` را در پروکسی فعال نمایید.
+-   تغییر در Web.Config توسط IIS بازخوانی می‌شود و نیازی به کامپایل مجدد فایل‌های DLL ندارد، اما موجب ریست شدن دامنه کاربردی (AppDomain) و خروج موقت کاربران آنلاین می‌شود. برای اعمال زنده تغییرات بدون ریست، از روش «تنظیمات سیستم» (`SystemConfiguration`) استفاده کنید.
+-   اگر محدودیت بر مبنای IP است و کاربران شبکه محلی با یک IP خروجی (NAT/Proxy) دیده می‌شوند، ممکن است خطای ۴۲۹ برای همه آن‌ها صادر شود. در این حالت یا قانون را بر مبنای کاربر (`LimitByUser = true`) تنظیم کنید، یا هدر `X-Forwarded-For` را در پروکسی فعال نمایید.
 
 ## مرجع جامع و عملیاتی کلیدهای appSettings
 
@@ -901,133 +832,130 @@ X-RateLimit-Reset: 1729345200
 
 فایل `Web.config` در ریشه سامانه، رفتارهای اساسی موتور زمان اجرای دات‌نت (ASP.NET Runtime Pipeline)، خط‌لوله امنیتی OWIN، سیاست‌های ممیزی دیتابیس، کنترل‌های ارتباطی شبکه، درگاه‌های وب‌سرویس و سهمیه‌بندی منابع را هدایت می‌کند.
 
-چرخه بازخوانی و بازیافت دامنه کاربردی (AppDomain Recycling)
+#### چرخه بازخوانی و بازیافت دامنه کاربردی (AppDomain Recycling)
 
 در IIS، کدهای دات‌نت درون یک دامنه کاربردی (AppDomain) داخل پروسه `w3wp.exe` اجرا می‌شوند. متغیرهای تگ `<appSettings>` در اولین درخواست بازخوانی شده و در کش حافظه نگهداری می‌شوند.
 
 **هشدار برای تیم‌های استقرار و انتشار:** با هر ویرایش و ذخیره فایل `Web.config` روی سرور، مکانیزم File Change Notification در IIS فعال شده و فوراً **AppDomain Recycle** انجام می‌شود. پیامدها:
 
-- **خروج ناگهانی کاربران فعال:** تمام نشست‌های موجود در حافظه (InProc Sessions) از بین می‌رود و کاربران آنلاین با پیام انقضای نشست به صفحه لاگین هدایت می‌شوند.
+-   **خروج ناگهانی کاربران فعال:** تمام نشست‌های موجود در حافظه (InProc Sessions) از بین می‌رود و کاربران آنلاین با پیام انقضای نشست به صفحه لاگین هدایت می‌شوند.
+-   **افت موقت کارایی (Cold Start):** کش‌های کدهای کامپایل‌شده، نگاشت‌های ORM و توکن‌ها پاک می‌شود و درخواست‌های نخست تا گرم شدن مجدد برنامه (Warm-up) چند ثانیه تاخیر دارند.
+-   **دستورالعمل انتشار:** فایل `Web.config` را در ساعات اوج بار ترافیکی تغییر ندهید. ویرایش‌های پیکربندی را در پنجره تعمیرات (Maintenance Window) یا با هماهنگی قبلی انجام دهید.
 
-- **افت موقت کارایی (Cold Start):** کش‌های کدهای کامپایل‌شده، نگاشت‌های ORM و توکن‌ها پاک می‌شود و درخواست‌های نخست تا گرم شدن مجدد برنامه (Warm-up) چند ثانیه تاخیر دارند.
+#### معماری دولایه پیکربندی: Web.config در برابر SystemConfiguration
 
-- **دستورالعمل انتشار:** فایل `Web.config` را در ساعات اوج بار ترافیکی تغییر ندهید. ویرایش‌های پیکربندی را در پنجره تعمیرات (Maintenance Window) یا با هماهنگی قبلی انجام دهید.
-
-معماری دولایه پیکربندی: Web.config در برابر SystemConfiguration
-
-- **لایه اول (Web.config):** متغیرهایی که در لحظه لود اولیه دات‌نت، ثبت کانتینر Autofac، پایپ‌لاین OWIN یا پروتکل‌های سوکت ویندوز الزامی هستند (مانند `aspnet:UseTaskFriendlySynchronizationContext` یا سقف اعضای JSON).
-
-- **لایه دوم (SystemConfiguration در پایگاه داده):** متغیرهایی که نیازمند اعمال زنده و بدون قطعی (Zero-Downtime Live Updates) هستند (مانند قوانین سهمیه‌بندی Rate Limit و شروط پویا). در اغلب ماژول‌ها ابتدا Web.config بررسی می‌شود و در صورت خالی بودن، مقدار از دیتابیس خوانده می‌شود.
+-   **لایه اول (Web.config):** متغیرهایی که در لحظه لود اولیه دات‌نت، ثبت کانتینر Autofac، پایپ‌لاین OWIN یا پروتکل‌های سوکت ویندوز الزامی هستند (مانند `aspnet:UseTaskFriendlySynchronizationContext` یا سقف اعضای JSON).
+-   **لایه دوم (SystemConfiguration در پایگاه داده):** متغیرهایی که نیازمند اعمال زنده و بدون قطعی (Zero-Downtime Live Updates) هستند (مانند قوانین سهمیه‌بندی Rate Limit و شروط پویا). در اغلب ماژول‌ها ابتدا Web.config بررسی می‌شود و در صورت خالی بودن، مقدار از دیتابیس خوانده می‌شود.
 
 ### جدول ماتریسی کاتالوگ کلیدهای appSettings
 
 نمای کلی کلیدهای پشتیبانی‌شده سامانه به تفکیک نوع داده، مقدار پیش‌فرض، سطح حساسیت و حوزه مسئولیت:
 
-ردیفنام کلیدنوع دادهمقدار پیش‌فرضسطح حساسیتدسته‌بندی و حوزه مسئولیت
-
-۱`aspnet:UseTaskFriendlySynchronizationContext`Booleantrueبحرانیزیرساخت دات‌نت؛ پیشگیری از Deadlock ناهمگام
-۲`aspnet:MaxJsonLength`Int322147483647متوسطسقف مجاز حجم دیسریالایز JSON فرم‌ها و سرویس‌ها
-۳`aspnet:MaxJsonDeserializerMembers`Int322147483647متوسطسقف اعضای اشیاء JSON در دیسریالایزر MVC
-۴`aspnet:RequestQueueLimitPerSession`Int322147483647متوسطسقف صف درخواست‌های همزمان یک نشست کلاینت
-۵`webpages:Version`String3.0.0.0استانداردنسخه موتور ASP.NET WebPages / Razor
-۶`webpages:Enabled`Booleanfalseمتوسطمسدودسازی اجرای مستقیم فایل‌های cshtml بدون کنترلر
-۷`PreserveLoginUrl`Booleantrueاستانداردحفظ آدرس صفحه ورود در ریدایرکت‌های احراز هویت
-۸`ClientValidationEnabled`Booleantrueاستاندارداعتبارسنجی سمت کلاینت با متادیتاهای مدل
-۹`UnobtrusiveJavaScriptEnabled`Booleantrueاستاندارداعتبارسنجی غیرمزاحم جاوااسکریپت با دیتااتریبیوت HTML5
-۱۰`owin:AutomaticAppStartup`Booleantrueبحرانیکشف و اجرای خودکار کلاس Startup میدل‌ویرهای OWIN
-۱۱`autoFormsAuthentication`Booleanfalseبحرانیغیرفعال‌سازی ماژول سنتی FormsAuth به نفع OWIN
-۱۲`enableSimpleMembership`Booleanfalseبحرانیغیرفعال‌سازی پرووایدر قدیمی SimpleMembership
-۱۳`TempFilePath`VirtualPath/Files/Temp/متوسطمسیر نگهداری فایل‌های موقت و خروجی اکسپورت‌ها
-۱۴`UserFilePath`VirtualPath/Files/Users/متوسطمسیر تصاویر پروفایل و امضای دیجیتال پرسنل
-۱۵`NewsFilePath`VirtualPath/Files/News/متوسطمسیر پیوست‌ها و تصاویر ماژول اخبار سازمانی
-۱۶`ImagesGalleryFilePath`VirtualPath/Files/ImagesGallery/متوسطمسیر گالری تصاویر سیستم و آیکون‌های فرم
-۱۷`DynamicPagesPath`VirtualPath/Files/Temp/متوسطمسیر صفحات داینامیک و قالب‌های کامپایل‌شده
-۱۸`EncryptFilesEnabled`Booleanfalseامنیت دیسکخط‌مشی عمومی رمزنگاری متقارن فایل‌ها بر روی استوریج
-۱۹`ArchiveNotAllowedFileTypes`CommaListexe,msiالزام افتافیلتر پسوند و امضای باینری فایل‌های اجرایی خطرناک
-۲۰`largeFileMinLength`Int64 (Bytes)1000000000کارایی حافظهآستانه بایت تفکیک استریم فایل‌های حجیم (1GB)
-۲۱`AllowAnonymousReadFileServices`Booleanfalseامنیت دسترسیمجوز دانلود فایل‌های بایگانی توسط کاربران ناشناس
-۲۲`AllowAnonymousWriteFileServices`Booleanfalseامنیت دسترسیمجوز بارگذاری فایل در بایگانی توسط کاربران ناشناس
-۲۳`ArchiveHelper:MinIoEndpoint`Host:Portخالیزیرساخت ابریآدرس سرور یا کلاستر آبجکت استوریج MinIO
-۲۴`ArchiveHelper:MinIoAccessKey`Credentialخالیاطلاعات حساسکلید دسترسی (Access Key) در کلاستر MinIO
-۲۵`ArchiveHelper:MinIoSecretKey`Credentialخالیاطلاعات حساسرمز عبور محرمانه (Secret Key) کلاستر MinIO
-۲۶`ArchiveHelper:MinIoWithSSL`Booleanfalseامنیت انتقالاستفاده از پروتکل امن HTTPS در تبادل با MinIO
-۲۷`ArchiveHelper:MinIoIsSSLSecure`Booleanfalseاعتبارسنجی SSLاعتبارسنجی رسمی گواهی SSL در اتصال به MinIO
-۲۸`ArchiveHelper:MinIoDefaultRequestHeadersExpectContinue`Booleanfalseاستانداردارسال هدر Expect: 100-continue در ارسال به MinIO
-۲۹`SystemSecurityProtocols`CommaListTls,Tls11,Tls12,Tls13...امنیت شبکهپروتکل‌های خروجی مجاز SSL/TLS و سوییچ none
-۳۰`IgnoreSystemSecurityProtocolsForSelfRequests`Booleantrueمتوسطنادیده گرفتن الزامات SSL برای درخواست‌های لوکال سرور
-۳۱`Global_X_FRAME_Setting`HeaderValSAMEORIGINالزام افتاهدر امنیتی ضد حمله Clickjacking (X-Frame-Options)
-۳۲`X_XSS_Protection`HeaderVal1; mode=blockالزام افتاهدر فعال‌سازی محافظت از تزریق اسکریپت در مرورگر
-۳۳`Content_Security_Policy`HeaderValobject-src 'none';الزام افتاهدر استاندارد CSP جهت محدودسازی آبجکت‌های ناامن
-۳۴`Referrer-Policy`HeaderValno-referrerالزام افتاعدم افشای آدرس صفحه قبلی به سایت‌های ثالث
-۳۵`X_Content_Type_Options`HeaderValnosniffالزام افتامسدودسازی حدس نوع محتوا توسط مرورگر (ضد Sniffing)
-۳۶`DefaultConnectionLimit`Int32200کارایی شبکهسقف سوکت‌های همزمان خروجی به هر هاست (پیش‌فرض دات‌نت: ۲)
-۳۷`Expect100Continue`Booleanfalseلیتنسی شبکهغیرفعال‌سازی هندشیک دو مرحله‌ای برای کاهش تاخیر HTTP
-۳۸`UseNagleAlgorithm`Booleanfalseلیتنسی شبکهغیرفعال‌سازی بافر TCP نیگل جهت ارسال بلادرنگ بسته‌ها
-۳۹`TrustedProxies`CommaListخالیامنیت لودبالانسرلیست IP پروکسی‌های معتبر جهت استخراج امن هدر XFF
-۴۰`AnonymousFormAccess`CommaList* (همه)کنترل دسترسیلیست سفید IPهای مجاز به مشاهده فرم‌های ناشناس
-۴۱`CustomJsDenyRegexes`RegexPatternعبارات XHR/AJAXامنیت فرانت‌اندفیلتر کدهای خطرناک جاوااسکریپت در فرم‌ساز پویا
-۴۲`SessionMultiple`Booleantrueتجربه کاربریاجازه باز شدن چند تب همزمان برای یک نشست
-۴۳`IdleTime`Int32 (Minutes)200امنیت فیزیکیمهلت عدم فعالیت کاربر پیش از قفل خودکار به دقیقه
-۴۴`IsLoginPersistent`Booleantrueتجربه کاربریپایداری کوکی ورود با بستن و باز کردن مرورگر
-۴۵`EnableSingleUserModeLogin`Booleanfalseامنیت اکانتممنوعیت لاگین همزمان با یک حساب از چند دستگاه مختلف
-۴۶`LoginTimeoutHours`Int32 (Hours)48احراز هویتطول عمر کوکی احراز هویت OWIN ApplicationCookie
-۴۷`ShowCaptcha`Booleanfalseضد Brute-Forceفعال‌سازی تصویر امنیتی کپچا در صفحه ورود به سامانه
-۴۸`PasswordDifficultyScore`EnumStrongالزام افتاحداقل دشواری رمز عبور (Weak, Medium, Strong...)
-۴۹`SSOTehranWebConfigSettingEnabled`Booleanfalseسوییچ منبعسوییچ خواندن تنظیمات SSO تهران از Web.config به جای DB
-۵۰`AppClientID_tehran`Credentialخالیاحراز هویتشناسه کلاینت سامانه در سرور SSO تهران
-۵۱`AppSecretKey_tehran`Credentialخالیاحراز هویترمز محرمانه کلاینت در سرور SSO تهران
-۵۲`Authority_URL_Tehran`URLخالیاحراز هویتآدرس سرور احراز هویت مرکزی SSO تهران
-۵۳`Redirect_URL_Tehran`URLخالیاحراز هویتنشانی ریدایرکت بازگشتی سامانه پس از لاگین در SSO
-۵۴`RateLimitEndpoints`Delimited / JSON۳۰ رول پیش‌فرضبحرانی (DDoS)کلید یگانه کنترل نرخ درخواست‌ها و سهمیه‌بندی اندپوینت‌ها
-۵۵`RateLimitEndpointsJson`JSON Arrayخالیمکمل سهمیهکلید اختیاری مکمل جهت تعریف قوانین به فرمت JSON
-۵۶`ScriptTask:EnableCSharpLanguage`Booleantrueامنیت فرآیندمجوز اجرای کدهای زبان C# در تسک اسکریپت BPMN
-۵۷`ScriptTask:MaximumTimeout`Int16 (Seconds)90کنترل منبعسقف مهلت ثانیه‌ای اجرای تسک‌های اسکریپتی فرآیند
-۵۸`ScriptTask:MaximumStatements`Int3220000ضد لوپ بی‌نهایتحداکثر دستورات مجاز در اسکریپت برای پیشگیری از قفل سرور
-۵۹`EnableTimer`Booleanfalseوب‌فارم حساسراه‌اندازی زمان‌بند Quartz.NET رویدادهای تایمر فرآیندی
-۶۰`DatabaseProvider:CommandTimeoutSeconds`Int32 (Seconds)0 (نامحدود)پایداری دیتابیستایم‌اوت اجرای کوئری در ارائه‌دهندگان داده
-۶۱`ProviderLimitations`DSL Filter* (همه)امنیت دیتابیسمحدودسازی اشیاء و عملیات مجاز پایگاه‌داده در Provider
-۶۲`RestServiceAllowedHosts`CommaList* (همه)الزام افتا (SSRF)لیست سفید دامنه‌های مجاز وب‌سرویس REST Provider
-۶۳`WsdlServiceAllowedHosts`CommaList* (همه)الزام افتا (SSRF)لیست سفید سرویس‌های وب SOAP/WSDL Provider
-۶۴`AjaxScriptTimeOut`Int32 (ms)1000000تایم‌اوت شبکهمهلت پاسخگویی اسکریپت‌های آژاکس معمولی در کلاینت
-۶۵`LargeDataAjaxScriptTimeOut`Int32 (ms)180000تایم‌اوت شبکهمهلت پاسخگویی تبادلات داده‌ای و گزارشات سنگین آژاکس
-۶۶`WebApiRequestTimeOut`Int32 (ms)600000تایم‌اوت شبکهتایم‌اوت شیء HttpClient در فراخوانی‌های برون‌سازمانی
-۶۷`MaximumLogRecordCount`Int322147483640مدیریت لاگسقف مجاز بازیابی رکوردهای لاگ در مانیتورینگ سیستم
-۶۸`SaveControllerLog`Booleantrueممیزی سیستمثبت تاریخچه فراخوانی اکشن‌های کنترلرهای وب در لاگ
-۶۹`SaveSelectLog`Booleantrueبحرانی کاراییثبت کوئری‌های SELECT (توصیه پروداکشن: false)
-۷۰`SaveInsertLog`Booleantrueممیزی دادهثبت ممیزی عملیات درج در جدول SystemLogAsync
-۷۱`SaveUpdateLog`Booleantrueممیزی دادهثبت ممیزی عملیات ویرایش رکوردها در لاگ دیتابیس
-۷۲`SaveDeleteLog`Booleantrueممیزی دادهثبت ممیزی عملیات حذف رکوردها جهت کشف تخلفات
-۷۳`ShouldLogAgent`Booleantrueاطلاعات کلاینتثبت هدر User-Agent مرورگر کلاینت در رکوردهای لاگ
-۷۴`isProviderParamLogActive`Booleanfalseدیباگ منبع دادهثبت لاگ پارامترهای ارسالی به پروسیجرها و منابع داده
-۷۵`isNotificationLogActive`Booleantrueممیزی اعلانثبت تاریخچه وقایع ارسال اعلان‌ها و وب‌پوش‌ها
-۷۶`LogVerbosityLevel`Enum3 (AllInners)افشای اطلاعاتسطح جزئیات خطاهای صادرشده به کاربران و کلاینت‌ها
-۷۷`DbDurationLogs`Booleanfalseپروفایلر کوئریردگیری فرامین کند دیتابیس در جدول dbo.DbDurationLogs
-۷۸`isCacheLogActive`Booleanfalseدیباگ کشثبت وقایع ثبت و ابطال آیتم‌ها در کش حافظه سیستم
-۷۹`EnableNotification`Booleantrueسوییچ سراسریکلید کلان فعال‌سازی ماژول اعلان‌های درون‌برنامه‌ای
-۸۰`Push:HeartbeatSeconds`Int32 (Seconds)15نگه‌دارنده سوکتفاصله سیگنال‌های پینگ نگه‌دارنده اتصال زنده SSE
-۸۱`Push:WebPushEnabled`Booleantrueنوتیفیکیشن مرورگرارسال اعلان‌های وب‌پوش استاندارد مرورگر (VAPID)
-۸۲`Push:SSEEnabled`Booleantrueاستریم رویدادفعال‌سازی Server-Sent Events برای پیام‌های آنی کارتابل
-۸۳`Push:SendLegacySubscriptionsWhenSseDelivered`Booleanfalseارسال مجددارسال وب‌پوش حتی پس از دریافت موفق در کانال زنده SSE
-۸۴`Push:MaxTabsPerBrowser`Int3212کنترل منبع سوکتسقف تب‌های متصل به کانال SSE در یک مرورگر کلاینت
-۸۵`Push:MaxTabsPerUser`Int3248کنترل منبع سوکتسقف کل تب‌های متصل یک کاربر در تمام کامپیوترها/گوشی‌ها
-۸۶`Push:WebPushFailureThreshold`Int3210مدارشکن (Breaker)آستانه شکست متوالی وب‌پوش پیش از تعلیق موقت ارسال
-۸۷`Push:WebPushCooldownSeconds`Int32 (Seconds)120تنفس مدارشکندوره تنفس مدارشکن در شرایط قطعی اینترنت سرور
-۸۸`Push:RoleParallelism`Int328موازی‌سازی تردهاتعداد تردهای همزمان در دیسپچ نوتیفیکیشن به اعضای نقش
-۸۹`Push:SseActiveTabOnly`Booleanfalseبهینه‌سازی کلاینتارسال رویداد SSE فقط به تبی که کاربر روی آن فوکوس دارد
-۹۰`BpmsVersionFiles`VersionStr2.14.128الزامی در انتشارشماره نسخه دارایی‌های وب جهت ابطال فوری کش کلاینت‌ها
-۹۱`DirectoryJS`VirtualPath~/ActiveQuery...مسیر ماژولمسیر اسکریپت‌های ویژوال کوئری‌بیلدر
-۹۲`DirectoryCSS`VirtualPath~/ActiveQuery...مسیر ماژولمسیر استایل‌های ویژوال کوئری‌بیلدر
-۹۳`HttpCompressionEnabled`Booleanfalseفشرده‌سازیفشرده‌سازی در لایه اپلیکیشن (معمولاً در IIS فعال می‌شود)
-۹۴`MultipleQueriesPerSession`Booleantrueکوئری‌بیلدراجازه اجرای همزمان چند کوئری در یک سشن دیزاینر
-۹۵`ShouldUseMinifyBundle`Booleantrueسرعت لود صفحهاستفاده از فایل‌های فشرده و باندل‌شده JS/CSS در صفحات
-۹۶`CacheSlidingExpirationInterval`Int32 (Hours)24کش حافظهبازه انقضای شناور آیتم‌های کش هویتی به ساعت
-۹۷`CacheAbsoluteExpirationInterval`Int32 (Hours)48کش حافظهسقف مطلق و قطعی انقضای آیتم‌های کش به ساعت
-۹۸`AndroidSDKPath`PhysicalPathخالیسرور بیلد APKمسیر نصب Android SDK جهت کامپایل خودکار اپلیکیشن
-۹۹`AllowedMobilesSoftwares`Selector* (همه)کلاینت موبایلکلاینت‌های مجاز موبایل (*، APK بومی یا PWA)
-۱۰۰`Sync:RequireCentralOrganization`Booleantrueامنیت همگام‌سازیمحدودسازی فرآیند Sync فقط به کاربران سازمان مرکزی
-۱۰۱`Sync:SkipMissingPermissionOperations`Booleantrueپایداری Syncنادیده گرفتن دسترسی‌های ناشناخته هنگام ایمپورت پرمیشن
-۱۰۲`Sync:ImportTransactionTimeoutMinutes`Int32 (Minutes)15تایم‌اوت Syncسقف زمان تراکنش ایمپورت پکیج‌های فرآیندی در محیط مقصد
-۱۰۳`secureSettings / JwtSecret`SecretKeyخالیرمزنگاری کلانکلید امضای متقارن توکن‌های احراز هویت JWT
+| ردیف | نام کلید | نوع داده | مقدار پیش‌فرض | سطح حساسیت | دسته‌بندی و حوزه مسئولیت |
+| --- | --- | --- | --- | --- | --- |
+| ۱ | `aspnet:UseTaskFriendlySynchronizationContext` | Boolean | true | بحرانی | زیرساخت دات‌نت؛ پیشگیری از Deadlock ناهمگام |
+| ۲ | `aspnet:MaxJsonLength` | Int32 | 2147483647 | متوسط | سقف مجاز حجم دیسریالایز JSON فرم‌ها و سرویس‌ها |
+| ۳ | `aspnet:MaxJsonDeserializerMembers` | Int32 | 2147483647 | متوسط | سقف اعضای اشیاء JSON در دیسریالایزر MVC |
+| ۴ | `aspnet:RequestQueueLimitPerSession` | Int32 | 2147483647 | متوسط | سقف صف درخواست‌های همزمان یک نشست کلاینت |
+| ۵ | `webpages:Version` | String | 3.0.0.0 | استاندارد | نسخه موتور ASP.NET WebPages / Razor |
+| ۶ | `webpages:Enabled` | Boolean | false | متوسط | مسدودسازی اجرای مستقیم فایل‌های cshtml بدون کنترلر |
+| ۷ | `PreserveLoginUrl` | Boolean | true | استاندارد | حفظ آدرس صفحه ورود در ریدایرکت‌های احراز هویت |
+| ۸ | `ClientValidationEnabled` | Boolean | true | استاندارد | اعتبارسنجی سمت کلاینت با متادیتاهای مدل |
+| ۹ | `UnobtrusiveJavaScriptEnabled` | Boolean | true | استاندارد | اعتبارسنجی غیرمزاحم جاوااسکریپت با دیتااتریبیوت HTML5 |
+| ۱۰ | `owin:AutomaticAppStartup` | Boolean | true | بحرانی | کشف و اجرای خودکار کلاس Startup میدل‌ویرهای OWIN |
+| ۱۱ | `autoFormsAuthentication` | Boolean | false | بحرانی | غیرفعال‌سازی ماژول سنتی FormsAuth به نفع OWIN |
+| ۱۲ | `enableSimpleMembership` | Boolean | false | بحرانی | غیرفعال‌سازی پرووایدر قدیمی SimpleMembership |
+| ۱۳ | `TempFilePath` | VirtualPath | /Files/Temp/ | متوسط | مسیر نگهداری فایل‌های موقت و خروجی اکسپورت‌ها |
+| ۱۴ | `UserFilePath` | VirtualPath | /Files/Users/ | متوسط | مسیر تصاویر پروفایل و امضای دیجیتال پرسنل |
+| ۱۵ | `NewsFilePath` | VirtualPath | /Files/News/ | متوسط | مسیر پیوست‌ها و تصاویر ماژول اخبار سازمانی |
+| ۱۶ | `ImagesGalleryFilePath` | VirtualPath | /Files/ImagesGallery/ | متوسط | مسیر گالری تصاویر سیستم و آیکون‌های فرم |
+| ۱۷ | `DynamicPagesPath` | VirtualPath | /Files/Temp/ | متوسط | مسیر صفحات داینامیک و قالب‌های کامپایل‌شده |
+| ۱۸ | `EncryptFilesEnabled` | Boolean | false | امنیت دیسک | خط‌مشی عمومی رمزنگاری متقارن فایل‌ها بر روی استوریج |
+| ۱۹ | `ArchiveNotAllowedFileTypes` | CommaList | exe,msi | الزام افتا | فیلتر پسوند و امضای باینری فایل‌های اجرایی خطرناک |
+| ۲۰ | `largeFileMinLength` | Int64 (Bytes) | 1000000000 | کارایی حافظه | آستانه بایت تفکیک استریم فایل‌های حجیم (1GB) |
+| ۲۱ | `AllowAnonymousReadFileServices` | Boolean | false | امنیت دسترسی | مجوز دانلود فایل‌های بایگانی توسط کاربران ناشناس |
+| ۲۲ | `AllowAnonymousWriteFileServices` | Boolean | false | امنیت دسترسی | مجوز بارگذاری فایل در بایگانی توسط کاربران ناشناس |
+| ۲۳ | `ArchiveHelper:MinIoEndpoint` | Host:Port | خالی | زیرساخت ابری | آدرس سرور یا کلاستر آبجکت استوریج MinIO |
+| ۲۴ | `ArchiveHelper:MinIoAccessKey` | Credential | خالی | اطلاعات حساس | کلید دسترسی (Access Key) در کلاستر MinIO |
+| ۲۵ | `ArchiveHelper:MinIoSecretKey` | Credential | خالی | اطلاعات حساس | رمز عبور محرمانه (Secret Key) کلاستر MinIO |
+| ۲۶ | `ArchiveHelper:MinIoWithSSL` | Boolean | false | امنیت انتقال | استفاده از پروتکل امن HTTPS در تبادل با MinIO |
+| ۲۷ | `ArchiveHelper:MinIoIsSSLSecure` | Boolean | false | اعتبارسنجی SSL | اعتبارسنجی رسمی گواهی SSL در اتصال به MinIO |
+| ۲۸ | `ArchiveHelper:MinIoDefaultRequestHeadersExpectContinue` | Boolean | false | استاندارد | ارسال هدر Expect: 100-continue در ارسال به MinIO |
+| ۲۹ | `SystemSecurityProtocols` | CommaList | Tls,Tls11,Tls12,Tls13... | امنیت شبکه | پروتکل‌های خروجی مجاز SSL/TLS و سوییچ none |
+| ۳۰ | `IgnoreSystemSecurityProtocolsForSelfRequests` | Boolean | true | متوسط | نادیده گرفتن الزامات SSL برای درخواست‌های لوکال سرور |
+| ۳۱ | `Global_X_FRAME_Setting` | HeaderVal | SAMEORIGIN | الزام افتا | هدر امنیتی ضد حمله Clickjacking (X-Frame-Options) |
+| ۳۲ | `X_XSS_Protection` | HeaderVal | 1; mode=block | الزام افتا | هدر فعال‌سازی محافظت از تزریق اسکریپت در مرورگر |
+| ۳۳ | `Content_Security_Policy` | HeaderVal | object-src 'none'; | الزام افتا | هدر استاندارد CSP جهت محدودسازی آبجکت‌های ناامن |
+| ۳۴ | `Referrer-Policy` | HeaderVal | no-referrer | الزام افتا | عدم افشای آدرس صفحه قبلی به سایت‌های ثالث |
+| ۳۵ | `X_Content_Type_Options` | HeaderVal | nosniff | الزام افتا | مسدودسازی حدس نوع محتوا توسط مرورگر (ضد Sniffing) |
+| ۳۶ | `DefaultConnectionLimit` | Int32 | 200 | کارایی شبکه | سقف سوکت‌های همزمان خروجی به هر هاست (پیش‌فرض دات‌نت: ۲) |
+| ۳۷ | `Expect100Continue` | Boolean | false | لیتنسی شبکه | غیرفعال‌سازی هندشیک دو مرحله‌ای برای کاهش تاخیر HTTP |
+| ۳۸ | `UseNagleAlgorithm` | Boolean | false | لیتنسی شبکه | غیرفعال‌سازی بافر TCP نیگل جهت ارسال بلادرنگ بسته‌ها |
+| ۳۹ | `TrustedProxies` | CommaList | خالی | امنیت لودبالانسر | لیست IP پروکسی‌های معتبر جهت استخراج امن هدر XFF |
+| ۴۰ | `AnonymousFormAccess` | CommaList | \* (همه) | کنترل دسترسی | لیست سفید IPهای مجاز به مشاهده فرم‌های ناشناس |
+| ۴۱ | `CustomJsDenyRegexes` | RegexPattern | عبارات XHR/AJAX | امنیت فرانت‌اند | فیلتر کدهای خطرناک جاوااسکریپت در فرم‌ساز پویا |
+| ۴۲ | `SessionMultiple` | Boolean | true | تجربه کاربری | اجازه باز شدن چند تب همزمان برای یک نشست |
+| ۴۳ | `IdleTime` | Int32 (Minutes) | 200 | امنیت فیزیکی | مهلت عدم فعالیت کاربر پیش از قفل خودکار به دقیقه |
+| ۴۴ | `IsLoginPersistent` | Boolean | true | تجربه کاربری | پایداری کوکی ورود با بستن و باز کردن مرورگر |
+| ۴۵ | `EnableSingleUserModeLogin` | Boolean | false | امنیت اکانت | ممنوعیت لاگین همزمان با یک حساب از چند دستگاه مختلف |
+| ۴۶ | `LoginTimeoutHours` | Int32 (Hours) | 48 | احراز هویت | طول عمر کوکی احراز هویت OWIN ApplicationCookie |
+| ۴۷ | `ShowCaptcha` | Boolean | false | ضد Brute-Force | فعال‌سازی تصویر امنیتی کپچا در صفحه ورود به سامانه |
+| ۴۸ | `PasswordDifficultyScore` | Enum | Strong | الزام افتا | حداقل دشواری رمز عبور (Weak, Medium, Strong...) |
+| ۴۹ | `SSOTehranWebConfigSettingEnabled` | Boolean | false | سوییچ منبع | سوییچ خواندن تنظیمات SSO تهران از Web.config به جای DB |
+| ۵۰ | `AppClientID_tehran` | Credential | خالی | احراز هویت | شناسه کلاینت سامانه در سرور SSO تهران |
+| ۵۱ | `AppSecretKey_tehran` | Credential | خالی | احراز هویت | رمز محرمانه کلاینت در سرور SSO تهران |
+| ۵۲ | `Authority_URL_Tehran` | URL | خالی | احراز هویت | آدرس سرور احراز هویت مرکزی SSO تهران |
+| ۵۳ | `Redirect_URL_Tehran` | URL | خالی | احراز هویت | نشانی ریدایرکت بازگشتی سامانه پس از لاگین در SSO |
+| ۵۴ | `RateLimitEndpoints` | Delimited / JSON | ۳۰ رول پیش‌فرض | بحرانی (DDoS) | کلید یگانه کنترل نرخ درخواست‌ها و سهمیه‌بندی اندپوینت‌ها |
+| ۵۵ | `RateLimitEndpointsJson` | JSON Array | خالی | مکمل سهمیه | کلید اختیاری مکمل جهت تعریف قوانین به فرمت JSON |
+| ۵۶ | `ScriptTask:EnableCSharpLanguage` | Boolean | true | امنیت فرآیند | مجوز اجرای کدهای زبان C# در تسک اسکریپت BPMN |
+| ۵۷ | `ScriptTask:MaximumTimeout` | Int16 (Seconds) | 90 | کنترل منبع | سقف مهلت ثانیه‌ای اجرای تسک‌های اسکریپتی فرآیند |
+| ۵۸ | `ScriptTask:MaximumStatements` | Int32 | 20000 | ضد لوپ بی‌نهایت | حداکثر دستورات مجاز در اسکریپت برای پیشگیری از قفل سرور |
+| ۵۹ | `EnableTimer` | Boolean | false | وب‌فارم حساس | راه‌اندازی زمان‌بند Quartz.NET رویدادهای تایمر فرآیندی |
+| ۶۰ | `DatabaseProvider:CommandTimeoutSeconds` | Int32 (Seconds) | 0 (نامحدود) | پایداری دیتابیس | تایم‌اوت اجرای کوئری در ارائه‌دهندگان داده |
+| ۶۱ | `ProviderLimitations` | DSL Filter | \* (همه) | امنیت دیتابیس | محدودسازی اشیاء و عملیات مجاز پایگاه‌داده در Provider |
+| ۶۲ | `RestServiceAllowedHosts` | CommaList | \* (همه) | الزام افتا (SSRF) | لیست سفید دامنه‌های مجاز وب‌سرویس REST Provider |
+| ۶۳ | `WsdlServiceAllowedHosts` | CommaList | \* (همه) | الزام افتا (SSRF) | لیست سفید سرویس‌های وب SOAP/WSDL Provider |
+| ۶۴ | `AjaxScriptTimeOut` | Int32 (ms) | 1000000 | تایم‌اوت شبکه | مهلت پاسخگویی اسکریپت‌های آژاکس معمولی در کلاینت |
+| ۶۵ | `LargeDataAjaxScriptTimeOut` | Int32 (ms) | 180000 | تایم‌اوت شبکه | مهلت پاسخگویی تبادلات داده‌ای و گزارشات سنگین آژاکس |
+| ۶۶ | `WebApiRequestTimeOut` | Int32 (ms) | 600000 | تایم‌اوت شبکه | تایم‌اوت شیء HttpClient در فراخوانی‌های برون‌سازمانی |
+| ۶۷ | `MaximumLogRecordCount` | Int32 | 2147483640 | مدیریت لاگ | سقف مجاز بازیابی رکوردهای لاگ در مانیتورینگ سیستم |
+| ۶۸ | `SaveControllerLog` | Boolean | true | ممیزی سیستم | ثبت تاریخچه فراخوانی اکشن‌های کنترلرهای وب در لاگ |
+| ۶۹ | `SaveSelectLog` | Boolean | true | بحرانی کارایی | ثبت کوئری‌های SELECT (توصیه پروداکشن: false) |
+| ۷۰ | `SaveInsertLog` | Boolean | true | ممیزی داده | ثبت ممیزی عملیات درج در جدول SystemLogAsync |
+| ۷۱ | `SaveUpdateLog` | Boolean | true | ممیزی داده | ثبت ممیزی عملیات ویرایش رکوردها در لاگ دیتابیس |
+| ۷۲ | `SaveDeleteLog` | Boolean | true | ممیزی داده | ثبت ممیزی عملیات حذف رکوردها جهت کشف تخلفات |
+| ۷۳ | `ShouldLogAgent` | Boolean | true | اطلاعات کلاینت | ثبت هدر User-Agent مرورگر کلاینت در رکوردهای لاگ |
+| ۷۴ | `isProviderParamLogActive` | Boolean | false | دیباگ منبع داده | ثبت لاگ پارامترهای ارسالی به پروسیجرها و منابع داده |
+| ۷۵ | `isNotificationLogActive` | Boolean | true | ممیزی اعلان | ثبت تاریخچه وقایع ارسال اعلان‌ها و وب‌پوش‌ها |
+| ۷۶ | `LogVerbosityLevel` | Enum | 3 (AllInners) | افشای اطلاعات | سطح جزئیات خطاهای صادرشده به کاربران و کلاینت‌ها |
+| ۷۷ | `DbDurationLogs` | Boolean | false | پروفایلر کوئری | ردگیری فرامین کند دیتابیس در جدول dbo.DbDurationLogs |
+| ۷۸ | `isCacheLogActive` | Boolean | false | دیباگ کش | ثبت وقایع ثبت و ابطال آیتم‌ها در کش حافظه سیستم |
+| ۷۹ | `EnableNotification` | Boolean | true | سوییچ سراسری | کلید کلان فعال‌سازی ماژول اعلان‌های درون‌برنامه‌ای |
+| ۸۰ | `Push:HeartbeatSeconds` | Int32 (Seconds) | 15 | نگه‌دارنده سوکت | فاصله سیگنال‌های پینگ نگه‌دارنده اتصال زنده SSE |
+| ۸۱ | `Push:WebPushEnabled` | Boolean | true | نوتیفیکیشن مرورگر | ارسال اعلان‌های وب‌پوش استاندارد مرورگر (VAPID) |
+| ۸۲ | `Push:SSEEnabled` | Boolean | true | استریم رویداد | فعال‌سازی Server-Sent Events برای پیام‌های آنی کارتابل |
+| ۸۳ | `Push:SendLegacySubscriptionsWhenSseDelivered` | Boolean | false | ارسال مجدد | ارسال وب‌پوش حتی پس از دریافت موفق در کانال زنده SSE |
+| ۸۴ | `Push:MaxTabsPerBrowser` | Int32 | 12 | کنترل منبع سوکت | سقف تب‌های متصل به کانال SSE در یک مرورگر کلاینت |
+| ۸۵ | `Push:MaxTabsPerUser` | Int32 | 48 | کنترل منبع سوکت | سقف کل تب‌های متصل یک کاربر در تمام کامپیوترها/گوشی‌ها |
+| ۸۶ | `Push:WebPushFailureThreshold` | Int32 | 10 | مدارشکن (Breaker) | آستانه شکست متوالی وب‌پوش پیش از تعلیق موقت ارسال |
+| ۸۷ | `Push:WebPushCooldownSeconds` | Int32 (Seconds) | 120 | تنفس مدارشکن | دوره تنفس مدارشکن در شرایط قطعی اینترنت سرور |
+| ۸۸ | `Push:RoleParallelism` | Int32 | 8 | موازی‌سازی تردها | تعداد تردهای همزمان در دیسپچ نوتیفیکیشن به اعضای نقش |
+| ۸۹ | `Push:SseActiveTabOnly` | Boolean | false | بهینه‌سازی کلاینت | ارسال رویداد SSE فقط به تبی که کاربر روی آن فوکوس دارد |
+| ۹۰ | `BpmsVersionFiles` | VersionStr | 2.14.128 | الزامی در انتشار | شماره نسخه دارایی‌های وب جهت ابطال فوری کش کلاینت‌ها |
+| ۹۱ | `DirectoryJS` | VirtualPath | ~/ActiveQuery... | مسیر ماژول | مسیر اسکریپت‌های ویژوال کوئری‌بیلدر |
+| ۹۲ | `DirectoryCSS` | VirtualPath | ~/ActiveQuery... | مسیر ماژول | مسیر استایل‌های ویژوال کوئری‌بیلدر |
+| ۹۳ | `HttpCompressionEnabled` | Boolean | false | فشرده‌سازی | فشرده‌سازی در لایه اپلیکیشن (معمولاً در IIS فعال می‌شود) |
+| ۹۴ | `MultipleQueriesPerSession` | Boolean | true | کوئری‌بیلدر | اجازه اجرای همزمان چند کوئری در یک سشن دیزاینر |
+| ۹۵ | `ShouldUseMinifyBundle` | Boolean | true | سرعت لود صفحه | استفاده از فایل‌های فشرده و باندل‌شده JS/CSS در صفحات |
+| ۹۶ | `CacheSlidingExpirationInterval` | Int32 (Hours) | 24 | کش حافظه | بازه انقضای شناور آیتم‌های کش هویتی به ساعت |
+| ۹۷ | `CacheAbsoluteExpirationInterval` | Int32 (Hours) | 48 | کش حافظه | سقف مطلق و قطعی انقضای آیتم‌های کش به ساعت |
+| ۹۸ | `AndroidSDKPath` | PhysicalPath | خالی | سرور بیلد APK | مسیر نصب Android SDK جهت کامپایل خودکار اپلیکیشن |
+| ۹۹ | `AllowedMobilesSoftwares` | Selector | \* (همه) | کلاینت موبایل | کلاینت‌های مجاز موبایل (\*، APK بومی یا PWA) |
+| ۱۰۰ | `Sync:RequireCentralOrganization` | Boolean | true | امنیت همگام‌سازی | محدودسازی فرآیند Sync فقط به کاربران سازمان مرکزی |
+| ۱۰۱ | `Sync:SkipMissingPermissionOperations` | Boolean | true | پایداری Sync | نادیده گرفتن دسترسی‌های ناشناخته هنگام ایمپورت پرمیشن |
+| ۱۰۲ | `Sync:ImportTransactionTimeoutMinutes` | Int32 (Minutes) | 15 | تایم‌اوت Sync | سقف زمان تراکنش ایمپورت پکیج‌های فرآیندی در محیط مقصد |
+| ۱۰۳ | `secureSettings / JwtSecret` | SecretKey | خالی | رمزنگاری کلان | کلید امضای متقارن توکن‌های احراز هویت JWT |
 
 ### شناسنامه فنی و راهنمای عملیاتی کلیدها
 
@@ -1035,7 +963,7 @@ X-RateLimit-Reset: 1729345200
 
 ### زیرساخت زمان اجرا و هسته پردازش وب (Core Runtime و OWIN)
 
-aspnet:UseTaskFriendlySynchronizationContext
+#### aspnet:UseTaskFriendlySynchronizationContext
 
 **نوع:** Boolean | **حساسیت:** بحرانی | **پیش‌فرض:** `true` | **مقادیر معتبر:** `true` یا `false`
 
@@ -1046,7 +974,7 @@ aspnet:UseTaskFriendlySynchronizationContext
 <add key="aspnet:UseTaskFriendlySynchronizationContext" value="true" />
 ```
 
-aspnet:MaxJsonLength و aspnet:MaxJsonDeserializerMembers
+#### aspnet:MaxJsonLength و aspnet:MaxJsonDeserializerMembers
 
 **نوع:** Int32 | **حساسیت:** متوسط | **پیش‌فرض:** `2147483647` (حداکثر سقف مجاز دات‌نت) | **پیش‌فرض اولیه دات‌نت:** ۱۰۲,۴۰۰ کاراکتر برای MaximumJsonLength و ۱,۰۰۰ عضو برای Members
 
@@ -1059,7 +987,7 @@ aspnet:MaxJsonLength و aspnet:MaxJsonDeserializerMembers
 <add key="aspnet:MaxJsonDeserializerMembers" value="2147483647" />
 ```
 
-aspnet:RequestQueueLimitPerSession
+#### aspnet:RequestQueueLimitPerSession
 
 **نوع:** Int32 | **حساسیت:** متوسط
 
@@ -1069,17 +997,14 @@ aspnet:RequestQueueLimitPerSession
 <add key="aspnet:RequestQueueLimitPerSession" value="2147483647" />
 ```
 
-تنظیمات هسته صفحات وب و استارت‌آپ امنیتی OWIN
+#### تنظیمات هسته صفحات وب و استارت‌آپ امنیتی OWIN
 
 **حساسیت:** بحرانی
 
-- `owin:AutomaticAppStartup`: با مقدار `true` کلاس `Startup.cs` را به‌عنوان نقطه ورود OWIN ثبت می‌کند. این کلاس مسئول ثبت میدل‌ویرهای احراز هویت، کوکی، توکن خصوصی و میدل‌ویر ریت‌لیمیت است. هرگز نباید `false` شود.
-
-- `webpages:Enabled`: روی `false` تنظیم شده تا دسترسی مستقیم و فراخوانی فایل‌های نمای `.cshtml` بدون عبور از فیلترهای امنیتی کنترلر مسدود شود.
-
-- `autoFormsAuthentication` و `enableSimpleMembership`: هر دو `false` هستند تا ماژول‌های قدیمی دات‌نت مانع عملکرد صحیح OWIN Cookie Authentication نشوند.
-
-- `ClientValidationEnabled` و `UnobtrusiveJavaScriptEnabled`: هر دو `true` جهت فعال‌سازی اعتبارسنجی سمت کاربر با کدهای کم‌حجم HTML5.
+-   `owin:AutomaticAppStartup`: با مقدار `true` کلاس `Startup.cs` را به‌عنوان نقطه ورود OWIN ثبت می‌کند. این کلاس مسئول ثبت میدل‌ویرهای احراز هویت، کوکی، توکن خصوصی و میدل‌ویر ریت‌لیمیت است. هرگز نباید `false` شود.
+-   `webpages:Enabled`: روی `false` تنظیم شده تا دسترسی مستقیم و فراخوانی فایل‌های نمای `.cshtml` بدون عبور از فیلترهای امنیتی کنترلر مسدود شود.
+-   `autoFormsAuthentication` و `enableSimpleMembership`: هر دو `false` هستند تا ماژول‌های قدیمی دات‌نت مانع عملکرد صحیح OWIN Cookie Authentication نشوند.
+-   `ClientValidationEnabled` و `UnobtrusiveJavaScriptEnabled`: هر دو `true` جهت فعال‌سازی اعتبارسنجی سمت کاربر با کدهای کم‌حجم HTML5.
 
 ```
 <add key="owin:AutomaticAppStartup" value="true" />
@@ -1094,19 +1019,19 @@ aspnet:RequestQueueLimitPerSession
 
 ### مدیریت فایل‌ها، مسیرهای استوریج و ذخیره‌سازی ابری MinIO
 
-مسیرهای ذخیره‌سازی محلی فایل‌ها بر روی دیسک
+#### مسیرهای ذخیره‌سازی محلی فایل‌ها بر روی دیسک
 
 **نوع:** Virtual Path | **حساسیت:** متوسط
 
 این متغیرها ساختار پوشه‌های ذخیره‌سازی را در ریشه وب‌سایت تعیین می‌کنند. در استقرار سامانه‌های سازمانی، این پوشه‌ها می‌توانند روی دیسک‌های SAN/NAS یا به‌اشتراک‌گذاشته‌شده با پروتکل SMB نگاشت شوند:
 
-نام کلیدمقدار استانداردشرح محتوا و تمهیدات دیسک
-
-`TempFilePath``/Files/Temp/`مسیر نگهداری موقت اسناد در جریان آپلود قطعه‌ای، گزارشات اکسل و پی‌دی‌اف‌های موقت (نیازمند مجوز Full Modify)
-`UserFilePath``/Files/Users/`تصاویر پروفایل کاربران، امضاهای رسمی و اسناد هویتی پرسنلی
-`NewsFilePath``/Files/News/`فایل‌ها، ویدیوها و تصاویر بارگذاری‌شده در ماژول پورتال اخبار
-`ImagesGalleryFilePath``/Files/ImagesGallery/`گالری گرافیکی فرم‌ساز و آیکون‌های استفاده‌شده در دیاگرام فرآیندها
-`DynamicPagesPath``/Files/Temp/`مسیر نگهداری کدهای کامپایل‌شده فرم‌های داینامیک
+| نام کلید | مقدار استاندارد | شرح محتوا و تمهیدات دیسک |
+| --- | --- | --- |
+| `TempFilePath` | `/Files/Temp/` | مسیر نگهداری موقت اسناد در جریان آپلود قطعه‌ای، گزارشات اکسل و پی‌دی‌اف‌های موقت (نیازمند مجوز Full Modify) |
+| `UserFilePath` | `/Files/Users/` | تصاویر پروفایل کاربران، امضاهای رسمی و اسناد هویتی پرسنلی |
+| `NewsFilePath` | `/Files/News/` | فایل‌ها، ویدیوها و تصاویر بارگذاری‌شده در ماژول پورتال اخبار |
+| `ImagesGalleryFilePath` | `/Files/ImagesGallery/` | گالری گرافیکی فرم‌ساز و آیکون‌های استفاده‌شده در دیاگرام فرآیندها |
+| `DynamicPagesPath` | `/Files/Temp/` | مسیر نگهداری کدهای کامپایل‌شده فرم‌های داینامیک |
 
 ```
 <add key="TempFilePath" value="/Files/Temp/" />
@@ -1116,30 +1041,27 @@ aspnet:RequestQueueLimitPerSession
 <add key="DynamicPagesPath" value="/Files/Temp/" />
 ```
 
-ArchiveNotAllowedFileTypes (ممیزی عمیق فایل‌های آپلودی)
+#### ArchiveNotAllowedFileTypes (ممیزی عمیق فایل‌های آپلودی)
 
 **نوع:** فهرست جداشده با کاما | **حساسیت:** الزام افتا
 
 یکی از رایج‌ترین بردارهای نفوذ به سرورهای وب، آپلود وب‌شل‌ها یا بدافزارهای اجرایی در پوشه‌های استوریج است. کلاس `ArchiveFileValidator.cs` این تنظیم را خوانده و فایل را با دو لایه امنیتی می‌سنجد:
 
-- **بررسی پسوند فایل:** مقایسه با لیست سیاه پسوندهای غیرمجاز.
-
-- **ممیزی امضای بایت‌های جادویی (Magic Bytes Inspection):** حتی اگر کاربر نام فایل مخرب را به `invoice.pdf` تغییر دهد، سیستم دو بایت اول فایل را می‌خواند؛ در صورت وجود امضای `0x4D, 0x5A` (شناسه MZ فایل‌های اجرایی دات‌نت و ویندوز PE)، تگ‌های وب‌سرور `<%@ Page` یا ساختارهای Batch، فایل مسدود شده و خطای امنیتی ثبت می‌شود.
+1.  **بررسی پسوند فایل:** مقایسه با لیست سیاه پسوندهای غیرمجاز.
+2.  **ممیزی امضای بایت‌های جادویی (Magic Bytes Inspection):** حتی اگر کاربر نام فایل مخرب را به `invoice.pdf` تغییر دهد، سیستم دو بایت اول فایل را می‌خواند؛ در صورت وجود امضای `0x4D, 0x5A` (شناسه MZ فایل‌های اجرایی دات‌نت و ویندوز PE)، تگ‌های وب‌سرور `<%@ Page` یا ساختارهای Batch، فایل مسدود شده و خطای امنیتی ثبت می‌شود.
 
 ```
 <!-- توصیه مرکز افتا برای محیط‌های عملیاتی -->
 <add key="ArchiveNotAllowedFileTypes" value="exe,msi,dll,scr,sys,cpl,ocx,bat,cmd,aspx,ashx,asmx,vbs,ps1,sh,jsp,cgi" />
 ```
 
-تنظیمات استریم فایل‌های حجیم و رمزنگاری استوریج
+#### تنظیمات استریم فایل‌های حجیم و رمزنگاری استوریج
 
 **حساسیت:** متوسط
 
-- `largeFileMinLength`: آستانه بایت تفکیک فایل‌های حجیم (پیش‌فرض: `1000000000` بایت، حدود ۱ گیگابایت). اسناد بالاتر از این حجم در بافر رم لود نمی‌شوند و مستقیماً از طریق استریم بافرشده روی هارد دیسک خوانده یا نوشته می‌شوند تا از خطای OutOfMemoryException جلوگیری شود.
-
-- `EncryptFilesEnabled`: خط‌مشی عمومی رمزنگاری متقارن فایل‌ها در استوریج (پیش‌فرض: `false`). در سازمان‌های با محرمانگی بالا با تنظیم روی `true`، فایل‌ها قبل از ذخیره روی هارد دیسک با الگوریتم متقارن رمز می‌شوند.
-
-- `AllowAnonymousReadFileServices` و `AllowAnonymousWriteFileServices`: پیش‌فرض هر دو `false` است و فراخوانی ناشناس سرویس‌های بایگانی را مسدود می‌کند.
+-   `largeFileMinLength`: آستانه بایت تفکیک فایل‌های حجیم (پیش‌فرض: `1000000000` بایت، حدود ۱ گیگابایت). اسناد بالاتر از این حجم در بافر رم لود نمی‌شوند و مستقیماً از طریق استریم بافرشده روی هارد دیسک خوانده یا نوشته می‌شوند تا از خطای OutOfMemoryException جلوگیری شود.
+-   `EncryptFilesEnabled`: خط‌مشی عمومی رمزنگاری متقارن فایل‌ها در استوریج (پیش‌فرض: `false`). در سازمان‌های با محرمانگی بالا با تنظیم روی `true`، فایل‌ها قبل از ذخیره روی هارد دیسک با الگوریتم متقارن رمز می‌شوند.
+-   `AllowAnonymousReadFileServices` و `AllowAnonymousWriteFileServices`: پیش‌فرض هر دو `false` است و فراخوانی ناشناس سرویس‌های بایگانی را مسدود می‌کند.
 
 ```
 <add key="largeFileMinLength" value="1000000000" />
@@ -1148,20 +1070,20 @@ ArchiveNotAllowedFileTypes (ممیزی عمیق فایل‌های آپلودی)
 <add key="AllowAnonymousWriteFileServices" value="false" />
 ```
 
-پیکربندی کلاستر ذخیره‌سازی ابری MinIO (سازگار با S3)
+#### پیکربندی کلاستر ذخیره‌سازی ابری MinIO (سازگار با S3)
 
 **حساسیت:** بحرانی
 
 در زیرساخت‌های نوین سازمانی، فایل‌ها به‌جای ذخیره روی دیسک محلی وب‌سرور، درون کلاسترهای آبجکت استوریج MinIO ذخیره می‌شوند:
 
-نام کلیدنوع دادهشرح تنظیم و نمونه مقدار
-
-`ArchiveHelper:MinIoEndpoint`Stringآدرس سرور یا کلاستر لودبالانس MinIO همراه پورت (مثال: `s3.organization.ir:9000`)
-`ArchiveHelper:MinIoAccessKey`Stringشناسه دسترسی یا Access Key تولیدشده در کنسول مدیریتی MinIO
-`ArchiveHelper:MinIoSecretKey`Stringرمز عبور محرمانه (Secret Key) متناظر با Access Key
-`ArchiveHelper:MinIoWithSSL`Booleanاستفاده از پروتکل امن HTTPS (توصیه: `true`)
-`ArchiveHelper:MinIoIsSSLSecure`Booleanاعتبارسنجی سرتیفیکیت SSL (در صورت استفاده از گواهی سازمانی داخلی مقدار `false` بگذارید)
-`ArchiveHelper:MinIoDefaultRequestHeadersExpectContinue`Booleanارسال هدر Expect: 100-continue (پیش‌فرض: `false`)
+| نام کلید | نوع داده | شرح تنظیم و نمونه مقدار |
+| --- | --- | --- |
+| `ArchiveHelper:MinIoEndpoint` | String | آدرس سرور یا کلاستر لودبالانس MinIO همراه پورت (مثال: `s3.organization.ir:9000`) |
+| `ArchiveHelper:MinIoAccessKey` | String | شناسه دسترسی یا Access Key تولیدشده در کنسول مدیریتی MinIO |
+| `ArchiveHelper:MinIoSecretKey` | String | رمز عبور محرمانه (Secret Key) متناظر با Access Key |
+| `ArchiveHelper:MinIoWithSSL` | Boolean | استفاده از پروتکل امن HTTPS (توصیه: `true`) |
+| `ArchiveHelper:MinIoIsSSLSecure` | Boolean | اعتبارسنجی سرتیفیکیت SSL (در صورت استفاده از گواهی سازمانی داخلی مقدار `false` بگذارید) |
+| `ArchiveHelper:MinIoDefaultRequestHeadersExpectContinue` | Boolean | ارسال هدر Expect: 100-continue (پیش‌فرض: `false`) |
 
 ```
 <!-- نمونه پیکربندی کلاستر MinIO سازمان -->
@@ -1175,15 +1097,13 @@ ArchiveNotAllowedFileTypes (ممیزی عمیق فایل‌های آپلودی)
 
 ### امنیت شبکه، پروتکل‌های رمزنگاری و هدرهای افتا (AFTA Compliance)
 
-SystemSecurityProtocols و مدیریت ارتباطات خروجی SSL/TLS
+#### SystemSecurityProtocols و مدیریت ارتباطات خروجی SSL/TLS
 
 **نوع:** Network Protocol | **حساسیت:** بحرانی (Security)
 
-- **مقدار پیش‌فرض:** `Tls,Tls11,Tls12,Tls13,Ssl3,SystemDefault`
-
-- **توصیه سخت‌سازی پروداکشن:** `Tls12,Tls13` (حذف پروتکل‌های ضعیف SSL3 و TLS 1.0)
-
-- **ویژگی اختصاصی کلیدواژه none:** غیرفعال‌سازی بررسی گواهی SSL (Bypass Callback)
+-   **مقدار پیش‌فرض:** `Tls,Tls11,Tls12,Tls13,Ssl3,SystemDefault`
+-   **توصیه سخت‌سازی پروداکشن:** `Tls12,Tls13` (حذف پروتکل‌های ضعیف SSL3 و TLS 1.0)
+-   **ویژگی اختصاصی کلیدواژه none:** غیرفعال‌سازی بررسی گواهی SSL (Bypass Callback)
 
 در کلاس `SecurityProtocolHelper.cs`، اگر رشته این تنظیم حاوی کلمه `none` باشد (مثلاً `Tls12,none`)، سیستم متد `ServerCertificateValidationCallback` را طوری تنظیم می‌کند که تمام گواهی‌های SSL (حتی نامعتبر، منقضی‌شده یا Self-Signed) را تایید کند. این ویژگی فقط برای محیط‌های توسعه و تست داخلی طراحی شده و در سرور پروداکشن نباید استفاده شود.
 
@@ -1195,17 +1115,17 @@ SystemSecurityProtocols و مدیریت ارتباطات خروجی SSL/TLS
 <add key="IgnoreSystemSecurityProtocolsForSelfRequests" value="true" />
 ```
 
-هدرهای استاندارد امنیتی پاسخ HTTP (الزامات مرکز مدیریت راهبردی افتا)
+#### هدرهای استاندارد امنیتی پاسخ HTTP (الزامات مرکز مدیریت راهبردی افتا)
 
 **حساسیت:** الزام ممیزی. این هدرها در متد `Afta_headers` در فایل `Global.asax.cs` خوانده شده و به تمام خروجی‌های وب‌سایت اضافه می‌شوند:
 
-نام کلید در وب‌کانفیگمقدار استانداردهدر HTTP تولیدشدههدف دفاعی در برابر حملات سایبری
-
-`Global_X_FRAME_Setting``SAMEORIGIN``X-Frame-Options`جلوگیری از بارگذاری صفحات درون iframe در سایت‌های ناشناس (ضد حمله Clickjacking)
-`X_XSS_Protection``1; mode=block``X-XSS-Protection`دستور به مرورگر برای مسدودسازی صفحه در صورت کشف کدهای تزریقی XSS
-`Content_Security_Policy``object-src 'none';``Content-Security-Policy`مسدودسازی بارگذاری افزونه‌های مخرب، جاوا اپلت و فلش
-`Referrer-Policy``no-referrer``Referrer-Policy`عدم ارسال اطلاعات حساس موجود در URL به سرورهای مقصد هنگام کلیک روی لینک‌ها
-`X_Content_Type_Options``nosniff``X-Content-Type-Options`اجبار مرورگر به پیروی از MIME-Type اعلامی سرور و عدم حدس نوع محتوا
+| نام کلید در وب‌کانفیگ | مقدار استاندارد | هدر HTTP تولیدشده | هدف دفاعی در برابر حملات سایبری |
+| --- | --- | --- | --- |
+| `Global_X_FRAME_Setting` | `SAMEORIGIN` | `X-Frame-Options` | جلوگیری از بارگذاری صفحات درون iframe در سایت‌های ناشناس (ضد حمله Clickjacking) |
+| `X_XSS_Protection` | `1; mode=block` | `X-XSS-Protection` | دستور به مرورگر برای مسدودسازی صفحه در صورت کشف کدهای تزریقی XSS |
+| `Content_Security_Policy` | `object-src 'none';` | `Content-Security-Policy` | مسدودسازی بارگذاری افزونه‌های مخرب، جاوا اپلت و فلش |
+| `Referrer-Policy` | `no-referrer` | `Referrer-Policy` | عدم ارسال اطلاعات حساس موجود در URL به سرورهای مقصد هنگام کلیک روی لینک‌ها |
+| `X_Content_Type_Options` | `nosniff` | `X-Content-Type-Options` | اجبار مرورگر به پیروی از MIME-Type اعلامی سرور و عدم حدس نوع محتوا |
 
 ```
 <add key="Global_X_FRAME_Setting" value="SAMEORIGIN" />
@@ -1215,15 +1135,13 @@ SystemSecurityProtocols و مدیریت ارتباطات خروجی SSL/TLS
 <add key="X_Content_Type_Options" value="nosniff" />
 ```
 
-بهینه‌سازی کارایی شبکه و ارتباطات خروجی سوکت
+#### بهینه‌سازی کارایی شبکه و ارتباطات خروجی سوکت
 
 **حساسیت:** بحرانی کارایی
 
-- `DefaultConnectionLimit`: در .NET Framework مقدار پیش‌فرض سقف اتصالات خروجی برای برنامه‌های غیر وب تنها ۲ اتصال همزمان است که برای فراخوانی وب‌سرویس‌های سازمانی بسیار پایین است و صف‌های طویل تاخیر ایجاد می‌کند. با مقدار `200` تا `1000`، ظرفیت همزمانی سرور افزایش می‌یابد.
-
-- `Expect100Continue`: با مقدار `false`، مرحله اضافی ارسال هدر انتظاری حذف شده و بدنه درخواست بلافاصله به وب‌سرویس‌های بیرونی ارسال می‌شود که لیتنسی شبکه را کاهش می‌دهد.
-
-- `UseNagleAlgorithm`: مقدار `false` الگوریتم بافرینگ بسته TCP نِیگل را خاموش می‌کند تا پیام‌های سبک بلافاصله در شبکه ارسال شوند.
+-   `DefaultConnectionLimit`: در .NET Framework مقدار پیش‌فرض سقف اتصالات خروجی برای برنامه‌های غیر وب تنها ۲ اتصال همزمان است که برای فراخوانی وب‌سرویس‌های سازمانی بسیار پایین است و صف‌های طویل تاخیر ایجاد می‌کند. با مقدار `200` تا `1000`، ظرفیت همزمانی سرور افزایش می‌یابد.
+-   `Expect100Continue`: با مقدار `false`، مرحله اضافی ارسال هدر انتظاری حذف شده و بدنه درخواست بلافاصله به وب‌سرویس‌های بیرونی ارسال می‌شود که لیتنسی شبکه را کاهش می‌دهد.
+-   `UseNagleAlgorithm`: مقدار `false` الگوریتم بافرینگ بسته TCP نِیگل را خاموش می‌کند تا پیام‌های سبک بلافاصله در شبکه ارسال شوند.
 
 ```
 <add key="DefaultConnectionLimit" value="200" />
@@ -1231,17 +1149,14 @@ SystemSecurityProtocols و مدیریت ارتباطات خروجی SSL/TLS
 <add key="UseNagleAlgorithm" value="false" />
 ```
 
-TrustedProxies و کنترل دسترسی فرم‌های ناشناس
+#### TrustedProxies و کنترل دسترسی فرم‌های ناشناس
 
 **نوع:** IP Security | **حساسیت:** بحرانی
 
-- `TrustedProxies`: لیست IP لودبالانسرها، Reverse Proxyها و WAFهای معتبر سازمان (مانند Nginx، HAProxy، F5 یا Cloudflare) جداشده با کاما. اگر درخواست از این آدرس‌ها وارد شود، آخرین IP غیر پروکسی در هدر `X-Forwarded-For` استخراج می‌شود؛ در غیر این صورت هدر نادیده گرفته می‌شود تا مهاجم نتواند IP واقعی خود را جعل کند.
-
-- `AnonymousFormAccess`: لیست سفید IPهای مجاز برای ثبت فرم‌های ناشناس فرآیندی. مقدار `*` دسترسی عمومی را آزاد می‌گذارد، اما می‌توان آن را به رنج داخلی سازمان محدود کرد.
-
-- `CustomJsDenyRegexes`: الگوهای منظم جداشده با ` or ` برای شناسایی و مسدودسازی کدهای مخرب نظیر `fetch(`، `$.ajax(` و `XMLHttpRequest` در فرم‌های پویا.
-
-- `secureSettings / JwtSecret`: کلید امضای متقارن توکن‌های احراز هویت JWT (حداقل ۳۲ کاراکتر پیچیده تصادفی).
+-   `TrustedProxies`: لیست IP لودبالانسرها، Reverse Proxyها و WAFهای معتبر سازمان (مانند Nginx، HAProxy، F5 یا Cloudflare) جداشده با کاما. اگر درخواست از این آدرس‌ها وارد شود، آخرین IP غیر پروکسی در هدر `X-Forwarded-For` استخراج می‌شود؛ در غیر این صورت هدر نادیده گرفته می‌شود تا مهاجم نتواند IP واقعی خود را جعل کند.
+-   `AnonymousFormAccess`: لیست سفید IPهای مجاز برای ثبت فرم‌های ناشناس فرآیندی. مقدار `*` دسترسی عمومی را آزاد می‌گذارد، اما می‌توان آن را به رنج داخلی سازمان محدود کرد.
+-   `CustomJsDenyRegexes`: الگوهای منظم جداشده با `or` برای شناسایی و مسدودسازی کدهای مخرب نظیر `fetch(`، `$.ajax(` و `XMLHttpRequest` در فرم‌های پویا.
+-   `secureSettings / JwtSecret`: کلید امضای متقارن توکن‌های احراز هویت JWT (حداقل ۳۲ کاراکتر پیچیده تصادفی).
 
 ```
 <!-- نمونه در استقرار پشت لودبالانسر Nginx یا F5 -->
@@ -1256,19 +1171,19 @@ TrustedProxies و کنترل دسترسی فرم‌های ناشناس
 
 ### احراز هویت، کنترل نشست‌ها و مدیریت کاربران
 
-کنترل نشست‌ها، ورود همزمان و زمان انقضای کوکی
+#### کنترل نشست‌ها، ورود همزمان و زمان انقضای کوکی
 
 **حساسیت:** متوسط
 
-نام کلیدنوع دادهپیش‌فرضشرح جامع رفتار در سامانه
-
-`LoginTimeoutHours`Int3248طول عمر کوکی احراز هویت OWIN ApplicationCookie بر حسب ساعت. پس از این مدت کاربر موظف به ورود مجدد است.
-`IdleTime`Int32200مدت زمان عدم فعالیت به دقیقه؛ در صورت بی‌استفاده ماندن صفحه، سیستم کاربر را قفل یا لاگ‌اوت می‌کند.
-`SessionMultiple`Booleantrueاجازه باز کردن چند تب همزمان در یک مرورگر برای انجام امور کارتابل.
-`IsLoginPersistent`Booleantrueماندگاری کوکی لاگین در صورت بستن و باز کردن مجدد مرورگر.
-`EnableSingleUserModeLogin`Booleanfalse**ممنوعیت ورود همزمان با یک اکانت:** در صورت `true` بودن، اگر کاربری در سیستم لاگین باشد، ورود مجدد با همان نام کاربری از سیستم یا مرورگر دیگر مسدود شده یا نشست قبلی باطل می‌شود.
-`ShowCaptcha`Booleanfalseفعال‌سازی تصویر امنیتی (کپچا) در فرم ورود جهت پیشگیری از حملات خودکار حدس کلمه عبور.
-`PasswordDifficultyScore`EnumStrongحداقل دشواری رمز عبور (مقادیر: `Blank`، `Weak`، `Medium`، `Strong`، `VeryStrong`). در پروداکشن مقدار `Strong` الزامی است.
+| نام کلید | نوع داده | پیش‌فرض | شرح جامع رفتار در سامانه |
+| --- | --- | --- | --- |
+| `LoginTimeoutHours` | Int32 | 48 | طول عمر کوکی احراز هویت OWIN ApplicationCookie بر حسب ساعت. پس از این مدت کاربر موظف به ورود مجدد است. |
+| `IdleTime` | Int32 | 200 | مدت زمان عدم فعالیت به دقیقه؛ در صورت بی‌استفاده ماندن صفحه، سیستم کاربر را قفل یا لاگ‌اوت می‌کند. |
+| `SessionMultiple` | Boolean | true | اجازه باز کردن چند تب همزمان در یک مرورگر برای انجام امور کارتابل. |
+| `IsLoginPersistent` | Boolean | true | ماندگاری کوکی لاگین در صورت بستن و باز کردن مجدد مرورگر. |
+| `EnableSingleUserModeLogin` | Boolean | false | **ممنوعیت ورود همزمان با یک اکانت:** در صورت `true` بودن، اگر کاربری در سیستم لاگین باشد، ورود مجدد با همان نام کاربری از سیستم یا مرورگر دیگر مسدود شده یا نشست قبلی باطل می‌شود. |
+| `ShowCaptcha` | Boolean | false | فعال‌سازی تصویر امنیتی (کپچا) در فرم ورود جهت پیشگیری از حملات خودکار حدس کلمه عبور. |
+| `PasswordDifficultyScore` | Enum | Strong | حداقل دشواری رمز عبور (مقادیر: `Blank`، `Weak`، `Medium`، `Strong`، `VeryStrong`). در پروداکشن مقدار `Strong` الزامی است. |
 
 ```
 <add key="LoginTimeoutHours" value="48" />
@@ -1280,21 +1195,17 @@ TrustedProxies و کنترل دسترسی فرم‌های ناشناس
 <add key="PasswordDifficultyScore" value="Strong" />
 ```
 
-تنظیمات سامانه احراز هویت متمرکز (SSO) شهرداری تهران
+#### تنظیمات سامانه احراز هویت متمرکز (SSO) شهرداری تهران
 
 **نوع:** SSO / OAuth2 | **حساسیت:** بحرانی
 
 در پروژه‌هایی که ورود کاربران از طریق درگاه احراز هویت شهرداری تهران انجام می‌شود، کلیدهای زیر مشخصات پروتکل OAuth2 را هدایت می‌کنند:
 
-- `SSOTehranWebConfigSettingEnabled`: اگر `true` باشد، اطلاعات از این کلیدها خوانده می‌شود؛ در غیر این صورت از جدول `SystemConfiguration` واکشی می‌شود.
-
-- `AppClientID_tehran`: شناسه ثبت‌شده اپلیکیشن در IdentityServer تهران.
-
-- `AppSecretKey_tehran`: رمز عبور محرمانه کلاینت.
-
-- `Authority_URL_Tehran`: آدرس سرور اصلی صدور توکن SSO.
-
-- `Redirect_URL_Tehran`: نشانی بازگشتی ریدایرکت سامانه پس از ورود موفق.
+-   `SSOTehranWebConfigSettingEnabled`: اگر `true` باشد، اطلاعات از این کلیدها خوانده می‌شود؛ در غیر این صورت از جدول `SystemConfiguration` واکشی می‌شود.
+-   `AppClientID_tehran`: شناسه ثبت‌شده اپلیکیشن در IdentityServer تهران.
+-   `AppSecretKey_tehran`: رمز عبور محرمانه کلاینت.
+-   `Authority_URL_Tehran`: آدرس سرور اصلی صدور توکن SSO.
+-   `Redirect_URL_Tehran`: نشانی بازگشتی ریدایرکت سامانه پس از ورود موفق.
 
 ```
 <add key="SSOTehranWebConfigSettingEnabled" value="false" />
@@ -1306,7 +1217,7 @@ TrustedProxies و کنترل دسترسی فرم‌های ناشناس
 
 ### کنترل نرخ ترافیک و سهمیه‌بندی (Rate Limiting Engine)
 
-RateLimitEndpoints (کلید یگانه سهمیه‌بندی در Web.config)
+#### RateLimitEndpoints (کلید یگانه سهمیه‌بندی در Web.config)
 
 **نوع:** Delimited / JSON | **حساسیت:** بحرانی (Security و Performance)
 
@@ -1342,17 +1253,14 @@ RateLimitEndpoints (کلید یگانه سهمیه‌بندی در Web.config)
 
 ### موتور فرآیند، اسکریپت‌ها و زمان‌بند پویا (BPMN Script Task و Timer)
 
-موتور تسک‌های اسکریپتی (Script Tasks) و زمان‌بند Quartz.NET
+#### موتور تسک‌های اسکریپتی (Script Tasks) و زمان‌بند Quartz.NET
 
 **حساسیت:** بحرانی
 
-- `ScriptTask:EnableCSharpLanguage`: مجوز اجرای زبان C# در تسک اسکریپتی فرآیند توسط موتور کامپایلر Roslyn دات‌نت (پیش‌فرض: `true`). در صورت تنظیم روی `false`، فقط زبان جاوااسکریپت اجازه اجرا دارد.
-
-- `ScriptTask:MaximumTimeout`: سقف مجاز زمان اجرای اسکریپت بر حسب ثانیه (پیش‌فرض: `90`). مانع از قفل شدن ریسه به دلیل محاسبات سنگین کدهای کاربر می‌شود.
-
-- `ScriptTask:MaximumStatements`: حداکثر تعداد دستورات و تکرار حلقه‌های مجاز در اسکریپت (پیش‌فرض: `20000`). مانع از حلقه‌های بی‌نهایت ناخواسته می‌شود.
-
-- `EnableTimer`: راه‌اندازی سرویس زمان‌بندی پویا (Quartz.NET). **هشدار وب‌فارم:** در کلاسترهای چند سروری، این کلید فقط روی یک سرور باید `true` باشد تا از اجرای موازی و تکراری تایمرهای فرآیندی جلوگیری شود.
+-   `ScriptTask:EnableCSharpLanguage`: مجوز اجرای زبان C# در تسک اسکریپتی فرآیند توسط موتور کامپایلر Roslyn دات‌نت (پیش‌فرض: `true`). در صورت تنظیم روی `false`، فقط زبان جاوااسکریپت اجازه اجرا دارد.
+-   `ScriptTask:MaximumTimeout`: سقف مجاز زمان اجرای اسکریپت بر حسب ثانیه (پیش‌فرض: `90`). مانع از قفل شدن ریسه به دلیل محاسبات سنگین کدهای کاربر می‌شود.
+-   `ScriptTask:MaximumStatements`: حداکثر تعداد دستورات و تکرار حلقه‌های مجاز در اسکریپت (پیش‌فرض: `20000`). مانع از حلقه‌های بی‌نهایت ناخواسته می‌شود.
+-   `EnableTimer`: راه‌اندازی سرویس زمان‌بندی پویا (Quartz.NET). **هشدار وب‌فارم:** در کلاسترهای چند سروری، این کلید فقط روی یک سرور باید `true` باشد تا از اجرای موازی و تکراری تایمرهای فرآیندی جلوگیری شود.
 
 ```
 <add key="ScriptTask:EnableCSharpLanguage" value="true" />
@@ -1365,15 +1273,13 @@ RateLimitEndpoints (کلید یگانه سهمیه‌بندی در Web.config)
 
 ### ارائه‌دهندگان داده و لیست‌های سفید وب‌سرویس (SSRF Whitelisting)
 
-کنترل دسترسی دیتابیس و لیست‌های سفید REST و SOAP
+#### کنترل دسترسی دیتابیس و لیست‌های سفید REST و SOAP
 
 **نوع:** Provider Security | **حساسیت:** الزام افتا
 
-- `ProviderLimitations`: فیلتر کردن اشیاء پایگاه‌داده در ماژول منبع داده. مقادیر مجاز شامل `*` (همه)، `MaximumLimitation` (مسدودسازی کلیه جداول زیرساختی سامانه) و الگوهای سفارشی نظیر `Operation_SqlDeleteStatement` است.
-
-- `RestServiceAllowedHosts` و `WsdlServiceAllowedHosts`: لیست سفید دامنه‌ها و هاست‌های مجاز در فراخوانی‌های وب‌سرویس جهت ممانعت از حملات جعل درخواست سمت سرور (SSRF). مقدار `*` دسترسی عمومی را آزاد می‌گذارد، اما در محیط‌های حساس باید با دامنه‌های مشخص پر شود.
-
-- `DatabaseProvider:CommandTimeoutSeconds`: سقف ثانیه‌ای تایم‌اوت اجرای کوئری در منابع داده (مقدار ۰ معادل تایم‌اوت نامحدود است).
+-   `ProviderLimitations`: فیلتر کردن اشیاء پایگاه‌داده در ماژول منبع داده. مقادیر مجاز شامل `*` (همه)، `MaximumLimitation` (مسدودسازی کلیه جداول زیرساختی سامانه) و الگوهای سفارشی نظیر `Operation_SqlDeleteStatement` است.
+-   `RestServiceAllowedHosts` و `WsdlServiceAllowedHosts`: لیست سفید دامنه‌ها و هاست‌های مجاز در فراخوانی‌های وب‌سرویس جهت ممانعت از حملات جعل درخواست سمت سرور (SSRF). مقدار `*` دسترسی عمومی را آزاد می‌گذارد، اما در محیط‌های حساس باید با دامنه‌های مشخص پر شود.
+-   `DatabaseProvider:CommandTimeoutSeconds`: سقف ثانیه‌ای تایم‌اوت اجرای کوئری در منابع داده (مقدار ۰ معادل تایم‌اوت نامحدود است).
 
 ```
 <add key="ProviderLimitations" value="MaximumLimitation" />
@@ -1384,15 +1290,15 @@ RateLimitEndpoints (کلید یگانه سهمیه‌بندی در Web.config)
 
 ### مهلت‌های زمانی و تایم‌اوت‌های ارتباطی (Timeouts)
 
-مهلت‌های زمانی ارتباطات کلاینت و کلاینت HTTP
+#### مهلت‌های زمانی ارتباطات کلاینت و کلاینت HTTP
 
 **واحد:** میلی‌ثانیه | **حساسیت:** متوسط
 
-نام کلیدمقدار پیش‌فرضمعادل زمانیتوضیحات و کاربرد
-
-`AjaxScriptTimeOut``1000000`۱۶.۶ دقیقهمهلت زمانی اجرای اسکریپت‌های آژاکس معمولی در مرورگر کلاینت
-`LargeDataAjaxScriptTimeOut``180000`۳ دقیقهمهلت فراخوانی‌های داده‌ای سنگین و گزارشات بزرگ آژاکس
-`WebApiRequestTimeOut``600000`۱۰ دقیقهتایم‌اوت پایه فراخوانی‌های شیء سراسری HttpClient در ارسال درخواست‌های خروجی سامانه
+| نام کلید | مقدار پیش‌فرض | معادل زمانی | توضیحات و کاربرد |
+| --- | --- | --- | --- |
+| `AjaxScriptTimeOut` | `1000000` | ۱۶.۶ دقیقه | مهلت زمانی اجرای اسکریپت‌های آژاکس معمولی در مرورگر کلاینت |
+| `LargeDataAjaxScriptTimeOut` | `180000` | ۳ دقیقه | مهلت فراخوانی‌های داده‌ای سنگین و گزارشات بزرگ آژاکس |
+| `WebApiRequestTimeOut` | `600000` | ۱۰ دقیقه | تایم‌اوت پایه فراخوانی‌های شیء سراسری HttpClient در ارسال درخواست‌های خروجی سامانه |
 
 ```
 <add key="AjaxScriptTimeOut" value="1000000" />
@@ -1402,32 +1308,29 @@ RateLimitEndpoints (کلید یگانه سهمیه‌بندی در Web.config)
 
 ### سیستم ممیزی دیتابیس، لاگینگ و سطح نمایش خطاها
 
-تنظیمات ممیزی تراکنش‌ها و ثبت وقایع ORM
+#### تنظیمات ممیزی تراکنش‌ها و ثبت وقایع ORM
 
 **حساسیت:** بحرانی کارایی
 
-نام کلیدپیش‌فرضتوصیه پروداکشنشرح کارکرد و اثر بر دیتابیس
-
-`SaveSelectLog`true**false**ثبت کلیه کوئری‌های SELECT در لاگ. در پروداکشن برای جلوگیری از اشباع دیسک و افت IOPS حتماً خاموش شود.
-`SaveInsertLog`truetrueثبت ممیزی عملیات درج رکوردها در جدول SystemLogAsync
-`SaveUpdateLog`truetrueثبت ممیزی عملیات به‌روزرسانی داده‌ها در لاگ
-`SaveDeleteLog`truetrueثبت ممیزی عملیات حذف داده‌ها جهت ردیابی‌های امنیتی
-`SaveControllerLog`truetrueثبت فراخوانی اکشن‌های کنترلرهای سیستم
-`ShouldLogAgent`truetrueثبت مشخصات User-Agent دستگاه کلاینت در لاگ
-`isProviderParamLogActive`falsefalseثبت جزئیات پارامترهای ارسالی به منابع داده (صرفاً برای دیباگ)
-`DbDurationLogs`falsefalseردگیری فرامین کند دیتابیس در جدول `dbo.DbDurationLogs`
-`isCacheLogActive`falsefalseثبت وقایع ثبت و ابطال در کش حافظه سیستم
-`MaximumLogRecordCount`21474836402147483640سقف مجاز بازیابی رکوردهای لاگ در مانیتورینگ
+| نام کلید | پیش‌فرض | توصیه پروداکشن | شرح کارکرد و اثر بر دیتابیس |
+| --- | --- | --- | --- |
+| `SaveSelectLog` | true | **false** | ثبت کلیه کوئری‌های SELECT در لاگ. در پروداکشن برای جلوگیری از اشباع دیسک و افت IOPS حتماً خاموش شود. |
+| `SaveInsertLog` | true | true | ثبت ممیزی عملیات درج رکوردها در جدول SystemLogAsync |
+| `SaveUpdateLog` | true | true | ثبت ممیزی عملیات به‌روزرسانی داده‌ها در لاگ |
+| `SaveDeleteLog` | true | true | ثبت ممیزی عملیات حذف داده‌ها جهت ردیابی‌های امنیتی |
+| `SaveControllerLog` | true | true | ثبت فراخوانی اکشن‌های کنترلرهای سیستم |
+| `ShouldLogAgent` | true | true | ثبت مشخصات User-Agent دستگاه کلاینت در لاگ |
+| `isProviderParamLogActive` | false | false | ثبت جزئیات پارامترهای ارسالی به منابع داده (صرفاً برای دیباگ) |
+| `DbDurationLogs` | false | false | ردگیری فرامین کند دیتابیس در جدول `dbo.DbDurationLogs` |
+| `isCacheLogActive` | false | false | ثبت وقایع ثبت و ابطال در کش حافظه سیستم |
+| `MaximumLogRecordCount` | 2147483640 | 2147483640 | سقف مجاز بازیابی رکوردهای لاگ در مانیتورینگ |
 
 **سطح نمایش خطاها (LogVerbosityLevel):**
 
-- `JustError` (مقدار ۱): بالاترین امنیت؛ کاربر فقط خطای عمومی می‌بیند (توصیه پروداکشن‌های حساس).
-
-- `JustExceptionMessage` (مقدار ۲): فقط پیام اصلی خطا را نمایش می‌دهد.
-
-- `AllInnerExceptions` (مقدار ۳، پیش‌فرض): کلیه خطاهای لایه‌های زیرین را نمایش می‌دهد.
-
-- `Professional` (مقدار ۴): تمام جزئیات فنی و خطوط کد فایل‌ها را برای دیباگ کامل نمایش می‌دهد.
+-   `JustError` (مقدار ۱): بالاترین امنیت؛ کاربر فقط خطای عمومی می‌بیند (توصیه پروداکشن‌های حساس).
+-   `JustExceptionMessage` (مقدار ۲): فقط پیام اصلی خطا را نمایش می‌دهد.
+-   `AllInnerExceptions` (مقدار ۳، پیش‌فرض): کلیه خطاهای لایه‌های زیرین را نمایش می‌دهد.
+-   `Professional` (مقدار ۴): تمام جزئیات فنی و خطوط کد فایل‌ها را برای دیباگ کامل نمایش می‌دهد.
 
 ```
 <!-- توصیه سخت‌سازی کارایی و امنیت برای پروداکشن -->
@@ -1445,23 +1348,23 @@ RateLimitEndpoints (کلید یگانه سهمیه‌بندی در Web.config)
 
 ### سامانه اعلان‌های آنی، استریم SSE و وب‌پوش (Push Architecture)
 
-تنظیمات پیشرفته کانال‌های ارسال اعلان (Push Options)
+#### تنظیمات پیشرفته کانال‌های ارسال اعلان (Push Options)
 
 **حساسیت:** متوسط
 
-نام کلیدپیش‌فرضواحدشرح مکانیزم در سامانه
-
-`EnableNotification`trueBooleanکلید سراسری فعال یا غیرفعال بودن ماژول اعلان‌ها
-`Push:SSEEnabled`trueBooleanفعال‌سازی کانال استریم زنده رویدادهای سرور (Server-Sent Events)
-`Push:WebPushEnabled`trueBooleanارسال اعلان‌های وب‌پوش استاندارد مرورگر (VAPID) حتی هنگام بسته بودن تب
-`Push:HeartbeatSeconds`15ثانیهفاصله زمانی ارسال پینگ‌های نگه‌دارنده اتصال SSE در شبکه
-`Push:MaxTabsPerBrowser`12عددسقف تب‌های همزمان متصل در یک مرورگر برای ممانعت از اشباع پورت
-`Push:MaxTabsPerUser`48عددسقف کل تب‌های باز یک کاربر در کلیه دستگاه‌ها
-`Push:WebPushFailureThreshold`10شکست متوالیحد آستانه Circuit Breaker: در صورت ۱۰ شکست متوالی ارسال به سرویس خارجی متوقف می‌شود
-`Push:WebPushCooldownSeconds`120ثانیهدوره تنفس مدارشکن پیش از تلاش مجدد
-`Push:RoleParallelism`8Threadدرجه موازی‌سازی تردها در ارسال گروهی اعلان به نقش‌ها
-`Push:SseActiveTabOnly`falseBooleanتحویل رویداد فقط به تبی که کاربر روی آن فوکوس دارد
-`Push:SendLegacySubscriptionsWhenSseDelivered`falseBooleanارسال پوش به اشتراک‌های قدیمی حتی پس از دریافت موفق در SSE
+| نام کلید | پیش‌فرض | واحد | شرح مکانیزم در سامانه |
+| --- | --- | --- | --- |
+| `EnableNotification` | true | Boolean | کلید سراسری فعال یا غیرفعال بودن ماژول اعلان‌ها |
+| `Push:SSEEnabled` | true | Boolean | فعال‌سازی کانال استریم زنده رویدادهای سرور (Server-Sent Events) |
+| `Push:WebPushEnabled` | true | Boolean | ارسال اعلان‌های وب‌پوش استاندارد مرورگر (VAPID) حتی هنگام بسته بودن تب |
+| `Push:HeartbeatSeconds` | 15 | ثانیه | فاصله زمانی ارسال پینگ‌های نگه‌دارنده اتصال SSE در شبکه |
+| `Push:MaxTabsPerBrowser` | 12 | عدد | سقف تب‌های همزمان متصل در یک مرورگر برای ممانعت از اشباع پورت |
+| `Push:MaxTabsPerUser` | 48 | عدد | سقف کل تب‌های باز یک کاربر در کلیه دستگاه‌ها |
+| `Push:WebPushFailureThreshold` | 10 | شکست متوالی | حد آستانه Circuit Breaker: در صورت ۱۰ شکست متوالی ارسال به سرویس خارجی متوقف می‌شود |
+| `Push:WebPushCooldownSeconds` | 120 | ثانیه | دوره تنفس مدارشکن پیش از تلاش مجدد |
+| `Push:RoleParallelism` | 8 | Thread | درجه موازی‌سازی تردها در ارسال گروهی اعلان به نقش‌ها |
+| `Push:SseActiveTabOnly` | false | Boolean | تحویل رویداد فقط به تبی که کاربر روی آن فوکوس دارد |
+| `Push:SendLegacySubscriptionsWhenSseDelivered` | false | Boolean | ارسال پوش به اشتراک‌های قدیمی حتی پس از دریافت موفق در SSE |
 
 ```
 <add key="EnableNotification" value="true" />
@@ -1479,17 +1382,14 @@ RateLimitEndpoints (کلید یگانه سهمیه‌بندی در Web.config)
 
 ### کش حافظه، کش‌باستینگ دارایی‌ها و باندلینگ فرانت‌اند
 
-ابطال خودکار کش کلاینت‌ها (Cache Busting) و بهینه‌سازی دارایی‌ها
+#### ابطال خودکار کش کلاینت‌ها (Cache Busting) و بهینه‌سازی دارایی‌ها
 
 **نوع:** Release Management | **حساسیت:** الزامی در انتشار
 
-- `BpmsVersionFiles`: **مهم‌ترین کلید هنگام انتشار هر نسخه جدید.** با تغییر این شماره نسخه (مثلاً از `2.14.128` به `2.14.129`)، تمام تگ‌های `<script>` و `<link>` با کوئری‌استرینگ جدید (مانند `?v=2.14.129`) رندر می‌شوند و کش مرورگر تمام کاربران آنلاین بدون نیاز به Ctrl+F5 باطل شده و فایل‌های جاوااسکریپت و استایل جدید دانلود می‌شوند.
-
-- `ShouldUseMinifyBundle`: در محیط عملیاتی باید `true` باشد تا فایل‌های کوچک‌شده و باندل بارگذاری شوند و زمان لود صفحه کاهش یابد. در محیط توسعه می‌توان آن را `false` گذاشت تا سورس اصلی اسکریپت‌ها در دسترس باشد.
-
-- `CacheSlidingExpirationInterval`: بازه انقضای شناور کش داده‌های هویتی بر حسب ساعت (پیش‌فرض: `24`).
-
-- `CacheAbsoluteExpirationInterval`: سقف مطلق انقضای کش داده‌های هویتی بر حسب ساعت (پیش‌فرض: `48`).
+-   `BpmsVersionFiles`: **مهم‌ترین کلید هنگام انتشار هر نسخه جدید.** با تغییر این شماره نسخه (مثلاً از `2.14.128` به `2.14.129`)، تمام تگ‌های `<script>` و `<link>` با کوئری‌استرینگ جدید (مانند `?v=2.14.129`) رندر می‌شوند و کش مرورگر تمام کاربران آنلاین بدون نیاز به Ctrl+F5 باطل شده و فایل‌های جاوااسکریپت و استایل جدید دانلود می‌شوند.
+-   `ShouldUseMinifyBundle`: در محیط عملیاتی باید `true` باشد تا فایل‌های کوچک‌شده و باندل بارگذاری شوند و زمان لود صفحه کاهش یابد. در محیط توسعه می‌توان آن را `false` گذاشت تا سورس اصلی اسکریپت‌ها در دسترس باشد.
+-   `CacheSlidingExpirationInterval`: بازه انقضای شناور کش داده‌های هویتی بر حسب ساعت (پیش‌فرض: `24`).
+-   `CacheAbsoluteExpirationInterval`: سقف مطلق انقضای کش داده‌های هویتی بر حسب ساعت (پیش‌فرض: `48`).
 
 ```
 <!-- پس از هر بار انتشار نسخه جدید این مقدار را افزایش دهید -->
@@ -1506,25 +1406,18 @@ RateLimitEndpoints (کلید یگانه سهمیه‌بندی در Web.config)
 
 ### محیط موبایل، کامپایل APK و ماژول همگام‌سازی بین‌سیستمی (Sync Module)
 
-تنظیمات کلاینت‌های مجاز موبایل و ماژول همگام‌سازی فرآیندها
+#### تنظیمات کلاینت‌های مجاز موبایل و ماژول همگام‌سازی فرآیندها
 
 **حساسیت:** متوسط
 
-- `AllowedMobilesSoftwares`: تعیین نوع کلاینت‌های موبایلی مجاز به فراخوانی سرویس‌های اشتراکی:
-
-`*` (پیش‌فرض): اجازه همزمان به اپلیکیشن بومی APK و وب‌اپلیکیشن پیش‌رونده PWA.
-
-- `APK`: فقط اپلیکیشن‌های بومی اندروید و iOS.
-
-- `PWA`: فقط وب‌اپلیکیشن پیش‌رونده در مرورگر موبایل.
-
-- `AndroidSDKPath`: مسیر فیزیکی نصب Android SDK روی سرور بیلد (مثال: `C:\Program Files\Android\android-sdk`) جهت امضا و صدور فایل APK بومی سامانه به‌صورت خودکار.
-
-- `Sync:RequireCentralOrganization`: در ماژول همگام‌سازی فرآیندها، با مقدار `true` (پیش‌فرض) فقط کاربر فعال در سازمان مرکزی مجاز به صدور پکیج انتقال داده است.
-
-- `Sync:SkipMissingPermissionOperations`: در زمان ایمپورت دسترسی‌ها در محیط هدف، با مقدار `true` از خطای ناشی از عدم وجود اکشن مربوطه صرف‌نظر می‌شود تا تراکنش متوقف نشود.
-
-- `Sync:ImportTransactionTimeoutMinutes`: سقف دقیقه زمان تراکنش ایمپورت پکیج‌های همگام‌سازی فرآیندها در پایگاه‌داده مقصد.
+-   `AllowedMobilesSoftwares`: تعیین نوع کلاینت‌های موبایلی مجاز به فراخوانی سرویس‌های اشتراکی:
+    -   `*` (پیش‌فرض): اجازه همزمان به اپلیکیشن بومی APK و وب‌اپلیکیشن پیش‌رونده PWA.
+    -   `APK`: فقط اپلیکیشن‌های بومی اندروید و iOS.
+    -   `PWA`: فقط وب‌اپلیکیشن پیش‌رونده در مرورگر موبایل.
+-   `AndroidSDKPath`: مسیر فیزیکی نصب Android SDK روی سرور بیلد (مثال: `C:\Program Files\Android\android-sdk`) جهت امضا و صدور فایل APK بومی سامانه به‌صورت خودکار.
+-   `Sync:RequireCentralOrganization`: در ماژول همگام‌سازی فرآیندها، با مقدار `true` (پیش‌فرض) فقط کاربر فعال در سازمان مرکزی مجاز به صدور پکیج انتقال داده است.
+-   `Sync:SkipMissingPermissionOperations`: در زمان ایمپورت دسترسی‌ها در محیط هدف، با مقدار `true` از خطای ناشی از عدم وجود اکشن مربوطه صرف‌نظر می‌شود تا تراکنش متوقف نشود.
+-   `Sync:ImportTransactionTimeoutMinutes`: سقف دقیقه زمان تراکنش ایمپورت پکیج‌های همگام‌سازی فرآیندها در پایگاه‌داده مقصد.
 
 ```
 <add key="AllowedMobilesSoftwares" value="*" />
@@ -1538,17 +1431,17 @@ RateLimitEndpoints (کلید یگانه سهمیه‌بندی در Web.config)
 
 تیم‌های استقرار، انتشار و مهندسان DevOps قبل از هرگونه استقرار نهایی در محیط‌های کارفرما باید موارد جدول زیر را ارزیابی و تایید کنند:
 
-عنوان کنترلتنظیم سرور پروداکشنتنظیم سرور تست / توسعهچک‌لیست نهایی
-
-**ابطال کش کاربران**افزایش `BpmsVersionFiles`-شماره نسخه فایل‌ها در وب‌کانفیگ افزایش داده شد.
-**فشرده‌سازی باندل‌ها**`ShouldUseMinifyBundle = true``false`بسته‌های فشرده فعال و لود اسکریپت‌ها تست شد.
-**لاگ کوئری‌های SELECT**`SaveSelectLog = false``true`جهت جلوگیری از اشباع دیسک، لاگ سلکت خاموش است.
-**سطح نمایش خطاها**`LogVerbosityLevel = 1 یا 3``4 (Professional)`جزئیات کد و استک‌ترس به کاربران نمایش داده نمی‌شود.
-**زمان‌بند رویدادها (تایمر)**`EnableTimer = true` (فقط روی ۱ نود)`true`در محیط کلاستر، تایمر فقط روی یک سرور فعال است.
-**گواهی‌های SSL/TLS**فاقد کلیدواژه `none`مجاز به استفاده از `none`هیچ‌گونه دور زدن اعتبارسنجی گواهی SSL فعال نیست.
-**فیلتر فایل‌های خطرناک**شامل لیست کامل پسوندها و امضاهاپیش‌فرضآپلود فایل‌های PE و اسکریپت‌های سیستمی مسدود است.
-**سقف سوکت‌های خروجی**`DefaultConnectionLimit = 200``200`گلوگاه خروجی اتصالات شبکه دات‌نت رفع شده است.
-**پروکسی‌های مورد اعتماد**ثبت IP لودبالانسر در `TrustedProxies`خالی یا لوکالآی‌پی‌های پروکسی جهت ممانعت از جعل هدر XFF ثبت شد.
-**سهمیه‌بندی Rate Limit**کلید `RateLimitEndpoints` فعالفعال یا دیباگ۳۰ اندپوینت حساس سامانه در برابر حملات محافظت شدند.
+| عنوان کنترل | تنظیم سرور پروداکشن | تنظیم سرور تست / توسعه | چک‌لیست نهایی |
+| --- | --- | --- | --- |
+| **ابطال کش کاربران** | افزایش `BpmsVersionFiles` | \- | شماره نسخه فایل‌ها در وب‌کانفیگ افزایش داده شد. |
+| **فشرده‌سازی باندل‌ها** | `ShouldUseMinifyBundle = true` | `false` | بسته‌های فشرده فعال و لود اسکریپت‌ها تست شد. |
+| **لاگ کوئری‌های SELECT** | `SaveSelectLog = false` | `true` | جهت جلوگیری از اشباع دیسک، لاگ سلکت خاموش است. |
+| **سطح نمایش خطاها** | `LogVerbosityLevel = 1 یا 3` | `4 (Professional)` | جزئیات کد و استک‌ترس به کاربران نمایش داده نمی‌شود. |
+| **زمان‌بند رویدادها (تایمر)** | `EnableTimer = true` (فقط روی ۱ نود) | `true` | در محیط کلاستر، تایمر فقط روی یک سرور فعال است. |
+| **گواهی‌های SSL/TLS** | فاقد کلیدواژه `none` | مجاز به استفاده از `none` | هیچ‌گونه دور زدن اعتبارسنجی گواهی SSL فعال نیست. |
+| **فیلتر فایل‌های خطرناک** | شامل لیست کامل پسوندها و امضاها | پیش‌فرض | آپلود فایل‌های PE و اسکریپت‌های سیستمی مسدود است. |
+| **سقف سوکت‌های خروجی** | `DefaultConnectionLimit = 200` | `200` | گلوگاه خروجی اتصالات شبکه دات‌نت رفع شده است. |
+| **پروکسی‌های مورد اعتماد** | ثبت IP لودبالانسر در `TrustedProxies` | خالی یا لوکال | آی‌پی‌های پروکسی جهت ممانعت از جعل هدر XFF ثبت شد. |
+| **سهمیه‌بندی Rate Limit** | کلید `RateLimitEndpoints` فعال | فعال یا دیباگ | ۳۰ اندپوینت حساس سامانه در برابر حملات محافظت شدند. |
 
 **جمع‌بندی:** با رعایت دقیق پارامترهای مستندشده در این مرجع، سامانه GraphBPMS در بالاترین سطوح کارایی، امنیت شبکه، انطباق با چک‌لیست‌های مرکز مدیریت راهبردی افتا و پایداری در مقیاس سازمانی عملیاتی خواهد شد.
