@@ -3,25 +3,25 @@ id: 1411
 title: "SubForm - فرم تودرتو"
 englishTitle: "SubForm Field"
 category: "01-form-builder/form-studio/fields/advanced"
-wikiPath: "1411"
-wikiUrl: "https://wiki.graphbpms.ir/1411"
+wikiPath: "Form/1394/1396/1407/1411"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1396/1407/1411"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","فیلدهای فرم","فیلدهای پیشرفته","SubForm - فرم تودرتو"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.451Z"
 ---
 
 # SubForm - فرم تودرتو
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `فیلدهای فرم` ❯ `فیلدهای پیشرفته` ❯ `SubForm - فرم تودرتو`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1411](https://wiki.graphbpms.ir/1411)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1396/1407/1411](https://wiki.graphbpms.ir/Form/1394/1396/1407/1411)
 
 # فرم تودرتو — SubForm
 
 فیلد **SubForm** در Form Builder GraphBPMS برای مدیریت مجموعه‌ای از رکوردها در قالب یک جدول تودرتو استفاده می‌شود. طراح فرم می‌تواند نحوه چیدمان ستون‌ها، درج و ویرایش و حذف رکوردها، صفحه‌بندی، ظاهر جدول، تجمیع داده، رویدادها، اندازه Popup و قواعد یکتاسازی داده را متناسب با سناریوی فرم تنظیم کند.
 
-![نمای کلی تنظیمات SubForm](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=74F71438-4D07-4B01-B39D-CFEB3FB3EE29)
+![نمای کلی تنظیمات SubForm](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A189371F-DE5F-4795-A159-33167CB62FD8)
 
 *نمای کلی فیلد SubForm و پنل تنظیمات اختصاصی آن در Form Builder.*
 
@@ -29,7 +29,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 تنظیمات گرید مشخص می‌کند داده‌های SubForm با چه ساختاری نمایش داده شوند و چه امکانات عمومی در اختیار کاربر نهایی قرار بگیرد.
 
-![تنظیمات اصلی گرید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=70100069-24FE-4A34-A506-BC6C102BB1D1)
+![تنظیمات اصلی گرید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9478D165-FB22-4B8E-99BB-E534B9B4F10D)
 
 *گزینه‌های اصلی تنظیمات گرید SubForm.*
 
@@ -52,7 +52,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 **نمایش ستون عملیات** مشخص می‌کند ستونی که عملیات هر سطر، مانند ویرایش و حذف، را نمایش می‌دهد در جدول دیده شود یا خیر.
 
-![انتخاب ترتیب نمایش ستون‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F3F1E53F-66D6-4A97-9CA4-174A4F1D64BB)
+![انتخاب ترتیب نمایش ستون‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=196A16B5-3F44-4FF0-84E4-BB2DC2A7C06F)
 
 *انتخاب فیلدهای SubForm برای تعیین ترتیب نمایش ستون‌ها.*
 
@@ -60,7 +60,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 ### گروه‌بندی ستون‌ها
 
-![تنظیمات گروه‌بندی ستون‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C830FDA6-3BAC-40A9-876C-8B253C4ECF8E)
+![تنظیمات گروه‌بندی ستون‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CCFCCC8D-9553-4910-A85C-A8D865C59981)
 
 *فعال‌سازی گروه‌بندی و تعیین گروه‌بندی پیش‌فرض ستون‌ها.*
 
@@ -69,7 +69,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 ### فیلتر، جهت نمایش و مرتب‌سازی داده‌ها
 
-![تنظیمات ستون‌های DataGrid](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C80C190D-8FE6-4255-A17A-06DD66286485)
+![تنظیمات ستون‌های DataGrid](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F15915F3-2515-4AF6-99AA-24C0B0A27086)
 
 *تنظیم رفتار و نمایش ستون‌های DataGrid.*
 
@@ -83,7 +83,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 ### شخصی‌سازی عنوان ستون‌ها
 
-![تنظیمات عنوان ستون‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=86C1A7F1-66CA-46F8-BC07-AEB859BBFE83)
+![تنظیمات عنوان ستون‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B2DAF5E3-2820-4CA3-823A-571C6B0C2E8A)
 
 *کنترل جهت، چینش و رنگ عنوان ستون‌ها.*
 
@@ -95,7 +95,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 ### نحوه درج داده
 
-![تنظیمات نحوه درج داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D225A54A-A7F8-4C0E-969F-F827CEA9667E)
+![تنظیمات نحوه درج داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=25FCCCBB-00CF-42FE-B1F7-E8FEBA425075)
 
 *روش‌های درج رکورد در SubForm.*
 
@@ -106,7 +106,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 ### نحوه ویرایش داده
 
-![تنظیمات نحوه ویرایش داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=047D96A7-13EB-4C81-8B38-6390D6405B8B)
+![تنظیمات نحوه ویرایش داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=291BC4CE-DC90-4D52-8C71-55CAB1B701AA)
 
 *انتخاب ویرایش پنجره‌ای یا سطری برای رکوردهای SubForm.*
 
@@ -115,7 +115,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 ### نحوه حذف داده
 
-![تنظیمات نحوه حذف داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8BE49AA4-0621-48C6-9091-E690DFCE4CF9)
+![تنظیمات نحوه حذف داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8809CE6D-A695-4780-99BF-B67E182360AC)
 
 *کنترل حذف تکی، حذف کلی و رفتار حذف در SubFormهای تودرتو.*
 
@@ -127,7 +127,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 ### صفحه‌بندی DataGrid
 
-![تنظیمات صفحه‌بندی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7B15549A-1F7B-49CA-A160-5CF158B7D4D2)
+![تنظیمات صفحه‌بندی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D02A231F-7AB6-451E-8336-AC74D59E4376)
 
 *فعال‌سازی صفحه‌بندی و تعیین تعداد رکورد در هر صفحه.*
 
@@ -136,7 +136,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 ### کنترل خطوط و خوانایی ردیف‌ها
 
-![تنظیمات ظاهری DataGrid](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C71EC5AD-C6C8-48D5-8D2D-BA63D9B16C2C)
+![تنظیمات ظاهری DataGrid](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C83A0D19-C34C-4C5F-96B3-03AC06451981)
 
 *گزینه‌های ظاهری برای خطوط، عنوان ستون و رنگ‌بندی ردیف‌ها.*
 
@@ -150,7 +150,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 بخش تجمیع داده برای نمایش محاسبات خلاصه روی داده‌های SubForm استفاده می‌شود. برای نمونه، در SubForm مربوط به فهرست کالاها می‌توان میانگین قیمت کالاها را نمایش داد.
 
-![تنظیمات تجمیع داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E33EED0B-34A0-43D6-8C7B-B25F450C6363)
+![تنظیمات تجمیع داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CB171AE1-85BF-4F37-9E48-9E759F81C03A)
 
 *تعریف یک یا چند محاسبه تجمیعی برای داده‌های SubForm.*
 
@@ -166,7 +166,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 در این بخش می‌توان برای رویدادهای مختلف SubForm یک یا چند **فیلد دکمه** انتخاب کرد تا در زمان رخ دادن رویداد اجرا شوند. برای مثال، می‌توان فیلد دکمه‌ای را برای **هنگام بازشدن Popup** انتخاب کرد تا بلافاصله پس از باز شدن Popup عملیاتی انجام دهد.
 
-![تنظیمات فراخوانی رویداد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C76E30F7-3897-4201-981E-ED5031CF619D)
+![تنظیمات فراخوانی رویداد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D1877C8C-8891-4314-95D1-471A97271B87)
 
 *انتخاب فیلد دکمه برای رویدادهای اصلی SubForm.*
 
@@ -182,7 +182,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 Popup درج یا ویرایش رکورد می‌تواند از اندازه‌های آماده استفاده کند یا با عرض و ارتفاع سفارشی نمایش داده شود.
 
-![اندازه‌های آماده Popup](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FCE05B02-F0A4-410D-93A0-6C2E5D168DE4)
+![اندازه‌های آماده Popup](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=421D8710-2B28-46C0-8EB7-4F1480E577CE)
 
 *حالت انتخاب اندازه آماده برای Popup.*
 
@@ -197,13 +197,13 @@ Popup درج یا ویرایش رکورد می‌تواند از اندازه‌
 -   horizontalSmall
 -   verticalMedium
 
-![فهرست اندازه‌های Popup](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E5590AD8-0233-4080-A2B7-7FBBF040B187)
+![فهرست اندازه‌های Popup](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FA235237-85DB-4BDB-B7E3-2D7538CB2596)
 
 *گزینه‌های قابل انتخاب برای اندازه آماده Popup.*
 
 اگر **اندازه سفارشی** فعال باشد، برای **عرض** و **ارتفاع** دو مقدار مستقل نمایش داده می‌شود و برای هرکدام می‌توان عدد و واحد اندازه‌گیری px یا % را تعیین کرد.
 
-![اندازه سفارشی Popup](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=902CA8E6-33C5-4CB6-A60C-341475C29490)
+![اندازه سفارشی Popup](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5EB387B7-C50D-48D2-BC96-3E60EC75C876)
 
 *تعیین عرض و ارتفاع سفارشی Popup با واحد پیکسل یا درصد.*
 
@@ -211,15 +211,15 @@ Popup درج یا ویرایش رکورد می‌تواند از اندازه‌
 
 از بخش **قواعد کسب‌وکار** می‌توان قواعد مرتبط با SubForm را تنظیم کرد.
 
-![بخش قواعد کسب‌وکار](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7B1648C6-159F-4F64-AD70-F3463446B0C2)
+![بخش قواعد کسب‌وکار](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BDCBDBB5-49B1-4E13-82C3-648E76AF6C6D)
 
 *دکمه افزودن قاعده کسب‌وکار برای SubForm.*
 
 ## یکتاسازی داده‌ها
 
-بخش یکتاسازی داده برای جلوگیری از ثبت داده تکراری در SubForm استفاده می‌شود. طراح می‌تواند چند قاعده یکتاسازی تعریف کند و در هر قاعده، یک یا چند فیلد را در معیار یکتایی قرار دهد.
+بخش یکتاسازی داده برای جلوگیری از ثبت داده تکراری در SubForm استفاده می‌شود. طراح می‌تواند چند قاعده یکتاسازی تعریف کند و در هر قاعده، یک یا چند فیلد را در معیار ��کتایی قرار دهد.
 
-![تنظیمات یکتاسازی داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DF4A0A9A-D45B-4CD7-AFAD-24AE490F19A9)
+![تنظیمات یکتاسازی داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C6BEBD3A-ABDF-4A73-805C-4EC0E4ECE8C0)
 
 *تعریف فیلدها و محدوده یکتاسازی داده در SubForm.*
 

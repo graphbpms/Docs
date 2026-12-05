@@ -3,19 +3,19 @@ id: 1629
 title: "انتشار و فراخوانی Process در ESB"
 englishTitle: "Publishing Workflows to ESB"
 category: "02-process/integration-api"
-wikiPath: "1629"
-wikiUrl: "https://wiki.graphbpms.ir/1629"
+wikiPath: "Process/1627/1629"
+wikiUrl: "https://wiki.graphbpms.ir/Process/1627/1629"
 breadcrumbs: ["مدیریت و مدل‌سازی فرآیندها","توسعه و یکپارچه‌سازی","انتشار و فراخوانی Process در ESB"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.835Z"
 ---
 
 # انتشار و فراخوانی Process در ESB
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت و مدل‌سازی فرآیندها` ❯ `توسعه و یکپارچه‌سازی` ❯ `انتشار و فراخوانی Process در ESB`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1629](https://wiki.graphbpms.ir/1629)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Process/1627/1629](https://wiki.graphbpms.ir/Process/1627/1629)
 
 # انتشار و فراخوانی Process در ESB
 
@@ -25,9 +25,9 @@ ESB یک قرارداد سرویس با نام، روش درخواست، ورو�
 
 در لیست فرآیندها شناسهٔ نسخه و خانواده را کنترل کنید و آیکن ESB ردیف مورد نظر را بزنید. جدول سرویس‌های آن نسخه، شناسه، نام لاتین و فعال‌بودن را نشان می‌دهد. تعداد «وب‌سرویس‌ها» در لیست فرآیندها تعداد تعریف‌های متصل است، نه شمار فراخوانی‌ها.
 
-![آیکن ESB در عملیات یک نسخهٔ فرآیند](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1B58E39A-4947-4C51-99A8-062E9DBB6406)
+![آیکن ESB در عملیات یک نسخهٔ فرآیند](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C39B5061-A0E1-499E-963D-BFA1CF2153EC)
 
-![فهرست ESBهای متصل به نسخه و دکمهٔ افزودن](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7FC31B93-BEC9-42E1-BEB7-7459F28529A5)
+![فهرست ESBهای متصل به نسخه و دکمهٔ افزودن](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8B18B7E2-E1FF-4BF6-8D14-C5373A98BCF7)
 
 ## بررسی سازگاری مدل
 
@@ -44,7 +44,7 @@ ESB یک قرارداد سرویس با نام، روش درخواست، ورو�
 | SignalEvent | نباید داشته باشد |
 | CallActivityTask | نباید داشته باشد |
 
-![نمونهٔ رد سازگاری: دو آغاز و دو پایان و چند گام بازدارنده؛ ستون تعداد مورد نیاز ملاک اصلاح است](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4555C078-D0DA-44CA-B974-3EE577A91719)
+![نمونهٔ رد سازگاری: دو آغاز و دو پایان و چند گام بازدارنده؛ ستون تعداد مورد نیاز ملاک اصلاح است](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C910DCF1-BB28-437B-8F6C-B93402FAEF9B)
 
 این محدودیت‌ها متعلق به ساخت ESB از این پنجره‌اند. وجود یک نماد در BPMN یا کاربرد آن در فرآیند معمولی، سازگاری‌اش با اجرای سرویس‌مانند را ثابت نمی‌کند. به‌ویژه نام کلی TimerEvent و SignalEvent در گزارش اعتبارسنجی را با پشتیبانی/عدم پشتیبانی تمام انواع رویدادها در کل محصول یکی نگیرید.
 
@@ -52,7 +52,7 @@ ESB یک قرارداد سرویس با نام، روش درخواست، ورو�
 
 ESB از Process یک API قابل فراخوانی می‌سازد. فرآیند مقصد باید **دقیقاً یک Message Start Event** و **دقیقاً یک End Event** داشته باشد و بدون توقف انسانی یا انتظار پیام، از ابتدا تا پایان اجرا شود. User Task، Graph Mobile Task، Receive Task، Timer Intermediate Catch، Signal Intermediate Catch و Call Activity از Nodeهای منتظرند و در این مدل مجاز نیستند.
 
-![اعتبارسنجی پیش‌نیازهای Process پیش از ورود به مدیریت ESB.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9EABA31E-F491-474A-9491-E84A4FDB8871)
+![اعتبارسنجی پیش‌نیازهای Process پیش از ورود به مدیریت ESB.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=ED4AF8DB-BE2B-4312-9617-17E31C4355D1)
 
 اگر پیام پیش‌نیاز نمایش داده شد، مدل و نسخهٔ فرآیند را اصلاح و سپس به صفحهٔ ESB برگردید. پس از اعتبارسنجی، فهرست ESBها و فرمان افزودن در دسترس قرار می‌گیرد. این قابلیت با دکمهٔ غیرفعال «انتشار فرآیند» در فهرست یکی نیست.
 
@@ -64,9 +64,9 @@ ESB از Process یک API قابل فراخوانی می‌سازد. فرآین�
 4.  فعال‌بودن و «مجوز استفاده ناشناس» را با سیاست سرویس تنظیم کنید.
 5.  توضیح سرویس، ورودی مورد انتظار و معنی نتیجه را بنویسید؛ این توضیحات بخشی از مستند مصرف‌کننده است.
 
-![تعریف ESB و انتخاب GET یا POST در متد درخواست](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=705DF9E2-CA38-4DF0-ABCA-C501F6AC86C8)
+![تعریف ESB و انتخاب GET یا POST در متد درخواست](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B0F8F68D-331A-4DEA-AAFC-CDDEAE5D8466)
 
-![انتخاب نوع محتوای پاسخ؛ این کنترل به پاسخ سرویس مربوط است](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4AEA5206-6988-4BBB-8B01-9B99924844B7)
+![انتخاب نوع محتوای پاسخ؛ این کنترل به پاسخ سرویس مربوط است](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5186F170-5262-4286-BA91-911B25CF0CA6)
 
 فعال‌بودن سرویس و مجوز کاربر دو کنترل جدا هستند. فعال‌کردن ناشناس را راهی برای حل خطای مجوز کاربر ندانید. وقتی روش، نام یا نوع خروجی را عوض می‌کنید، مصرف‌کننده باید قرارداد تازه را دریافت کند.
 
@@ -74,9 +74,9 @@ ESB از Process یک API قابل فراخوانی می‌سازد. فرآین�
 
 «نام لاتین» ESB در آدرس API اثر دارد؛ فقط نامی برای شناسایی داخلی مدیر نیست. برای قرارداد مصرف‌کننده، نام مناسب و پایدار انتخاب و متد `GET` یا `POST` را تعیین کنید. «نوع محتوای پاسخ» نیز می‌تواند `text/plain` یا `application/json` باشد.
 
-![نام لاتین، متد درخواست، وضعیت فعال و مجوز استفاده ناشناس در پنل ESB.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8E41CB64-3F9A-4EE4-A2B7-3B8C441643E0)
+![نام لاتین، متد درخواست، وضعیت فعال و مجوز استفاده ناشناس در پنل ESB.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=59206506-3DF4-43C4-A29E-1D3026FE1871)
 
-![انتخاب نوع محتوای پاسخ بین text/plain و application/json.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=18C7C753-F9C7-4693-B69E-633240E01EA4)
+![انتخاب نوع محتوای پاسخ بین text/plain و application/json.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=969B0C24-EBFD-4FC3-9F0F-E400F280179F)
 
 اگر «مجوز استفاده ناشناس» فعال نباشد، فراخوان باید Token معتبر را مطابق مستند تولیدشده، از مسیر `Authorization` با قالب Bearer یا `privateToken` پشتیبانی‌شده بفرستد. هویت Token علاوه بر اعتبار احراز هویت باید در Laneِ همان Message Start مجاز باشد؛ Token یک کاربر دیگر صرفاً به دلیل معتبر بودن، دسترسی شروع این Process را ندارد.
 
@@ -86,9 +86,9 @@ ESB از Process یک API قابل فراخوانی می‌سازد. فرآین�
 
 متغیرهای مورد نیاز را در فرآیند تعریف کنید و مدل را ذخیره کنید. سپس در بخش پارامترهای ESB از فهرست «افزودن پارامتر» متغیر مقصد را انتخاب کنید. نام داخلی متغیر ثابت نمایش داده می‌شود؛ «تغییر نام به» نام بیرونی آن در درخواست سرویس است.
 
-![دو متغیر فرآیند var1 و var2 که می‌توانند ورودی ESB شوند](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=165DCB5F-7315-4AEF-8A19-07244A2AD846)
+![دو متغیر فرآیند var1 و var2 که می‌توانند ورودی ESB شوند](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=884B6F0D-CFF8-4222-A081-F1A2F7E2F869)
 
-![افزودن متغیر فرآیند به فهرست پارامترهای قرارداد ESB](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E17F2ADD-EF43-4EAD-BED2-64355C377F0E)
+![افزودن متغیر فرآیند به فهرست پارامترهای قرارداد ESB](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=060E78E9-FC01-4992-A076-647FF86DCDC1)
 
 | ستون | کاربرد |
 | --- | --- |
@@ -100,7 +100,7 @@ ESB از Process یک API قابل فراخوانی می‌سازد. فرآین�
 
 نوع‌های دیده‌شده در انتخاب‌گر عبارت‌اند از Boolean، Byte، SByte، Char، Decimal، Double، Single، Int32، UInt32، Int64، UInt64، Int16، UInt16، String، Object، Guid و DateTime. نوع را با مقدار مصرف‌شده در فرآیند تطبیق دهید؛ انتخاب Object به معنی پذیرش هر متن نامعتبر به‌عنوان JSON نیست.
 
-![نام بیرونی، مقدار پیش‌فرض و فهرست نوع‌های پارامتر؛ var2 با نام Variable2 منتشر شده است](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8CD0AEA3-656C-40D7-B642-7ADE3E6981DD)
+![نام بیرونی، مقدار پیش‌فرض و فهرست نوع‌های پارامتر؛ var2 با نام Variable2 منتشر شده است](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9079D2B1-7952-4EDE-8FF4-9253DA1E2CD2)
 
 هر پارامتر را یک بار به نگاشت اضافه کنید. تغییر نام بیرونی، نام متغیر داخل طراحی را عوض نمی‌کند. برای چند ورودی هم‌نام یا نام بیرونی تکراری، نتیجهٔ اعتبارسنجی ذخیره را کنترل کنید و قرارداد مبهم منتشر نکنید.
 
@@ -108,11 +108,11 @@ ESB از Process یک API قابل فراخوانی می‌سازد. فرآین�
 
 فهرست «افزودن پارامتر» از Variableهای تعریف‌شدهٔ همان Process ساخته می‌شود. فقط Variableهایی را اضافه کنید که باید از بیرون مقدار بگیرند؛ لازم نیست تمام متغیرهای داخلی در API منتشر شوند. برای نمونه، از ده Variable می‌توانید فقط دو ورودی عمومی بسازید و متغیرهای داخلی را در همان فرآیند نگه دارید.
 
-![انتخاب Variableهای Process برای پارامترهای ورودی ESB.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=39F764C9-3115-448A-B716-CD1D0D6C77F8)
+![انتخاب Variableهای Process برای پارامترهای ورودی ESB.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0F285D29-530F-4D1A-A8F0-0B76529587B6)
 
 برای هر پارامتر، «نام پارامتر» به Variable داخلی متصل است و «تغییر نام به» نام بیرونی قرارداد را تعیین می‌کند. در تصویر، `var2` با نام عمومی `Variable2` عرضه شده است. مقدار پیش‌فرض برای نبود ورودی و نوع مقدار برای قرارداد و تبدیل داده تنظیم می‌شود. نام بیرونی، نام Variable داخلی را تغییر نمی‌دهد.
 
-![نام عمومی Variable2، مقدار پیش‌فرض و نوع داده برای ورودی‌های منتخب.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=41C18615-0550-49D2-8207-66D25A3C5B7D)
+![نام عمومی Variable2، مقدار پیش‌فرض و نوع داده برای ورودی‌های منتخب.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=224D8AF0-C714-48E3-89B8-23B71D52D3C9)
 
 نوع را مطابق مقدار واقعی انتخاب کنید؛ برای مثال، دادهٔ ساختاریافته‌ای که باید به Object تبدیل شود با رشتهٔ ساده یکسان نیست. در مستندات و نمونهٔ درخواست، همان نام عمومی و نوع انتخاب‌شده باید استفاده شود.
 
@@ -120,11 +120,11 @@ ESB از Process یک API قابل فراخوانی می‌سازد. فرآین�
 
 خروجی ESB از خروجی‌های تعریف‌شده در End Event انتخاب می‌شود. ابتدا در رویداد پایان کلید خروجی و مقدار آن را تنظیم کنید؛ مقدار می‌تواند از متغیرهای فرآیند بیاید. سپس در ESB آن کلید را به فهرست خروجی‌ها اضافه و نام بیرونی، مقدار پیش‌فرض و نوع را تعیین کنید.
 
-![تعریف OutOf1 و OutOf2 در پایان و اتصال آن‌ها به متغیرهای فرآیند](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=54751680-E187-4570-B8B8-3A0D540005C8)
+![تعریف OutOf1 و OutOf2 در پایان و اتصال آن‌ها به متغیرهای فرآیند](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2C552371-1D0C-4304-AB3C-371CA40CEE11)
 
-![نمایش خروجی‌های پایان در فهرست افزودن خروجی ESB](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D6FB7AA0-02D7-465A-989E-B44A2969F298)
+![نمایش خروجی‌های پایان در فهرست افزودن خروجی ESB](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=511CA6A1-ED5D-456E-9D1C-1F8AE2453F55)
 
-![قرارداد کامل: ورودی Object و String و خروجی Int32 با نام بیرونی O2](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=AE94A465-DE3D-464C-AF26-248A0B6DF43C)
+![قرارداد کامل: ورودی Object و String و خروجی Int32 با نام بیرونی O2](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DD1B2756-EE90-4B90-BDF3-9794F2A2CF96)
 
 در مثال، کلید داخلی `OutOf2` با نام بیرونی `O2` و نوع Int32 منتشر شده است. مقدار 555 در کنترل پیش‌فرض دیده می‌شود؛ این تصویر به‌تنهایی نشان نمی‌دهد null، رشتهٔ خالی یا خطای تبدیل همگی به همین مقدار تبدیل می‌شوند. این سه حالت باید مستقل آزمون شوند.
 
@@ -132,11 +132,11 @@ ESB از Process یک API قابل فراخوانی می‌سازد. فرآین�
 
 فهرست خروجی‌های ESB از متغیرهای خروجی همان End واحد گرفته می‌شود. هنگام فراخوان، پارامترهای ورودی Variableهای متناظر را مقداردهی می‌کنند، Process اجرا می‌شود و نتیجهٔ End بر پایهٔ نگاشت خروجی ESB بازگردانده می‌شود. می‌توانید از میان بیست خروجی End فقط یک خروجی را برای این API منتشر کنید.
 
-![انتخاب خروجی عمومی ESB از خروجی‌های تعریف‌شده در End Event.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=561F360B-412E-4099-8F68-B8EFE98F1BE9)
+![انتخاب خروجی عمومی ESB از خروجی‌های تعریف‌شده در End Event.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=227A166B-FCBB-44C5-B299-110646FB7A49)
 
 در نگاشت خروجی ESB، مقدار End به‌صورت رشته دریافت و با «نوع مقدار» منتخب تبدیل می‌شود؛ این شرحِ نگاشت ESB را به همهٔ ساختارهای پاسخ API و سطح‌های Verbosity تعمیم ندهید. نام عمومی و مقدار پیش‌فرض نیز قابل تنظیم‌اند؛ در مثال، اگر خروجی End خالی یا بدون مقدار باشد، مقدار پیش‌فرض خروجی مصرف می‌شود. تبدیل نوع را متناسب با مقدار واقعی بررسی کنید؛ نوشتن نوع عددی، یک رشتهٔ غیرقابل تبدیل را خودبه‌خود به عدد معنادار تبدیل نمی‌کند. نمونهٔ کامل زیر ورودی ساختاریافتهٔ `var1` از نوع Object، ورودی `var2` با نام عمومی `Variable2` و یک خروجی منتخب از نوع `Int32` با مقدار پیش‌فرض `555` را نشان می‌دهد.
 
-![قرارداد کامل یک ESB با ورودی‌های منتخب و تنها یک خروجی منتخب از End.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EF45D15E-461E-402E-9947-E0FBD2FB87AA)
+![قرارداد کامل یک ESB با ورودی‌های منتخب و تنها یک خروجی منتخب از End.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C5B8FCA3-1264-47AA-8444-FDC1468069D6)
 
 یک Process می‌تواند چند ESB داشته باشد. هر ESB می‌تواند نام، متد و زیرمجموعهٔ ورودی/خروجی متناسب با مصرف‌کنندهٔ خود داشته باشد؛ تفاوت قرارداد عمومی به معنی نیاز به کپی‌کردن کل مدل Process نیست.
 
@@ -144,19 +144,19 @@ ESB از Process یک API قابل فراخوانی می‌سازد. فرآین�
 
 پس از کنترل نگاشت‌ها، «ذخیره» را بزنید و بازگشت سرویس به فهرست را بررسی کنید. هر نسخه می‌تواند چند تعریف ESB داشته باشد. سرویس هدف را از نام و شناسهٔ خود پیدا کنید و از عملیات ردیف، ویرایش، حذف یا مستند را انتخاب کنید.
 
-![دو سرویس مستقل در فهرست همان نسخه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=62D0C993-01C7-441C-A249-E00E295C12EE)
+![دو سرویس مستقل در فهرست همان نسخه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D1E52588-395E-4AC5-8ACB-C32151B65702)
 
-![ویرایش قرارداد ESB از عملیات ردیف](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3A0BD36D-5244-4CA5-880D-B689245305D5)
+![ویرایش قرارداد ESB از عملیات ردیف](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CA8DBC8C-9FC4-402E-B85E-4755462FFB71)
 
-![حذف تعریف سرویس انتخاب‌شده؛ قبل از اجرا مصرف‌کنندگان آن را بررسی کنید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C5709238-9C70-4D81-9B2E-059BC2194A5D)
+![حذف تعریف سرویس انتخاب‌شده؛ قبل از اجرا مصرف‌کنندگان آن را بررسی کنید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=11CF645C-B4EB-4F8E-8D8F-7B9996503F41)
 
-![بازکردن سند مصرف سرویس از دکمهٔ مستند](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=90D4F52C-4DF5-4853-A651-2DF32CAA3B0C)
+![بازکردن سند مصرف سرویس از دکمهٔ مستند](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5E5A0CFF-DFC0-4041-8350-3BA4AB3EC09F)
 
 ## خواندن سند تولیدشده
 
 سند سرویس وضعیت فعال، اجازهٔ ناشناس، گیرندگان مجاز، URL، Method، Content-Type، ساختار درخواست و پاسخ، خطاها و نمونه‌های فراخوانی را کنار هم نشان می‌دهد. قبل از ارسال این سند به مصرف‌کننده، نام کاربران و سازمان را متناسب با مخاطب حذف کنید و نشانی استقرار مقصد را جایگزین نشانی نمونه کنید.
 
-![سند تولیدشدهٔ ESB: قرارداد HTTP، ورودی/خروجی، خطاها، ورود و نمونه‌های زبان‌های مختلف](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=74EDECD1-A614-46A9-95D6-84DDE35B1A3F)
+![سند تولیدشدهٔ ESB: قرارداد HTTP، ورودی/خروجی، خطاها، ورود و نمونه‌های زبان‌های مختلف](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B101C466-C02D-4594-A9CF-400EF838DA20)
 
 نمونهٔ این سند آدرس `/esb/run/CreatingAnEsb` و روش POST دارد. نام نهایی به تعریف شما وابسته است؛ آدرس و درگاه localhost نمونه را به محیط عملیاتی منتقل نکنید. پاسخ application/json این نمونه شیئی مانند `{"O2":0}` است، نه لزوماً پوستهٔ پاسخ RunProcess عمومی.
 
@@ -179,9 +179,9 @@ ESB از Process یک API قابل فراخوانی می‌سازد. فرآین�
 
 پس از ذخیره، هر ESB در فهرست سه اقدام «مستندات»، «ویرایش» و «حذف» دارد. مستندات را برای همان ESB باز کنید تا آدرس، متد، ورودی‌ها، خروجی‌ها و مجوزهای قرارداد انتخاب‌شده را ببینید؛ اگر دو ESB روی یک Process ساخته‌اید، یکسان‌بودن Process به معنی یکسان‌بودن قرارداد عمومی آن‌ها نیست.
 
-![چند ESB متعلق به یک Process و عملیات جداگانهٔ هر ردیف.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9FDBC558-2BB9-4AB2-9F8E-3DFF23485FB0)
+![چند ESB متعلق به یک Process و عملیات جداگانهٔ هر ردیف.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AD285F7C-BE92-447E-B19A-CAA224620A22)
 
-![مستند تولیدشدهٔ ESB شامل مشخصات قرارداد و احراز هویت.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C037C83B-284E-4177-A652-0CF3DE8ECE62)
+![مستند تولیدشدهٔ ESB شامل مشخصات قرارداد و احراز هویت.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=49AB4D98-8D8A-4F15-AE00-888682956054)
 
 در حالت غیرناشناس، «دسترسی‌های مجاز» از Laneِ Message Start خوانده می‌شود و بخش دریافت Token/ورود در مستندات در دسترس است. با مجوز ناشناس، این نمایش متناسب با قرارداد ناشناس تغییر می‌کند و راهنمای دریافت Token کاربر لازم نیست. نمونه‌های `curl`، `C#`، `fetch` و `jQuery` در تب‌های مستندات، شیوهٔ درخواست همان قرارداد را نشان می‌دهند. برای کد جدید Custom JS در این راهنما، نمونهٔ `fetch` مبنای پیشنهادی است؛ وجود تب jQuery به معنی الزام استفاده از آن نیست.
 
@@ -207,7 +207,7 @@ ESB از Process یک API قابل فراخوانی می‌سازد. فرآین�
 
 ### cURL
 
-![پنجرهٔ نمونهٔ cURL و امکان کپی متن تولیدشده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4E2B9709-FBD4-45A8-A4B4-6D1FC9AD8FCD)
+![پنجرهٔ نمونهٔ cURL و امکان کپی متن تولیدشده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4BAF240E-5B39-44FA-8D92-8BB43BB18EF5)
 
 ```bash
 curl -X POST "https://bpms.example/esb/run/CreatingAnEsb"   -H "Authorization: Bearer <PRIVATE_TOKEN>"   -H "Content-Type: application/json; charset=utf-8"   --data '{"var1":{"RequestCode":"DEMO-001","Quantity":2},"Variable2":"demo"}'   --max-time 60
@@ -215,7 +215,7 @@ curl -X POST "https://bpms.example/esb/run/CreatingAnEsb"   -H "Authorization: B
 
 ### Fetch با توکن موجود
 
-![نمونهٔ تولیدشدهٔ Fetch؛ مسیر توکن Login و placeholder نوع Object باید پیش از اجرا اصلاح شوند](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C8674EAE-4E18-4B27-87AB-C30FC57B4026)
+![نمونهٔ تولیدشدهٔ Fetch؛ مسیر توکن Login و placeholder نوع Object باید پیش از اجرا اصلاح شوند](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C7AC8C63-0B4D-4DC9-BDBD-EBF48ED88D6F)
 
 ```javascript
 async function callProcessEsb(privateToken) {
@@ -238,7 +238,7 @@ async function callProcessEsb(privateToken) {
 
 ### jQuery با توکن موجود
 
-![نمونهٔ تولیدشدهٔ jQuery؛ بررسی خطای Login و کلید توکن را با قرارداد پاسخ یکسان کنید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=16BC54F0-A5A9-41A3-88FE-A28F045CBC5C)
+![نمونهٔ تولیدشدهٔ jQuery؛ بررسی خطای Login و کلید توکن را با قرارداد پاسخ یکسان کنید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=48CD1D8C-813E-4BD0-8F1B-E1B5C5EEBD33)
 
 ```javascript
 function callProcessEsbWithJQuery(privateToken) {
@@ -258,7 +258,7 @@ function callProcessEsbWithJQuery(privateToken) {
 
 ### C# در کلاینت مستقل
 
-![نمونهٔ تولیدشدهٔ C#؛ به‌جای ساخت دستی JSON با escapeهای رشته، بدنه را serialize کنید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CA395DB3-89E4-417B-B827-97290D8271AC)
+![نمونهٔ تولیدشدهٔ C#؛ به‌جای ساخت دستی JSON با escapeهای رشته، بدنه را serialize کنید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E6910C4E-8F41-4753-AD14-44F9AF4F46FC)
 
 ```csharp
 using System;
@@ -325,7 +325,7 @@ public static async Task<string> CallProcessEsbAsync(string privateToken)
 
 [
 
-![فرم پیکربندی محدودیت نرخ در فرآیند ESB](https://portal.graphbpms.ir/Archive/GetFile?id=B297D210-D0BA-4BBD-81DA-6E8C7C6A7312)
+![فرم پیکربندی محدودیت نرخ در فرآیند ESB](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E51985AD-F25C-49E9-96E2-6BA9E98A8CFB)
 
 ](docs/images/03-esb-process-configuration.png "بازکردن تصویر در اندازه اصلی")
 
@@ -354,7 +354,7 @@ public static async Task<string> CallProcessEsbAsync(string privateToken)
 
 [
 
-![صفحه مستندات وب‌سرویس فرآیند ESB](https://portal.graphbpms.ir/Archive/GetFile?id=3DFE914A-1F46-48BD-B958-15901C85D114)
+![صفحه مستندات وب‌سرویس فرآیند ESB](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2DD96CDC-4DEC-47CF-A6B8-240F0C8FF870)
 
 ](docs/images/04-esb-process-document.png "بازکردن تصویر در اندازه اصلی")
 

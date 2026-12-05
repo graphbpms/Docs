@@ -3,19 +3,19 @@ id: 178
 title: "فرم ساز"
 englishTitle: "Form Builder Masterclass"
 category: "08-video-tutorials"
-wikiPath: "178"
-wikiUrl: "https://wiki.graphbpms.ir/178"
+wikiPath: "VideoTraining/FormGeneratorTutorial"
+wikiUrl: "https://wiki.graphbpms.ir/VideoTraining/FormGeneratorTutorial"
 breadcrumbs: ["فیلم های آموزشی","ماژول فرم ساز","فرم ساز"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.554Z"
 ---
 
 # فرم ساز
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فیلم های آموزشی` ❯ `ماژول فرم ساز` ❯ `فرم ساز`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/178](https://wiki.graphbpms.ir/178)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/VideoTraining/FormGeneratorTutorial](https://wiki.graphbpms.ir/VideoTraining/FormGeneratorTutorial)
 
 # آموزش ماژول فرم‌ساز GraphBPMS
 

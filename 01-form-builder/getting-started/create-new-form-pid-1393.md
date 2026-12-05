@@ -3,19 +3,19 @@ id: 1393
 title: "ساخت فرم جدید و آشنایی با استودیوی فرم‌ساز"
 englishTitle: "Create Form & Studio Overview"
 category: "01-form-builder/getting-started"
-wikiPath: "1393"
-wikiUrl: "https://wiki.graphbpms.ir/1393"
+wikiPath: "Form/1391/1393"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1391/1393"
 breadcrumbs: ["فرم‌ساز پیشرفته","شروع کار با فرم‌ساز","ساخت فرم جدید و آشنایی با استودیوی فرم‌ساز"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.815Z"
 ---
 
 # ساخت فرم جدید و آشنایی با استودیوی فرم‌ساز
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `شروع کار با فرم‌ساز` ❯ `ساخت فرم جدید و آشنایی با استودیوی فرم‌ساز`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1393](https://wiki.graphbpms.ir/1393)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1391/1393](https://wiki.graphbpms.ir/Form/1391/1393)
 
 # ساخت فرم جدید و آشنایی با Studio
 
@@ -25,13 +25,13 @@ updatedAt: "2026-11-22T14:11:08"
 
 پس از کلیک روی **ایجاد فرم**، Studio فرم‌ساز باز می‌شود. Studioها در GraphBPMS دارای پنل‌های جانبی در سمت راست و چپ هستند و این الگوی پنل‌ها در Studio فرم‌ساز، گزارش‌ساز و فرایندساز نیز وجود دارد.
 
-![نمای کلی Studio فرم‌ساز با تأکید روی پنل سمت راست](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1CE01791-AA7E-45EF-B638-86D4A774527C)
+![نمای کلی Studio فرم‌ساز با تأکید روی پنل سمت راست](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=311920FA-C2A5-4B1D-ADF4-3E0E41AA115D)
 
 *نمای کلی Studio فرم‌ساز و پنل سمت راست.*
 
 پنل‌ها قابلیت **Pin / Unpin** دارند. با Pin کردن، پنل در محل خود ثابت می‌ماند و در حالت Unpin می‌توان فضای کاری را آزادتر کرد. عرض پنل نیز قابل تغییر است؛ با جابه‌جایی مرز پنل می‌توانید آن را عریض‌تر یا باریک‌تر کنید.
 
-![محل Pin و ناحیه تغییر عرض پنل در Studio](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CE64DBB9-C095-49B0-8BB8-AF5B9D61CC04)
+![محل Pin و ناحیه تغییر عرض پنل در Studio](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4095C545-4008-4697-BE0D-7B53738C2F12)
 
 *محل Pin و مرز تغییر عرض پنل.*
 
@@ -39,13 +39,13 @@ updatedAt: "2026-11-22T14:11:08"
 
 در پنل سمت راست، تب‌های **تنظیمات فرم**، **ابزارها**، **ارتباطات فیلدها**، **تنظیمات سفارشی** و **تنظیمات موبایل** در دسترس‌اند. تنظیمات عمومی خود فرم در همین Article توضیح داده می‌شود و جزئیات تب‌های تخصصی در Articleهای مستقل همان بخش‌ها قرار می‌گیرد.
 
-![تب‌های تنظیمات فرم، ابزارها، ارتباطات فیلدها، تنظیمات سفارشی و تنظیمات موبایل](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D00C7BED-F758-4D43-89D2-8CB6395CE7DA)
+![تب‌های تنظیمات فرم، ابزارها، ارتباطات فیلدها، تنظیمات سفارشی و تنظیمات موبایل](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=38E78A51-8FBC-47E8-8476-4D6312392571)
 
 *تب‌های اصلی پنل سمت راست.*
 
 در بالای فضای اصلی طراحی نیز دو تب **طراحی** و **پیش‌نمایش** قرار دارند. از **طراحی** برای ساخت و ویرایش فرم و از **پیش‌نمایش** برای مشاهده نتیجه استفاده می‌شود.
 
-![تب‌های طراحی و پیش‌نمایش در بالای فضای اصلی Studio](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2EC14806-858B-44D2-8518-91D158A36672)
+![تب‌های طراحی و پیش‌نمایش در بالای فضای اصلی Studio](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CA44078D-6FE4-4CEB-A76F-DC829A72F9AC)
 
 *تب‌های طراحی و پیش‌نمایش.*
 
@@ -57,13 +57,13 @@ updatedAt: "2026-11-22T14:11:08"
 
 **نام لاتین:** نام لاتین فرم را بدون فاصله، بدون کاراکترهای غیرمجاز و بدون حروف فارسی وارد کنید. اگر برای فرم جدول پایگاه داده ایجاد شود، نام این جدول از همین مقدار گرفته می‌شود؛ بنابراین قواعد نام‌گذاری باید رعایت شوند.
 
-![فیلد نام لاتین در تنظیمات فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=54D50950-8180-405C-9B97-5440851B1FA3)
+![فیلد نام لاتین در تنظیمات فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D139D97D-0016-4C8E-AA8F-EED63EC0073C)
 
 *فیلد نام لاتین فرم.*
 
 **عنوان:** عنوان نمایشی فرم می‌تواند فارسی یا انگلیسی باشد و محدودیت‌های نام لاتین را ندارد، زیرا این مقدار صرفاً عنوان فرم است.
 
-![فیلد عنوان در تنظیمات فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=58C2AA48-6401-4A98-9D3F-E365C203AC6C)
+![فیلد عنوان در تنظیمات فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=ACB08B9B-9446-494F-83E4-2232B032EE32)
 
 *فیلد عنوان فرم.*
 
@@ -71,7 +71,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 **گروه:** با افزایش تعداد فرم‌ها در زیرسیستم‌های مختلف، گروه‌بندی به منظم ماندن ساختار فرم‌ها کمک می‌کند. تعریف و مدیریت گروه‌ها در Article **گروه‌بندی ماژول‌ها** توضیح داده می‌شود.
 
-![فیلد گروه در تنظیمات فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5168FA69-0FB7-46B9-87AC-BFCA84AFF53C)
+![فیلد گروه در تنظیمات فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=394C8D45-B503-4EDB-9118-CD3EFA62AC2E)
 
 *فیلد گروه‌بندی فرم.*
 
@@ -81,11 +81,11 @@ updatedAt: "2026-11-22T14:11:08"
 
 از بخش **لایه‌ها**، نحوه نمایش فرم و Form View را مشخص کنید.
 
-![فیلد انتخاب لایه در تنظیمات فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A0F74F79-AAA5-4220-B2FC-E885F63C7CA5)
+![فیلد انتخاب لایه در تنظیمات فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=99F1B90B-09B3-44C9-9508-ACAE537D3376)
 
 *فیلد انتخاب لایه نمایش فرم.*
 
-![چهار گزینه لایه نمایش فرم با شماره‌گذاری](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E40B4BD2-6086-4604-B314-813976833DA7)
+![چهار گزینه لایه نمایش فرم با شماره‌گذاری](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9327C63A-7CDB-445D-B33F-020ABA8511C5)
 
 *چهار گزینه لایه نمایش فرم.*
 
@@ -98,19 +98,19 @@ updatedAt: "2026-11-22T14:11:08"
 
 چهار تصویر زیر تفاوت ظاهری این لایه‌ها را نشان می‌دهند. محتوای داخلی فرم در نمونه‌ها به‌صورت محدود محو شده است تا متن فرم خوانده نشود و ساختار نمایش لایه‌ها قابل مقایسه بماند.
 
-![نمونه Form View در حالت پیش‌فرض](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1418F6CC-C996-4D67-B1D7-C764736A5BCB)
+![نمونه Form View در حالت پیش‌فرض](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8C728E30-4BDF-4B66-9AF6-F2474664E321)
 
 *نمونه نمایش فرم با لایه پیش‌فرض.*
 
-![نمونه Form View در حالت No template](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DC92E6F7-1827-4904-B19B-31FA625E3D0C)
+![نمونه Form View در حالت No template](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3EE18D43-EBAC-481C-8A4E-B565850B2856)
 
 *نمونه نمایش فرم در حالت بدون پوسته.*
 
-![نمونه Form View در حالت Flat With header](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E81D6E40-7C97-4E24-9795-54F7D2B4C4F9)
+![نمونه Form View در حالت Flat With header](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=88A16724-B2AA-426E-8696-98270CC1ADE3)
 
 *نمونه نمایش فرم در حالت Flat.*
 
-![نمونه Form View در حالت Card view Header less](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=508C2E5F-86B0-4940-AF4E-2FC5A97AFA0D)
+![نمونه Form View در حالت Card view Header less](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=672B648E-A446-4123-BE40-9D27F83D8733)
 
 *نمونه نمایش فرم در حالت Card view.*
 
@@ -118,11 +118,11 @@ updatedAt: "2026-11-22T14:11:08"
 
 **مدل نمایش** شکل ظاهری فیلدهای فرم را تعیین می‌کند. در حالت پیش‌فرض سیستم، گزینه **حاشیه‌دار** انتخاب شده است.
 
-![تنظیم مدل نمایش با مقدار حاشیه‌دار](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=549EE281-B1B6-42C5-85FF-C72465EF3574)
+![تنظیم مدل نمایش با مقدار حاشیه‌دار](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7B7AAB2A-F68F-48E2-A2F5-75820E0E9225)
 
 *حالت فعلی مدل نمایش؛ حاشیه‌دار.*
 
-![سه گزینه مدل نمایش فیلدها با شماره‌گذاری](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9CA90CA4-DD90-4F89-B252-41E04EE1D913)
+![سه گزینه مدل نمایش فیلدها با شماره‌گذاری](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=14C9AAB7-6173-4424-A02A-A0777AB330B6)
 
 *گزینه‌های مدل نمایش فیلدها.*
 
@@ -132,15 +132,15 @@ updatedAt: "2026-11-22T14:11:08"
 | 2 | زیرخط‌دار | حاشیه‌ها حذف می‌شوند و فقط خط زیرین فیلد باقی می‌ماند. |
 | 3 | پرشده | فیلد با پس‌زمینه خاکستری نمایش داده می‌شود. |
 
-![نمونه مدل نمایش حاشیه‌دار برای فیلد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=36289300-B24A-4FB2-9DC0-22D460B1D5F3)
+![نمونه مدل نمایش حاشیه‌دار برای فیلد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BB470884-B3A1-4D8B-82F9-5CF930DD9FC8)
 
 *نمونه فیلد در حالت حاشیه‌دار.*
 
-![نمونه مدل نمایش زیرخط‌دار برای فیلد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E4D8CFC3-D30D-46EC-9B45-DA5A3292D5A8)
+![نمونه مدل نمایش زیرخط‌دار برای فیلد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=876FF115-2AE0-48F6-96FF-CE59693A3BF4)
 
 *نمونه فیلد در حالت زیرخط‌دار.*
 
-![نمونه مدل نمایش پرشده با پس‌زمینه خاکستری](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7C614B29-21DF-4F8E-958C-81DF89BCC37A)
+![نمونه مدل نمایش پرشده با پس‌زمینه خاکستری](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=817D90E9-0CA6-4E7B-A250-27A866AD3AF9)
 
 *نمونه فیلد در حالت پرشده.*
 
@@ -150,7 +150,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 اگر زبان‌های جدید در هسته و موتور GraphBPMS تعریف شده باشند، زبان فرم نیز می‌تواند مستقل از زبان پیش‌فرض موتور تعریف شود. اگر یک فرم چند زبان داشته باشد، از **زبان فرم** برای تعیین زبان پیش‌فرض همان فرم استفاده کنید. در تصویر نمونه، مقدار **فارسی** انتخاب شده است.
 
-![تنظیم زبان فرم با مقدار فارسی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=383E63F2-D1DF-4D97-8BA1-1F4C9B4613A1)
+![تنظیم زبان فرم با مقدار فارسی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CDA9F870-789A-4DD1-A007-C776277FFA44)
 
 *انتخاب زبان پیش‌فرض فرم.*
 
@@ -158,7 +158,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 در **توضیحات**، خلاصه‌ای از عملکرد و هدف فرم را بنویسید. این توضیح برای توسعه‌دهندگان یا طراحانی که بعداً فرم و ساختار آن را بررسی می‌کنند، مشخص می‌کند فرم چه ماهیتی دارد و برای چه منظوری ایجاد شده است.
 
-![کادر توضیحات در تنظیمات فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9320BA3E-9214-4D49-9B00-D5C2FA6BBFDE)
+![کادر توضیحات در تنظیمات فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E16BD005-E9E3-4675-937E-76FDD46C92E7)
 
 *فیلد توضیحات فرم.*
 
@@ -166,7 +166,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 این گروه از Switchها نحوه اعتبارسنجی، نگهداری تاریخچه، امضای داده، چندزبانه بودن و رابطه فرم با جدول پایگاه داده را کنترل می‌کند.
 
-![Switchهای اعتبارسنجی سمت سرور، تاریخچه، امضای دیجیتال، چندزبانه، فقط خواندنی و بدون جدول](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FC822A35-8B3B-43F0-B9F2-C0CF78CAC2D3)
+![Switchهای اعتبارسنجی سمت سرور، تاریخچه، امضای دیجیتال، چندزبانه، فقط خواندنی و بدون جدول](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BEA98FA7-00B4-4DEB-9A4D-39562FCF680A)
 
 *تنظیمات رفتاری و داده‌ای فرم با شماره‌گذاری.*
 
@@ -185,7 +185,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 وقتی **چندزبانه** فعال باشد، برای زبان‌هایی که در موتور اصلی GraphBPMS تعریف شده‌اند، در بخش‌های قابل ترجمه Studio نشان زبان نمایش داده می‌شود تا معادل همان بخش برای هر زبان وارد شود. در تصویر نمونه نشان **FA** کنار چند فیلد دیده می‌شود.
 
-![نشان FA در کنار فیلدهای قابل ترجمه Studio](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C2506019-4B31-4F01-8A2D-7865A761C393)
+![نشان FA در کنار فیلدهای قابل ترجمه Studio](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FA061207-2977-4297-8F19-902B8A5AC328)
 
 *نمونه نشان FA کنار بخش‌های قابل ترجمه Studio.*
 
@@ -193,25 +193,25 @@ updatedAt: "2026-11-22T14:11:08"
 
 در فرم‌های چندزبانه، بعضی ابزارها و کامپوننت‌ها متن‌هایی دارند که Label یا Input معمولی فرم نیستند و باید جداگانه ترجمه شوند. این متن‌ها از **ترجمه تنظیمات فرم** برای همان فرم یک‌بار تنظیم می‌شوند.
 
-![دکمه ترجمه تنظیمات فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DEB755FA-9F3F-4A5B-9446-3C893BC568CA)
+![دکمه ترجمه تنظیمات فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=08EC50D6-FFA9-4BDD-BF44-0665D682D33B)
 
 *دکمه ترجمه تنظیمات فرم.*
 
 پس از باز کردن این بخش، گروه‌های تنظیمات قابل ترجمه نمایش داده می‌شوند؛ از جمله گروه‌های مربوط به فیلد تاریخ، زمان، فایل، نقشه و فیلد تودرتو.
 
-![فهرست گروه‌های تنظیمات قابل ترجمه شامل تاریخ، زمان، فایل، نقشه و تودرتو](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E26C4E00-1246-44E7-9C6C-99E7EC405A0C)
+![فهرست گروه‌های تنظیمات قابل ترجمه شامل تاریخ، زمان، فایل، نقشه و تودرتو](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=38ABCCAD-0068-4329-BF1F-6F9A57DDF845)
 
 *گروه‌های تنظیمات قابل ترجمه فرم.*
 
 برای نمونه، فیلد تاریخ و تقویم متن‌هایی مانند ماه قبل، ماه بعد، انتخاب ماه و رفتن به امروز دارد. این متن‌ها در این بخش برای زبان‌های فرم مقداردهی می‌شوند.
 
-![فیلدهای ترجمه متن‌های داخلی کامپوننت تاریخ](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C5A7EC10-87EE-4469-AEAD-3C5AB3CDA323)
+![فیلدهای ترجمه متن‌های داخلی کامپوننت تاریخ](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F22D0B3D-E4AA-4E35-B809-D38E2D7641B9)
 
 *نمونه‌ای از متن‌های قابل ترجمه فیلد تاریخ.*
 
 در فیلد فایل نیز متن‌هایی مانند تعداد فایل‌های بارگذاری‌شده، فایل انتخاب‌شده، مشاهده فایل‌ها و وضعیت ارسال باید برای زبان‌های مورد استفاده فرم ترجمه شوند.
 
-![فیلدهای ترجمه متن‌های داخلی کامپوننت فایل](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2E1DA247-CC59-4FE2-A53C-E94DAB3F6CDC)
+![فیلدهای ترجمه متن‌های داخلی کامپوننت فایل](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CA91067C-DE7E-4570-B7A3-6B1E73F83BED)
 
 *نمونه‌ای از متن‌های قابل ترجمه فیلد فایل.*
 
@@ -219,13 +219,13 @@ updatedAt: "2026-11-22T14:11:08"
 
 وقتی فرم به‌صورت Popup فراخوانی می‌شود، از **تنظیمات نمایش Popup** می‌توانید اندازه پیش‌فرض Popup فرم را مشخص کنید. در تصویر نمونه، اندازه آماده **large** انتخاب شده است.
 
-![تنظیمات نمایش Popup با اندازه large و اندازه سفارشی خاموش](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BD80FAF9-D8BE-4361-A067-A1BD7229BD86)
+![تنظیمات نمایش Popup با اندازه large و اندازه سفارشی خاموش](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=740A38BA-13D1-459A-AE1B-81ACF7F2651E)
 
 *انتخاب اندازه آماده برای Popup فرم.*
 
 با فعال کردن **اندازه سفارشی**، عرض و ارتفاع Popup به‌صورت اختصاصی تعیین می‌شوند. واحد اندازه‌گیری می‌تواند px یا % باشد.
 
-![تنظیمات اندازه سفارشی Popup با عرض، ارتفاع و واحد اندازه‌گیری](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0A6138F2-EE5B-4285-9F26-C85118DFBBEA)
+![تنظیمات اندازه سفارشی Popup با عرض، ارتفاع و واحد اندازه‌گیری](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DE7E21A8-BFF6-43F6-81AA-63FD63D63CB4)
 
 *تنظیم عرض و ارتفاع سفارشی Popup.*
 
@@ -233,7 +233,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 اگر در فرم رخدادی تعریف شده باشد، بخش **تنظیمات فراخوانی رویداد** امکان اتصال آن رخداد را به چهار نقطه عمومی چرخه فرم فراهم می‌کند.
 
-![رویدادهای onLoad، onReady، beforeSubmit و onSubmitSuccess با شماره‌گذاری](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D40C0F48-79FB-4F7D-ABC6-FA6AB5B99AAC)
+![رویدادهای onLoad، onReady، beforeSubmit و onSubmitSuccess با شماره‌گذاری](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5DA14BCB-0F7D-4614-BD86-129CD3F9A7D4)
 
 *چهار نقطه فراخوانی عمومی رخدادهای فرم.*
 
@@ -271,7 +271,7 @@ updatedAt: "2026-11-22T14:11:08"
 > [!NOTE]
 > **هشدار:** این Switchها روی «لیست داده‌های فرم» در بخش مدیریت فرم‌ها برای توسعه‌دهنده اعمال نمی‌شوند. اثر آن‌ها زمانی است که فرم به کاربر یا نقش نهایی رونوشت داده شده باشد؛ در آن حالت، نمایش یا عدم نمایش این گزینه‌ها در فیلتر لیست داده‌های همان کاربر یا نقش بر اساس این Switchها تعیین می‌شود.
 
-![شش Switch تنظیمات فیلتر جستجوی داده با شماره‌گذاری](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2593F885-B1E1-4B2A-A888-D2FEA3123C88)
+![شش Switch تنظیمات فیلتر جستجوی داده با شماره‌گذاری](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AEFF12C9-31EB-4035-9F01-3074E7444E3A)
 
 *کنترل نمایش فیلدهای سیستمی در فیلتر جستجو.*
 
@@ -288,7 +288,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 **تنظیمات جدول جستجو داده** از نظر گزینه‌ها مشابه بخش فیلتر جستجو است، با این تفاوت که این Switchها نمایش همان اطلاعات را در **جدول نمایش داده‌های فرم** کنترل می‌کنند، نه در فیلتر جستجو.
 
-![شش Switch تنظیمات جدول جستجوی داده با شماره‌گذاری](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=91CC97DD-7B75-48FA-A794-A000CF978651)
+![شش Switch تنظیمات جدول جستجوی داده با شماره‌گذاری](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=97F6562C-465A-4CD5-98A8-369545B7ECF8)
 
 *کنترل نمایش فیلدهای سیستمی در جدول داده.*
 
@@ -296,6 +296,6 @@ updatedAt: "2026-11-22T14:11:08"
 
 در **تنظیمات لیست داده‌های فرم** مشخص می‌کنید وقتی فرم به کاربر یا نقش نهایی رونوشت شده و لیست داده‌ها باز می‌شود، به‌صورت پیش‌فرض چند رکورد آخر دریافت و نمایش داده شوند. در تصویر نمونه این مقدار 50 است.
 
-![تنظیم تعداد آخرین رکوردهای دریافتی با مقدار 50](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D5CE2692-88B5-4106-9886-471EDB803517)
+![تنظیم تعداد آخرین رکوردهای دریافتی با مقدار 50](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=12D917D6-7714-4481-B1DC-1FDEB085C394)
 
 *تعداد رکوردهای پیش‌فرض هنگام باز شدن لیست داده‌های فرم.*

@@ -3,19 +3,19 @@ id: 207
 title: "آموزش ماژول میزکار (داشبورد)"
 englishTitle: "Executive Cockpit & Dashboard Design"
 category: "08-video-tutorials"
-wikiPath: "207"
-wikiUrl: "https://wiki.graphbpms.ir/207"
+wikiPath: "VideoTraining/GenerateDashboard"
+wikiUrl: "https://wiki.graphbpms.ir/VideoTraining/GenerateDashboard"
 breadcrumbs: ["فیلم های آموزشی","آموزش ماژول میزکار (داشبورد)","آموزش ماژول میزکار (داشبورد)"]
 priority: 0
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.464Z"
 ---
 
 # آموزش ماژول میزکار (داشبورد)
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فیلم های آموزشی` ❯ `آموزش ماژول میزکار (داشبورد)` ❯ `آموزش ماژول میزکار (داشبورد)`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/207](https://wiki.graphbpms.ir/207)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/VideoTraining/GenerateDashboard](https://wiki.graphbpms.ir/VideoTraining/GenerateDashboard)
 
 # آموزش ماژول میزکار (داشبورد) GraphBPMS
 

@@ -3,19 +3,19 @@ id: 1458
 title: "StoredProcedure و Function"
 englishTitle: "Stored Procedures & User Functions"
 category: "04-provider/database-providers"
-wikiPath: "1458"
-wikiUrl: "https://wiki.graphbpms.ir/1458"
+wikiPath: "1450/1456/1458"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1456/1458"
 breadcrumbs: ["مدیریت منابع داده Provider","Providerهای بانک اطلاعاتی","StoredProcedure و Function"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.790Z"
 ---
 
 # StoredProcedure و Function
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `Providerهای بانک اطلاعاتی` ❯ `StoredProcedure و Function`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1458](https://wiki.graphbpms.ir/1458)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1456/1458](https://wiki.graphbpms.ir/1450/1456/1458)
 
 # StoredProcedure و Function
 
@@ -60,17 +60,17 @@ SortValue
 
 تصاویر StoredProcedure و Function Provider
 
-![ایجاد Provider از نوع Function و انتخاب Database پایه.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A95B97D2-2A7B-4AE2-B9F9-252FBB0EA350)
+![ایجاد Provider از نوع Function و انتخاب Database پایه.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=594C9B97-8980-4A45-998F-241658FC6154)
 
-![تنظیمات Paging و Test در StoredProcedure Provider.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3BC19D5F-B524-48A1-AE5C-FECE910EB83E)
+![تنظیمات Paging و Test در StoredProcedure Provider.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4F4D1D4E-7125-4EEC-B149-364A17AF2030)
 
-![مرحله اطلاعات پایه StoredProcedure Provider.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=820E945E-5C61-43C0-B426-FA9AC6655FFE)
+![مرحله اطلاعات پایه StoredProcedure Provider.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0CF8964C-1565-47EE-A309-B8D05BA69341)
 
-![خروجی فیلدهای StoredProcedure پس از Test.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=80E2980C-2D57-4D5E-9566-C00EC882D737)
+![خروجی فیلدهای StoredProcedure پس از Test.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A3615E82-F5CA-47AB-BFE2-5395B28B1ABA)
 
-![صفحه Summary یک StoredProcedure Provider.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C98E4B15-8FDD-4CAD-8C38-1593959C0C0B)
+![صفحه Summary یک StoredProcedure Provider.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B83A6D79-4629-4F46-93B8-E1965C3E3C7E)
 
-![مرحله انتخاب Stored Procedure موجود در Database.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5E96C91A-72F0-43F4-9905-BF5A04C206B8)
+![مرحله انتخاب Stored Procedure موجود در Database.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C4DBF13A-EA87-4B00-8B53-BB448FA302F3)
 
 برای استفاده از Function موجود در Database، نوع Function انتخاب می‌شود.
 

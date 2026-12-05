@@ -3,19 +3,19 @@ id: 1493
 title: "FAQ"
 englishTitle: "Frequently Asked Questions & Pitfalls"
 category: "04-provider/faq-reference"
-wikiPath: "1493"
-wikiUrl: "https://wiki.graphbpms.ir/1493"
+wikiPath: "1450/1492/1493"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1492/1493"
 breadcrumbs: ["مدیریت منابع داده Provider","FAQ و مرجع توسعه‌دهنده","FAQ"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.101Z"
 ---
 
 # FAQ
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `FAQ و مرجع توسعه‌دهنده` ❯ `FAQ`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1493](https://wiki.graphbpms.ir/1493)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1492/1493](https://wiki.graphbpms.ir/1450/1492/1493)
 
 # FAQ
 

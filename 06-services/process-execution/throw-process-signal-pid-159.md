@@ -3,19 +3,19 @@ id: 159
 title: "ThrowProcessSignal"
 englishTitle: "Broadcast Signal Event API"
 category: "06-services/process-execution"
-wikiPath: "159"
-wikiUrl: "https://wiki.graphbpms.ir/159"
+wikiPath: "modules/services"
+wikiUrl: "https://wiki.graphbpms.ir/modules/services"
 breadcrumbs: ["سرویس های عمومی گراف","ThrowProcessSignal"]
 priority: 5
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.667Z"
 ---
 
 # ThrowProcessSignal
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `سرویس های عمومی گراف` ❯ `ThrowProcessSignal`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/159](https://wiki.graphbpms.ir/159)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/modules/services](https://wiki.graphbpms.ir/modules/services)
 
 # سرویس فراخوانی سیگنال فرایند (ThrowProcessSignal)
 

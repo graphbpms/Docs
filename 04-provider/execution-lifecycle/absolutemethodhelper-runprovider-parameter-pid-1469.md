@@ -3,19 +3,19 @@ id: 1469
 title: "absoluteMethodHelper.runProvider و قرارداد Parameter"
 englishTitle: "AbsoluteMethodHelper & RunProvider API"
 category: "04-provider/execution-lifecycle"
-wikiPath: "1469"
-wikiUrl: "https://wiki.graphbpms.ir/1469"
+wikiPath: "1450/1468/1469"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1468/1469"
 breadcrumbs: ["مدیریت منابع داده Provider","اجرای Provider در کد","absoluteMethodHelper.runProvider و قرارداد Parameter"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.769Z"
 ---
 
 # absoluteMethodHelper.runProvider و قرارداد Parameter
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `اجرای Provider در کد` ❯ `absoluteMethodHelper.runProvider و قرارداد Parameter`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1469](https://wiki.graphbpms.ir/1469)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1468/1469](https://wiki.graphbpms.ir/1450/1468/1469)
 
 # absoluteMethodHelper.runProvider و قرارداد Parameter
 

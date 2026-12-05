@@ -3,19 +3,19 @@ id: 1402
 title: "Bit - بله/خیر"
 englishTitle: "Bit Field (Boolean)"
 category: "01-form-builder/form-studio/fields/basic"
-wikiPath: "1402"
-wikiUrl: "https://wiki.graphbpms.ir/1402"
+wikiPath: "Form/1394/1396/1397/1402"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1396/1397/1402"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","فیلدهای فرم","فیلدهای پایه","Bit - بله/خیر"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.324Z"
 ---
 
 # Bit - بله/خیر
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `فیلدهای فرم` ❯ `فیلدهای پایه` ❯ `Bit - بله/خیر`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1402](https://wiki.graphbpms.ir/1402)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1396/1397/1402](https://wiki.graphbpms.ir/Form/1394/1396/1397/1402)
 
 # فیلد بلی/خیر — Bit
 

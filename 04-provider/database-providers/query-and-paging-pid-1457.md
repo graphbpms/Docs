@@ -3,19 +3,19 @@ id: 1457
 title: "Query و Paging"
 englishTitle: "SQL Queries & Grid Paging"
 category: "04-provider/database-providers"
-wikiPath: "1457"
-wikiUrl: "https://wiki.graphbpms.ir/1457"
+wikiPath: "1450/1456/1457"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1456/1457"
 breadcrumbs: ["مدیریت منابع داده Provider","Providerهای بانک اطلاعاتی","Query و Paging"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.758Z"
 ---
 
 # Query و Paging
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `Providerهای بانک اطلاعاتی` ❯ `Query و Paging`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1457](https://wiki.graphbpms.ir/1457)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1456/1457](https://wiki.graphbpms.ir/1450/1456/1457)
 
 # Query و Paging
 
@@ -72,19 +72,19 @@ StateId
 
 تصاویر Query Builder، Paging و خروجی Query
 
-![تنظیم Paging در Query Provider و نمایش نتیجه تست رکوردها.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EFBDAE16-7759-49E1-9E46-609DAA58C647)
+![تنظیم Paging در Query Provider و نمایش نتیجه تست رکوردها.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6EDEB0CF-27DE-4C22-AFBB-F93CE331ACC5)
 
-![Query Provider با Paging غیرفعال و نمایش نتیجه تست.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6714D061-202A-4B0B-9186-191E214C856F)
+![Query Provider با Paging غیرفعال و نمایش نتیجه تست.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=31BC278F-F4FD-45DB-AC2F-DB19FAB2847C)
 
-![تنظیمات Paging پارامتری Query پس از پاک‌سازی نشانه‌گذاری دستی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B9350C3B-B539-4CDC-AEFA-BD42DCD7AC9A)
+![تنظیمات Paging پارامتری Query پس از پاک‌سازی نشانه‌گذاری دستی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E4BD5CA8-F917-44B5-9366-FE0C504EA549)
 
-![Query Builder و محیط طراحی Query پیشرفته.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0CBD07E9-9C60-4E22-B429-FD5678E5637A)
+![Query Builder و محیط طراحی Query پیشرفته.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=32794905-CF8D-47EE-9A93-F23DDE9ADE28)
 
-![مرحله تنظیم/مشاهده فیلدهای خروجی Query.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9E56203F-2F35-4BBF-A415-A1E955C19020)
+![مرحله تنظیم/مشاهده فیلدهای خروجی Query.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=42BEA670-DFC7-44E5-ABA5-90708888146D)
 
-![Query Builder پس از پاک‌سازی خطوط نشانه‌گذاری دستی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6E3F9DFB-2D9B-4C82-94A9-2388570B2068)
+![Query Builder پس از پاک‌سازی خطوط نشانه‌گذاری دستی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5A785B17-68F3-468D-8749-D6D2127F857B)
 
-![صفحه Summary/Details یک Query Provider.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3CFF76B2-38B9-4754-B84D-110D25682FE3)
+![صفحه Summary/Details یک Query Provider.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=88BFF3D7-C899-4529-9565-A82E49B22666)
 
 در UI جاری Query Provider تنظیمات اصلی زیر دیده می‌شوند:
 

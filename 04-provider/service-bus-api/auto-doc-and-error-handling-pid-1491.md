@@ -3,19 +3,19 @@ id: 1491
 title: "مستند خودکار، URL، خطاهای HTTP، مثال کامل، تست و مرز Provider/Service Bus"
 englishTitle: "Automated OpenAPI Docs & Error Handling"
 category: "04-provider/service-bus-api"
-wikiPath: "1491"
-wikiUrl: "https://wiki.graphbpms.ir/1491"
+wikiPath: "1450/1486/1491"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1486/1491"
 breadcrumbs: ["مدیریت منابع داده Provider","Service Bus و انتشار API","مستند خودکار، URL، خطاهای HTTP، مثال کامل، تست و مرز Provider/Service Bus"]
 priority: 5
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.452Z"
 ---
 
 # مستند خودکار، URL، خطاهای HTTP، مثال کامل، تست و مرز Provider/Service Bus
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `Service Bus و انتشار API` ❯ `مستند خودکار، URL، خطاهای HTTP، مثال کامل، تست و مرز Provider/Service Bus`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1491](https://wiki.graphbpms.ir/1491)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1486/1491](https://wiki.graphbpms.ir/1450/1486/1491)
 
 # مستند خودکار، URL، خطاهای HTTP، مثال کامل، تست و مرز Provider/Service Bus
 
@@ -134,7 +134,7 @@ FromUserId = 1000
 
 ## 105\. مرز Provider و Service Bus
 
-Provider منطق Data Access/Integration را تعریف می‌کند؛ Service Bus همان Provider را به یک قرارداد HTTP بیرونی تبدیل می‌کند.
+Provider منطق Data Access/Integration را تعریف می‌کند؛ Service Bus همان Provider را به یک قرارداد HTTP بیرو��ی تبدیل می‌کند.
 
 ```text
 Provider = What to execute

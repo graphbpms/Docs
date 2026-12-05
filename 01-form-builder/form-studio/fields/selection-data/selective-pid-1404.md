@@ -3,19 +3,19 @@ id: 1404
 title: "Selective - انتخابی"
 englishTitle: "Selective Field"
 category: "01-form-builder/form-studio/fields/selection-data"
-wikiPath: "1404"
-wikiUrl: "https://wiki.graphbpms.ir/1404"
+wikiPath: "Form/1394/1396/1403/1404"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1396/1403/1404"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","فیلدهای فرم","فیلدهای انتخاب و داده","Selective - انتخابی"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.340Z"
 ---
 
 # Selective - انتخابی
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `فیلدهای فرم` ❯ `فیلدهای انتخاب و داده` ❯ `Selective - انتخابی`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1404](https://wiki.graphbpms.ir/1404)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1396/1403/1404](https://wiki.graphbpms.ir/Form/1394/1396/1403/1404)
 
 # فیلد انتخابی — Selective
 
@@ -23,11 +23,11 @@ updatedAt: "2026-11-22T14:11:08"
 
 در طراحی این فیلد، انتخاب درست منبع داده اهمیت زیادی دارد؛ چون محل نگهداری داده، امکان استفاده مجدد در فرم‌های دیگر، قابلیت تغییر توسط کاربر نهایی، سرعت بارگذاری و امکان ایجاد ارتباط پایگاه داده‌ای را تحت تأثیر قرار می‌دهد.
 
-![نمای کلی پنل تنظیمات اختصاصی فیلد انتخابی با تب‌های لیست ثابت و منبع داده و دکمه اتصال داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1C29329D-D91A-41DD-9E3E-67732B970BCE)
+![نمای کلی پنل تنظیمات اختصاصی فیلد انتخابی با تب‌های لیست ثابت و منبع داده و دکمه اتصال داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7371AF3E-AC04-4FC5-8CC2-3F1D382B2CDF)
 
 *نمای کلی تنظیمات اختصاصی فیلد انتخابی و مسیرهای «لیست ثابت» و «منبع داده».*
 
-![نمای برش‌خورده تنظیمات اختصاصی با کادر قرمز دور تب‌های منبع داده و بخش اتصال داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DD8F0826-121D-4983-8998-68464A8B215B)
+![نمای برش‌خورده تنظیمات اختصاصی با کادر قرمز دور تب‌های منبع داده و بخش اتصال داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7487AD16-3C96-42ED-9808-E7E160EA30F2)
 
 *تمرکز روی مسیر انتخاب منبع داده و اتصال داده در تنظیمات اختصاصی.*
 
@@ -44,7 +44,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 پس از افزودن رکوردها، امکان **ویرایش** یا **حذف** آن‌ها نیز از همین محیط وجود دارد.
 
-![پنجره مدیریت لیست داده با فیلدهای مقدار و عنوان و دکمه افزودن](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DDFB4878-7AF3-487C-8189-CB5EAD575DA5)
+![پنجره مدیریت لیست داده با فیلدهای مقدار و عنوان و دکمه افزودن](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AC94C067-EB3A-4F94-BB2D-81B288F8EFB0)
 
 *پنجره مدیریت لیست ثابت برای تعریف «مقدار» و «عنوان».*
 
@@ -54,7 +54,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 در حالت **منبع داده**، Field به یک Provider متصل می‌شود. مدیریت منبع داده ابتدا امکان استفاده از یک منبع موجود یا ایجاد منبع داده را در اختیار طراح قرار می‌دهد.
 
-![پنجره مدیریت منبع داده با دو گزینه ایجاد منبع داده و منابع داده موجود](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=093A66AE-5B4A-4B91-8002-2A042A9AF2D4)
+![پنجره مدیریت منبع داده با دو گزینه ایجاد منبع داده و منابع داده موجود](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F9EADE8F-6C8F-41A5-95BD-CA7401F0EC45)
 
 *شروع مدیریت منبع داده و انتخاب بین ایجاد منبع داده و منابع داده موجود.*
 
@@ -66,13 +66,13 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 -   **گزینه‌های اختیاری**
 -   سایر گزینه‌های قابل انتخاب در مدیریت منبع داده
 
-![فهرست روش‌های تأمین داده از بانک اطلاعاتی در مدیریت منبع داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=75DC67AF-F4CF-483A-A55D-75E4CAD763B4)
+![فهرست روش‌های تأمین داده از بانک اطلاعاتی در مدیریت منبع داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CE2074E9-F53F-411C-8513-C6DC1B7EE97B)
 
 *گزینه‌های منبع داده از پایگاه داده، شامل Query، Stored Procedure، Function، گزینه‌های اختیاری و سایر گزینه‌های قابل مشاهده.*
 
 برای دریافت داده از API نیز می‌توان از روش‌های **REST** یا **WSDL** استفاده کرد.
 
-![تب وب سرویس با گزینه‌های WSDL و REST](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CD2427DB-B3DE-47F2-A7D0-9BBF7CCFC052)
+![تب وب سرویس با گزینه‌های WSDL و REST](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=16A4BB89-915C-4340-9591-90AF1C7D669A)
 
 *گزینه‌های وب‌سرویس برای دریافت داده از WSDL یا REST.*
 
@@ -84,7 +84,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 داده‌های گزینه‌های اختیاری در یک Lookup مرکزی با جدول **Options** در پایگاه داده GraphBPMS نگهداری می‌شوند. در صورت Bind کردن Selective به این منبع، ارتباط کلید خارجی Field با جدول Options نیز به‌صورت خودکار برقرار می‌شود.
 
-![نمای ساختار جدول Options و OptionsGroup و ارتباط بین آن‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5B5634CF-DD6A-4AFB-98B5-7537D03D15FA)
+![نمای ساختار جدول Options و OptionsGroup و ارتباط بین آن‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E011D211-16E5-41C2-9830-3AD89B833EE3)
 
 *نمونه ساختار جدول مرکزی Options و ارتباط آن با OptionsGroup.*
 
@@ -110,7 +110,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 بعد از تعیین منبع داده، باید مشخص شود کدام ستون نقش کلید را دارد، چه متنی به کاربر نمایش داده شود و Field با چه مدل نمایشی در فرم ظاهر شود.
 
-![پنل عمودی تنظیمات نمایشی فیلد انتخابی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E74A107C-1E26-48A7-A440-591B6CEE638C)
+![پنل عمودی تنظیمات نمایشی فیلد انتخابی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=940FDB11-FAD5-490F-9D66-45461954BC48)
 
 *پنل تنظیمات نمایشی فیلد انتخابی؛ مقدار پیش‌فرض، فیلد کلید، فیلد عنوان، مدل نمایش و رفتارهای نمایشی.*
 
@@ -122,53 +122,53 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 ### هفت مدل نمایش Selective
 
-![فهرست مدل‌های نمایش فیلد انتخابی با شماره‌گذاری یک تا هفت](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=388FFE0F-8508-4781-8BCA-C11FE0E57A8B)
+![فهرست مدل‌های نمایش فیلد انتخابی با شماره‌گذاری یک تا هفت](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=27C2BA03-9E07-4ED4-A7D8-CAC9E940747F)
 
 *هفت مدل نمایش Selective به ترتیب معرفی‌شده.*
 
 1.  **لیست ساده با امکان جستجو:** فهرست ساده گزینه‌ها همراه قابلیت جستجو.
 
-    ![خروجی فیلد انتخابی به شکل فهرست ساده با امکان جستجو](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=36E96718-742F-4EA0-83CC-12EC900FDC11)
+    ![خروجی فیلد انتخابی به شکل فهرست ساده با امکان جستجو](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0C17A914-2088-4840-85AC-8836417330F6)
 
     *نمونه «لیست ساده با امکان جستجو».*
 
 2.  **لیست چندستونه (جدول):** با بازکردن Field، داده‌ها به شکل Grid نمایش داده می‌شوند.
 
-    ![خروجی چندستونه فیلد انتخابی به شکل جدول با ستون‌های UserID و UserLastName](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FB4A8B9B-B6F8-41EA-966D-EB40B419B763)
+    ![خروجی چندستونه فیلد انتخابی به شکل جدول با ستون‌های UserID و UserLastName](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1CB12B37-F86D-435E-96C3-AC429575576C)
 
     *نمونه «لیست چندستونه (جدول)».*
 
 3.  **لیست چندانتخابی (TagBox):** امکان نمایش انتخاب‌ها به شکل Tag را فراهم می‌کند.
 
-    ![خروجی چندانتخابی با آیتم‌های انتخاب‌شده به شکل تگ](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9F732D5E-A11F-4CF4-99A0-A9CF5560CE5B)
+    ![خروجی چندانتخابی با آیتم‌های انتخاب‌شده به شکل تگ](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DF0B664F-92E2-4AAA-BECB-75468AF02904)
 
     *نمونه «لیست چندانتخابی (TagBox)».*
 
 4.  **لیست تک‌انتخابی افقی:** گزینه‌ها به‌صورت RadioList افقی نمایش داده می‌شوند.
 
-    ![گزینه‌های تک‌انتخابی به شکل رادیویی افقی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=66629DBE-A8E8-417C-8E98-F216A9CDD826)
+    ![گزینه‌های تک‌انتخابی به شکل رادیویی افقی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AE5353D3-FA71-4C98-B73C-F9583F245CF1)
 
     *نمونه «لیست تک‌انتخابی افقی».*
 
 5.  **لیست تک‌انتخابی عمودی:** گزینه‌ها به‌صورت RadioList عمودی نمایش داده می‌شوند.
 
-    ![گزینه‌های تک‌انتخابی به شکل رادیویی عمودی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EFF93E92-F559-48E8-96FB-987E68120776)
+    ![گزینه‌های تک‌انتخابی به شکل رادیویی عمودی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=60D90AD2-5CE4-43B6-B0BD-7B4E67841C89)
 
     *نمونه «لیست تک‌انتخابی عمودی».*
 
 6.  **لیست پیشرفته با امکان جستجو:** فهرست در یک نمای پیشرفته همراه ناحیه جستجو باز می‌شود.
 
-    ![پنجره بازشده لیست پیشرفته همراه کادر جستجو و دکمه‌های عملیاتی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=04C73E47-58FE-4CC8-87A7-8FD8150D000F)
+    ![پنجره بازشده لیست پیشرفته همراه کادر جستجو و دکمه‌های عملیاتی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CEFF81C7-5F61-42DF-9D3E-E332545C45A7)
 
     *نمونه «لیست پیشرفته با امکان جستجو».*
 
 7.  **نمایش بخش‌بندی‌شده:** گزینه‌ها در قالب بخش‌های جداگانه نمایش داده می‌شوند.
 
-    ![گزینه‌های انتخابی در نمایش بخش‌بندی‌شده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=145CE6EB-FB01-40CB-A8AC-7C8982FD25D7)
+    ![گزینه‌های انتخابی در نمایش بخش‌بندی‌شده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C51CB89D-EC67-4796-A7D5-5985FAD53931)
 
     *نمونه «نمایش بخش‌بندی‌شده».*
 
-![منوی مدل نمایشی با هفت حالت نمایش فیلد انتخابی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=02F75865-85DD-4688-8FF7-4F44491118C2)
+![منوی مدل نمایشی با هفت حالت نمایش فیلد انتخابی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BABD209D-3C09-4FA6-B1D1-850B1C47904F)
 
 *فهرست مدل‌های نمایش قابل انتخاب برای Selective.*
 
@@ -176,11 +176,11 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 **انتخاب ستون جهت مرتب‌سازی** تعیین می‌کند فهرست منبع داده بر اساس کدام ستون مرتب شود. جهت مرتب‌سازی نیز می‌تواند **صعودی** یا **نزولی** باشد.
 
-![تنظیم مرتب‌سازی با کادر قرمز دور انتخاب ستون و نوع مرتب‌سازی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=047A2D11-C140-47F2-BEA7-A76727FFC6B7)
+![تنظیم مرتب‌سازی با کادر قرمز دور انتخاب ستون و نوع مرتب‌سازی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1CCD47BB-F2E8-4033-8A6F-C54D6EF40EC0)
 
 *انتخاب ستون مرتب‌سازی و جهت صعودی یا نزولی.*
 
-![تنظیم انتخاب ستون UserName و نوع مرتب‌سازی صعودی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8F51E0C4-D89E-410D-8464-4E162C8E3E80)
+![تنظیم انتخاب ستون UserName و نوع مرتب‌سازی صعودی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=27DE008F-CCB2-4B97-9D4E-95264DB2EDD7)
 
 *نمونه انتخاب ستونUserNameو مرتب‌سازی صعودی.*
 
@@ -204,17 +204,17 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 -   Query String
 -   پارامتر فرم
 
-![پنل تنظیم قالب نمایشی با ترکیب UserFirstName و UserLastName و گزینه حفظ عبارت در حالت انتخاب‌شده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=82150E05-D815-4369-BFF7-6C3F235CE66C)
+![پنل تنظیم قالب نمایشی با ترکیب UserFirstName و UserLastName و گزینه حفظ عبارت در حالت انتخاب‌شده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=80006B78-8DEC-436A-8278-8D030A57C384)
 
 *تنظیم قالب نمایشی با ترکیب ستون‌های منبع داده و سایر مقادیر.*
 
-![تنظیم قالب نمایشی با کادر قرمز دور نتیجه نهایی فرمول و گزینه نمایش عبارت در حالت انتخاب‌شده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=859D1FAC-0043-4C0B-8E03-6F92B9FD9EB6)
+![تنظیم قالب نمایشی با کادر قرمز دور نتیجه نهایی فرمول و گزینه نمایش عبارت در حالت انتخاب‌شده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A7AA02F3-7EF2-4EE5-A9BA-DA7514F62B2C)
 
 *فرمول عنوان نمایشی و گزینه حفظ همان عبارت در حالت انتخاب‌شده.*
 
 خروجی این فرمول در لیست گزینه‌ها به‌عنوان عنوان نمایش داده می‌شود.
 
-![فهرست کاربران که عنوان هر گزینه از ترکیب چند مقدار ساخته شده است](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F32B7ABC-D7DD-4E5A-B925-90B08227065E)
+![فهرست کاربران که عنوان هر گزینه از ترکیب چند مقدار ساخته شده است](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D1AC4F4B-1A2E-440A-937A-B2F67220D134)
 
 *خروجی قالب نمایشی؛ نمایش مقدار ترکیبی برای هر گزینه.*
 
@@ -230,7 +230,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 در این حالت فیلد متناظر در پایگاه داده از نوع متنی مانند nvarchar است و امکان ایجاد کلید خارجی مستقیم با جدول منبع برای این مقدار چندتایی وجود ندارد. کنترل **امکان انتخاب بیش از یک مورد** در مدل‌های نمایشی مربوط در دسترس قرار می‌گیرد.
 
-![پنل تنظیمات چند انتخابی و کلید خارجی در حالت غیرفعال](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8129D18E-5C2C-4F92-9CB7-4355867B1D7E)
+![پنل تنظیمات چند انتخابی و کلید خارجی در حالت غیرفعال](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=EE9542A4-B9DE-4F6D-843E-628CC0C4BB0A)
 
 *تنظیمات چندانتخابی و گزینه ارتباط با جدول دیگر.*
 
@@ -240,7 +240,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 اگر منبع داده **گزینه‌های اختیاری** باشد، این ارتباط با جدول Options به‌صورت خودکار برقرار می‌شود.
 
-![پنل کلید خارجی با جدول UsersTable و ستون UserID](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=672E31D9-71E8-4461-BFA8-5A8DEEE52BD4)
+![پنل کلید خارجی با جدول UsersTable و ستون UserID](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=66A0D725-2792-4E4D-8097-21E9722CFFFD)
 
 *انتخاب جدول و ستون برای ایجاد کلید خارجی.*
 
@@ -252,13 +252,13 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 اگر داده Selective از جدول یک فرم ساخته‌شده در Form Builder دریافت شود، می‌توان امکانات **افزودن، ویرایش و حذف آیتم** را در خود Field فعال کرد.
 
-![پنل تنظیمات افزودن آیتم جدید با سه گزینه درج، ویرایش و حذف](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=800EEA98-1EB4-4086-80E1-7F3D97BBA4B6)
+![پنل تنظیمات افزودن آیتم جدید با سه گزینه درج، ویرایش و حذف](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7315FB48-07CA-4FA5-BAFB-6C1FF9030145)
 
 *کلیدهای فعال‌سازی درج، ویرایش و حذف آیتم‌های منبع.*
 
 برای این تنظیم، **فرم موردنظر** و **کلید رکورد منبع** معرفی می‌شوند.
 
-![پنل عملیات آیتم با فرم کیف پول کاربران و کلید UserID](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=18F3C956-B6FF-44A4-ADCF-41F47405840B)
+![پنل عملیات آیتم با فرم کیف پول کاربران و کلید UserID](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5D5273F2-E32B-47CD-9111-6005E5AF500A)
 
 *تعریف فرم منبع و کلید رکورد برای عملیات درج، ویرایش و حذف.*
 
@@ -268,7 +268,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 -   **ویرایش:** با استفاده از کلید رکورد، فرم منبع در حالت ویرایش باز می‌شود و آیتم انتخابی قابل تغییر است.
 -   **حذف:** رکورد مربوط می‌تواند از داده‌های فرم منبع حذف شود.
 
-![فهرست انتخابی با دکمه افزودن و آیکن‌های ویرایش و حذف کنار رکوردها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C044C65D-5A8C-4073-8A85-707C5C30B14D)
+![فهرست انتخابی با دکمه افزودن و آیکن‌های ویرایش و حذف کنار رکوردها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E94F79BE-1630-4E52-B23E-9A86C6C926E9)
 
 *نمای فیلد پس از فعال‌شدن عملیات افزودن، ویرایش و حذف آیتم‌ها.*
 
@@ -278,11 +278,11 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 وقتی درج یا ویرایش فعال است، فرم منبع در یک Popup باز می‌شود. اندازه Popup می‌تواند از اندازه‌های مشخص استفاده کند یا به‌صورت سفارشی با **عرض**، **ارتفاع** و **واحد اندازه‌گیری** تنظیم شود.
 
-![پنل تنظیم اندازه سفارشی Popup با عرض و ارتفاع و واحد درصد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B8FBE06B-1C1A-4CB4-9625-FB2D8667387B)
+![پنل تنظیم اندازه سفارشی Popup با عرض و ارتفاع و واحد درصد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A592A9FD-3817-4DDD-AB43-8513AB081E3D)
 
 *تنظیم ابعاد Popup فرم منبع برای عملیات درج یا ویرایش.*
 
-![برش تنظیمات Popup با عرض، ارتفاع و واحد اندازه‌گیری](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4B63B127-F1FE-49BE-BE46-4C461FD51814)
+![برش تنظیمات Popup با عرض، ارتفاع و واحد اندازه‌گیری](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7519BCA5-7DBD-450D-82F1-18F648FB1339)
 
 *تمرکز روی تنظیم اندازه Popup فرم منبع.*
 
@@ -290,7 +290,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 با فعال‌کردن **خواندن از بارکد**، انتخاب یک گزینه در Selective می‌تواند از طریق اسکن بارکد یا QR انجام شود. پس از خواندن بارکد یا QR، گزینه متناظر در Field انتخاب می‌شود.
 
-![تنظیمات بارکد با گزینه خواندن از بارکد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A21754D5-9644-4C5A-B022-005D1CB13222)
+![تنظیمات بارکد با گزینه خواندن از بارکد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=01ED9D68-F069-4D1D-B09A-425D84902D46)
 
 *گزینه «خواندن از بارکد» در تنظیمات بارکد.*
 
@@ -300,7 +300,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 در مثال زیر پارامتر Query با نام IsActive در نظر گرفته شده است.
 
-![پنل پارامتر IsActive و گزینه‌های مقدار ثابت، سیستمی، کنترل، کوئری استرینگ، پارامتر فرم، اسکریپت و شناسه رکورد فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A98248DE-7873-4514-A753-DDF1502FED74)
+![پنل پارامتر IsActive و گزینه‌های مقدار ثابت، سیستمی، کنترل، کوئری استرینگ، پارامتر فرم، اسکریپت و شناسه رکورد فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A6AF6666-746F-453E-AD55-4474B8E6F649)
 
 *نمونه پارامتر منبع داده با انتخاب روش مقداردهی.*
 
@@ -310,7 +310,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 2.  **سیستمی:** مقدار از اطلاعات سیستمی انتخاب می‌شود؛ مانند کاربر جاری، نقش جاری، تاریخ جاری و سازمان جاری در حالت چندسازمانی.
 
-    ![منوی مقادیر سیستمی شامل کاربر جاری، تاریخ جاری میلادی و شمسی و نقش جاری](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2C39C850-04C0-46FA-B0D5-955BFFDEA4F3)
+    ![منوی مقادیر سیستمی شامل کاربر جاری، تاریخ جاری میلادی و شمسی و نقش جاری](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=342E9373-660C-46F4-B358-225AAFEE86DA)
 
     *مقادیر سیستمی قابل انتخاب برای پارامتر.*
 
@@ -318,7 +318,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 3.  **کنترل:** پارامتر به یک Field دیگر در همان فرم متصل می‌شود.
 
-    ![منوی انتخاب کنترل فرم برای مقداردهی پارامتر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E36F4EAB-7F6C-4CC4-B869-CC3E0314A2B4)
+    ![منوی انتخاب کنترل فرم برای مقداردهی پارامتر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AC03AE1D-9C68-4D66-835B-6ADDB20CC54E)
 
     *اتصال پارامتر منبع داده به یک کنترل دیگر فرم.*
 
@@ -330,11 +330,11 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 6.  **اسکریپت:** برای مقداردهی سفارشی، محیط JavaScript باز می‌شود و می‌توان مقدار پارامتر را با یک اسکریپت ساده تولید کرد؛ برای نمونه ترکیب مقدار دو Field، یک پارامتر فرم و یک مقدار جاری.
 
-    ![پنل پارامتر با روش اسکریپت و دکمه IDE](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=64BE1FC0-400C-4394-A4A1-4682E1374E13)
+    ![پنل پارامتر با روش اسکریپت و دکمه IDE](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A11CEC27-C51E-429E-8ECC-0E78D8133D8A)
 
     *انتخاب روش «اسکریپت» برای مقداردهی سفارشی پارامتر.*
 
-    ![محیط ویرایش اسکریپت جاوااسکریپت برای مقداردهی پارامتر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C5C1E13F-A2A8-48D0-82EF-C6EA05B8A68C)
+    ![محیط ویرایش اسکریپت جاوااسکریپت برای مقداردهی پارامتر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=41A674DA-1E73-4D20-8576-8CBEF0ED68A3)
 
     *محیط JavaScript برای تولید مقدار سفارشی پارامتر.*
 
@@ -344,7 +344,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 مقداردهی پارامتر محدود به یک منبع واحد نیست. می‌توان یک عبارت ترکیبی ساخت؛ برای نمونه ترکیب **مقدار ثابت + Query String + مقدار Fieldهای دیگر** و سایر اجزای قابل انتخاب در سازنده عبارت.
 
-![پنجره ساخت عبارت ترکیبی از کنترل، عملگر و مقدار ثابت](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2C5FC924-AEA6-437D-9BD1-AD089DD26030)
+![پنجره ساخت عبارت ترکیبی از کنترل، عملگر و مقدار ثابت](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B801B732-649B-449D-8D04-EAD60C8B20C7)
 
 *ساخت مقدار ترکیبی با چند جزء برای یک پارامتر.*
 
@@ -352,7 +352,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 گزینه **استفاده به منظور نمایش / ویرایش** اجازه می‌دهد مقداردهی یک پارامتر در حالت نمایش یا ویرایش با حالت درج متفاوت باشد.
 
-![گزینه استفاده به منظور نمایش یا ویرایش و روش‌های مقداردهی مربوط](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BAEC9C1C-C2AC-4B34-A3AF-75723F750780)
+![گزینه استفاده به منظور نمایش یا ویرایش و روش‌های مقداردهی مربوط](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=836E32EF-66D1-4A23-BF52-6C1F25B6FE0A)
 
 *تنظیم مقدار پارامتر مخصوص حالت نمایش یا ویرایش فرم.*
 
@@ -364,7 +364,7 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 اگر فرم در تسک‌های موبایلی GraphBPMS استفاده شود و فرم باید به‌صورت آفلاین Load شود، داده‌های موردنیاز Selective باید در پایگاه داده اپلیکیشن موبایل ذخیره شوند. برای یک منبع پارامتریک، مقداردهی آفلاین باید طوری تنظیم شود که داده‌های لازم برای استفاده آفلاین قابل دریافت و نگهداری باشند.
 
-![پنل مقداردهی آفلاین با انتخاب ستون متناظر، نوع مقداردهی و مقدار آفلاین](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2B4B3FB3-497B-4597-8382-2100F14DBBA4)
+![پنل مقداردهی آفلاین با انتخاب ستون متناظر، نوع مقداردهی و مقدار آفلاین](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7B7200AD-9788-41CE-B034-6DA0CE6B6649)
 
 *تنظیم مقداردهی پارامتر برای استفاده آفلاین.*
 
@@ -380,11 +380,11 @@ Selective می‌تواند داده‌های قابل انتخاب را از د
 
 در بخش **تنظیم شرط اجرا** می‌توان شرطی تعریف کرد که اجرای Provider منبع داده به تحقق آن وابسته باشد.
 
-![دکمه تنظیم شرط اجرا در انتهای تنظیمات فیلد انتخابی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=72E584B6-EBD9-435F-8D21-A426A5BA6E85)
+![دکمه تنظیم شرط اجرا در انتهای تنظیمات فیلد انتخابی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=27F9740F-4E83-425A-8CF3-4F3B351138F1)
 
 *ورود به بخش «تنظیم شرط اجرا».*
 
-![پنجره سازنده شرط با عبارت کنترل عنوان برابر با مقدار ثابت تست](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2E1BF077-0632-4236-97D6-52564E97BC25)
+![پنجره سازنده شرط با عبارت کنترل عنوان برابر با مقدار ثابت تست](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6A69ED4A-F40A-4379-8731-B4102B3AD358)
 
 *تعریف شرط اجرای منبع داده.*
 

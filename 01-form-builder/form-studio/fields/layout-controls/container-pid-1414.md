@@ -3,19 +3,19 @@ id: 1414
 title: "Container - نگهدارنده"
 englishTitle: "Container Layout"
 category: "01-form-builder/form-studio/fields/layout-controls"
-wikiPath: "1414"
-wikiUrl: "https://wiki.graphbpms.ir/1414"
+wikiPath: "Form/1394/1396/1412/1414"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1396/1412/1414"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","فیلدهای فرم","کنترل‌های تعاملی و چیدمان","Container - نگهدارنده"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.491Z"
 ---
 
 # Container - نگهدارنده
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `فیلدهای فرم` ❯ `کنترل‌های تعاملی و چیدمان` ❯ `Container - نگهدارنده`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1414](https://wiki.graphbpms.ir/1414)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1396/1412/1414](https://wiki.graphbpms.ir/Form/1394/1396/1412/1414)
 
 # نگهدارنده — Container
 

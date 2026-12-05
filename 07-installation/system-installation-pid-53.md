@@ -3,25 +3,25 @@ id: 53
 title: "نصب سامانه گراف"
 englishTitle: "Enterprise Installation & Deployment"
 category: "07-installation"
-wikiPath: "53"
-wikiUrl: "https://wiki.graphbpms.ir/53"
+wikiPath: "modules/install"
+wikiUrl: "https://wiki.graphbpms.ir/modules/install"
 breadcrumbs: ["نصب و بروزرسانی سامانه","نصب سامانه گراف"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.572Z"
 ---
 
 # نصب سامانه گراف
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `نصب و بروزرسانی سامانه` ❯ `نصب سامانه گراف`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/53](https://wiki.graphbpms.ir/53)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/modules/install](https://wiki.graphbpms.ir/modules/install)
 
 # نصب سامانه گراف
 
 ابتدا سامانه را دریافت می کنیم و سپس آن را در مسیر مشخص استخراج می کنیم
 
-![install2.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=04C79D87-6501-4A6C-996B-441EDFBF1197.png)
+![install2.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CA04A969-A0F4-4137-8713-DF29549D16B2.png)
 
 *استخراج فایل‌های سامانه در مسیر مشخص*
 
@@ -31,7 +31,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 پایگاه داده خالی را از حالت فشرده خارج می کنیم
 
-![installnulldb.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=81487BF6-137C-401D-A323-6541FBF8A64F.png)
+![installnulldb.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=85F0E27F-FDEB-4AC2-AD64-3E788D62E54A.png)
 
 *خارج کردن پایگاه داده خالی از حالت فشرده*
 
@@ -39,7 +39,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 سپس باید پایگاه داده در Sql Server که می خواهیم سامانه را بر روی آن نصب کنیم Restore کنیم
 
-![restoredb.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=AB3A9211-552F-4CD2-9623-DC8168D42ED6.png)
+![restoredb.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CFB81B03-43D1-43F8-8233-ED1AAFEAF45A.png)
 
 *Restore کردن پایگاه داده در Sql Server*
 
@@ -49,7 +49,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 در Internet Information Service باید تنظیمات مربوط به اضافه کردن سامانه را انجام داد
 
-![internetis1.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DBEA6321-D1AA-4C6D-810A-B9244A240201.png)
+![internetis1.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7799E1C3-EF77-47C5-80F3-749A507E529D.png)
 
 *افزودن سامانه در IIS*
 
@@ -59,7 +59,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 در مرحله بعد باید در فایل `web.config` تنظیمات اتصال به پایگاه داده را انجام داد. برای این کار باید به پوشه سامانه مراجعه کنید و سپس `web.config` را باز کنید
 
-![webconfig1.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=51AAB472-77F3-4664-92F0-4BF3F09B6625.png)
+![webconfig1.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=33212508-5AE4-4C4D-9BBC-F33A8771281E.png)
 
 *باز کردن فایل web.config*
 
@@ -73,7 +73,7 @@ key="SessionMultiple" value="true"
 
 برای اتصال پایگاه داده به بانک اطلاعاتی باید `ConnectionString` مورد نظر در این قسمت درج شود
 
-![webconfigimage.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CD40A8AA-A47B-433D-8D0B-22C124DC9D53.png)
+![webconfigimage.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6A1B5D60-CE90-4A5F-B2F9-30976D3327E8.png)
 
 *درج ConnectionString در web.config*
 
@@ -92,7 +92,7 @@ password : رمز عبور
 
 ---
 
-![sqlscriptdirectoryimage.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9302ABEF-807F-4905-BBEE-E153DADC4226.png)
+![sqlscriptdirectoryimage.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=851E8BB4-C6FE-4750-8B21-BD6A37D7B193.png)
 
 *پوشه SQLScript در سورس کد پروژه*
 
@@ -113,7 +113,7 @@ password : رمز عبور
 >
 > اسکریپت های مربوط به سامانه در سورس کد پروژه و در شاخه `SQLScript` قرار دارد
 
-![script2.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8324B48D-BF62-455A-BBB5-03EEB82D951C.png)
+![script2.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=119095AC-7504-4EB8-8C5D-C3F93B1F14F1.png)
 
 *اجرای اسکریپت‌های SQL در بانک اطلاعاتی*
 
@@ -123,17 +123,17 @@ password : رمز عبور
 
 ابتدا باید بر روی `Edit Permission` کلیک کرد
 
-![permissioniis.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8A2A4581-C949-4F13-8FA1-58DCFB3C50FD.png)
+![permissioniis.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=975CF1F0-F083-4220-A50E-35099E7A4B71.png)
 
 *کلیک بر روی Edit Permission در IIS*
 
 سپس باید در قسمت Security و در `Group or UserNames` مجوز های `Full control` و `Modify` را داد
 
-![permissioniis2.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D88106D6-0530-4937-AF55-A2C9AC665C58.png)
+![permissioniis2.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=129DCEEE-EDD7-4805-827E-3B221D598DF5.png)
 
 *تنظیم دسترسی Full control و Modify*
 
-![permissioniis3.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8A2A4581-C949-4F13-8FA1-58DCFB3C50FD.png)
+![permissioniis3.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=975CF1F0-F083-4220-A50E-35099E7A4B71.png)
 
 *تایید مجوزهای دسترسی*
 
@@ -141,6 +141,6 @@ password : رمز عبور
 
 در قسمت `Manage Website` باید `Browse` را انتخاب کنید تا وارد سامانه شوید
 
-![managewebsiteiis.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CC668C71-8E3D-4B9C-AAA0-26885C55D0D8.png)
+![managewebsiteiis.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C64E33A5-47CA-4AD0-BB44-122F630F8DCE.png)
 
 *انتخاب Browse برای ورود به سامانه*

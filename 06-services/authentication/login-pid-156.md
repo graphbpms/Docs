@@ -3,19 +3,19 @@ id: 156
 title: "Login"
 englishTitle: "Authentication & Session Token API (Login)"
 category: "06-services/authentication"
-wikiPath: "156"
-wikiUrl: "https://wiki.graphbpms.ir/156"
+wikiPath: "modules/services"
+wikiUrl: "https://wiki.graphbpms.ir/modules/services"
 breadcrumbs: ["سرویس های عمومی گراف","Login"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.577Z"
 ---
 
 # Login
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `سرویس های عمومی گراف` ❯ `Login`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/156](https://wiki.graphbpms.ir/156)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/modules/services](https://wiki.graphbpms.ir/modules/services)
 
 # سرویس ورود به سیستم (Login)
 

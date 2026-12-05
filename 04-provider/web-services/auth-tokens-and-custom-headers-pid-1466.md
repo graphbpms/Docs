@@ -3,19 +3,19 @@ id: 1466
 title: "REST Output Fields و Output Field Script"
 englishTitle: "Authentication Headers & Bearer Tokens"
 category: "04-provider/web-services"
-wikiPath: "1466"
-wikiUrl: "https://wiki.graphbpms.ir/1466"
+wikiPath: "1450/1462/1466"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1462/1466"
 breadcrumbs: ["مدیریت منابع داده Provider","اتصال به Web Service","REST Output Fields و Output Field Script"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.334Z"
 ---
 
 # REST Output Fields و Output Field Script
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `اتصال به Web Service` ❯ `REST Output Fields و Output Field Script`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1466](https://wiki.graphbpms.ir/1466)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1462/1466](https://wiki.graphbpms.ir/1450/1462/1466)
 
 # REST Output Fields و Output Field Script
 
@@ -39,19 +39,19 @@ updatedAt: "2026-11-22T14:11:08"
 -   **نام فیلد**: مانند `IsOk` یا `A_ResponseHeader`
 -   **منبع مقدار**: از `body` یا `header`
 
-![نمونه خروجی با Response Content Type برابر text/plain. در این حالت خروجی ساختاریافته‌ای از نوع JSON تعریف نشده و معمولاً پاسخ متنی خام مبنا قرار می‌گیرد.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=970F7028-CA7C-4008-8E82-3B24B4B4888B)
+![نمونه خروجی با Response Content Type برابر text/plain. در این حالت خروجی ساختاریافته‌ای از نوع JSON تعریف نشده و معمولاً پاسخ متنی خام مبنا قرار می‌گیرد.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4D4676B2-EA99-439E-9347-F9DB1E4B3185)
 
-![نمونه دیگری از گام «لیست فیلدهای خروجی سرویس» که نوع محتوای پاسخ در آن File تنظیم شده است. این تصویر برای تکمیل مستندات تصویری این مرحله افزوده شده است.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=542073F2-969A-4B54-A450-FA093B11232A)
+![نمونه دیگری از گام «لیست فیلدهای خروجی سرویس» که نوع محتوای پاسخ در آن File تنظیم شده است. این تصویر برای تکمیل مستندات تصویری این مرحله افزوده شده است.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8DD87D90-69B5-43D6-B7D5-B86E6013651C)
 
-![نمونه تعریف فیلدهای خروجی برای پاسخ application/json. در این مثال فیلد IsOk از body و فیلد A_ResponseHeader از header استخراج می‌شود و گزینه «محتوی بدنه خروجی آرایه است؟» نیز قابل تنظیم است.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2525E957-97DA-4054-9762-6D7422440E7A)
+![نمونه تعریف فیلدهای خروجی برای پاسخ application/json. در این مثال فیلد IsOk از body و فیلد A_ResponseHeader از header استخراج می‌شود و گزینه «محتوی بدنه خروجی آرایه است؟» نیز قابل تنظیم است.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F34ED973-C8F5-4BB8-828E-1AE3A77F5E70)
 
 *نمونه تعریف فیلدهای خروجی برای پاسخ application/json. در این مثال فیلد IsOk از body و فیلد A\_ResponseHeader از header استخراج می‌شود و گزینه «محتوی بدنه خروجی آرایه است؟» نیز قابل تنظیم است.*
 
-![منوی انتخاب محل خواندن فیلد خروجی. در پاسخ JSON می‌توان فیلد خروجی را از body یا header دریافت کرد.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2130917F-6EC2-49AE-A646-C1DA8AB8EE8C)
+![منوی انتخاب محل خواندن فیلد خروجی. در پاسخ JSON می‌توان فیلد خروجی را از body یا header دریافت کرد.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4D712E2F-35CC-4B93-B19D-466AA9184FCC)
 
-![نمونه ساخت Output Field محاسباتی در REST. با فعال‌سازی Script و استفاده از دکمه IDE می‌توان فیلدی سفارشی مثل IsNotOk را بر اساس سایر خروجی‌ها تعریف کرد.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=05AF0C60-D4D4-4228-B11C-8B3A97A97E3B)
+![نمونه ساخت Output Field محاسباتی در REST. با فعال‌سازی Script و استفاده از دکمه IDE می‌توان فیلدی سفارشی مثل IsNotOk را بر اساس سایر خروجی‌ها تعریف کرد.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CABE95AB-8F21-4433-92B8-F03F766AEE1F)
 
-![محیط Script IDE برای Output Field Script. در نمونه حاضر مقدار فیلد IsNotOk از روی args.IsOk محاسبه شده و در متغیر result قرار می‌گیرد.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=022CFA41-DE72-41E1-BE57-B9B6B5B9159A)
+![محیط Script IDE برای Output Field Script. در نمونه حاضر مقدار فیلد IsNotOk از روی args.IsOk محاسبه شده و در متغیر result قرار می‌گیرد.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CFEB6CB3-06E0-4CC9-8ED0-FB4936DB8C4F)
 
 ## 14.8. Output Field Script در REST
 

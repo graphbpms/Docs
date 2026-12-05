@@ -3,19 +3,19 @@ id: 1455
 title: "اتصال بانک اطلاعاتی و پیش‌نیازها"
 englishTitle: "Database Connection Prerequisites"
 category: "04-provider/core-concepts"
-wikiPath: "1455"
-wikiUrl: "https://wiki.graphbpms.ir/1455"
+wikiPath: "1450/1451/1455"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1451/1455"
 breadcrumbs: ["مدیریت منابع داده Provider","آشنایی و شروع کار","اتصال بانک اطلاعاتی و پیش‌نیازها"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.339Z"
 ---
 
 # اتصال بانک اطلاعاتی و پیش‌نیازها
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `آشنایی و شروع کار` ❯ `اتصال بانک اطلاعاتی و پیش‌نیازها`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1455](https://wiki.graphbpms.ir/1455)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1451/1455](https://wiki.graphbpms.ir/1450/1451/1455)
 
 # اتصال بانک اطلاعاتی و پیش‌نیازها
 
@@ -27,17 +27,17 @@ updatedAt: "2026-11-22T14:11:08"
 
 تصاویر مدیریت اتصال بانک‌های اطلاعاتی
 
-![فرم ایجاد/ویرایش اتصال بانک اطلاعاتی؛ آدرس سرور، Database، Port، Credential، نوع بانک، Active/Read-Only و تست ارتباط.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0175AEE6-56E1-4D73-866D-D7CD6088FB10)
+![فرم ایجاد/ویرایش اتصال بانک اطلاعاتی؛ آدرس سرور، Database، Port، Credential، نوع بانک، Active/Read-Only و تست ارتباط.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=ADDBD1C9-93AE-4764-9C46-7023F01B0F4A)
 
-![مسیر دسترسی در منوی GraphBPMS؛ مدیریت بانک‌های اطلاعاتی، WSDL Parser و مدیریت منابع داده.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7A0C511F-F61A-4BB0-B32F-54E3B511BF30)
+![مسیر دسترسی در منوی GraphBPMS؛ مدیریت بانک‌های اطلاعاتی، WSDL Parser و مدیریت منابع داده.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8EAABF4D-1415-4E04-BDCD-FA655A5E97FA)
 
-![فهرست نوع Databaseهای قابل انتخاب: SqlServer، MySql، OracleSql و PostGreSql.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DF12BCED-EF79-4C99-B9BF-6F19B424C8EC)
+![فهرست نوع Databaseهای قابل انتخاب: SqlServer، MySql، OracleSql و PostGreSql.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=355E0B6F-A177-450D-8D10-A5FA61347A81)
 
-![فهرست Connectionهای Database تعریف‌شده در سامانه.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=702C3028-9BF2-4473-A669-3467E9104859)
+![فهرست Connectionهای Database تعریف‌شده در سامانه.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D801B02E-C33B-4903-AF3C-76C2F190429F)
 
-![نمای انتخاب نوع Database در Connection Manager.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DF12BCED-EF79-4C99-B9BF-6F19B424C8EC)
+![نمای انتخاب نوع Database در Connection Manager.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=355E0B6F-A177-450D-8D10-A5FA61347A81)
 
-![فرم ایجاد Connection بانک اطلاعاتی در محیط جاری.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0175AEE6-56E1-4D73-866D-D7CD6088FB10)
+![فرم ایجاد Connection بانک اطلاعاتی در محیط جاری.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=ADDBD1C9-93AE-4764-9C46-7023F01B0F4A)
 
 «مدیریت اتصال بانک‌های اطلاعاتی» پیش‌نیاز Providerهای مبتنی بر Database است. اتصال یک‌بار در این ماژول تعریف می‌شود و سپس هنگام ساخت Provider، Report یا سایر بخش‌هایی که به Database Connection نیاز دارند از همان اتصال انتخاب می‌شود.
 

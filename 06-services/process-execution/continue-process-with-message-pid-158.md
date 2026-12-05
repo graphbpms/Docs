@@ -3,19 +3,19 @@ id: 158
 title: "ContinueProcessWithMessage"
 englishTitle: "Message Intermediate Event API"
 category: "06-services/process-execution"
-wikiPath: "158"
-wikiUrl: "https://wiki.graphbpms.ir/158"
+wikiPath: "modules/services"
+wikiUrl: "https://wiki.graphbpms.ir/modules/services"
 breadcrumbs: ["سرویس های عمومی گراف","ContinueProcessWithMessage"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.593Z"
 ---
 
 # ContinueProcessWithMessage
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `سرویس های عمومی گراف` ❯ `ContinueProcessWithMessage`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/158](https://wiki.graphbpms.ir/158)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/modules/services](https://wiki.graphbpms.ir/modules/services)
 
 # سرویس ادامه فرایند با Message (ContinueProcessWithMessage)
 

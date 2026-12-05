@@ -3,19 +3,19 @@ id: 1002590
 title: "محدودیت نرخ درخواست (Rate Limit) در تنظیمات سیستم"
 englishTitle: "محدودیت نرخ درخواست (Rate Limit) در تنظیمات سیستم"
 category: "05-system/system-configuration"
-wikiPath: "rate-limit"
-wikiUrl: "https://wiki.graphbpms.ir/rate-limit"
+wikiPath: "SystemSetting/SystemConfiguration/rate-limit"
+wikiUrl: "https://wiki.graphbpms.ir/SystemSetting/SystemConfiguration/rate-limit"
 breadcrumbs: ["مدیریت سیستم","تنظیمات سیستم","محدودیت نرخ درخواست (Rate Limit) در تنظیمات سیستم"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:43.860Z"
 ---
 
 # محدودیت نرخ درخواست (Rate Limit) در تنظیمات سیستم
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت سیستم` ❯ `تنظیمات سیستم` ❯ `محدودیت نرخ درخواست (Rate Limit) در تنظیمات سیستم`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/rate-limit](https://wiki.graphbpms.ir/rate-limit)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/SystemSetting/SystemConfiguration/rate-limit](https://wiki.graphbpms.ir/SystemSetting/SystemConfiguration/rate-limit)
 
 # محدودیت نرخ درخواست (Rate Limit) در تنظیمات سیستم
 

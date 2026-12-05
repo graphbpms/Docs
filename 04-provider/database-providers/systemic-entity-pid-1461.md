@@ -3,19 +3,19 @@ id: 1461
 title: "Systemic Entity"
 englishTitle: "Systemic Entities Integration"
 category: "04-provider/database-providers"
-wikiPath: "1461"
-wikiUrl: "https://wiki.graphbpms.ir/1461"
+wikiPath: "1450/1456/1461"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1456/1461"
 breadcrumbs: ["مدیریت منابع داده Provider","Providerهای بانک اطلاعاتی","Systemic Entity"]
 priority: 5
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.441Z"
 ---
 
 # Systemic Entity
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `Providerهای بانک اطلاعاتی` ❯ `Systemic Entity`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1461](https://wiki.graphbpms.ir/1461)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1456/1461](https://wiki.graphbpms.ir/1450/1456/1461)
 
 # Systemic Entity
 
@@ -98,16 +98,16 @@ Wizard علاوه بر انتخاب فیلدها، تب «تنظیم شرط» ن
 
 ## 12.9. تصاویر کامل مسیر Systemic Entity
 
-![گام اطلاعات پایه Provider از نوع موجودیت سیستم؛ عنوان Provider در همین مرحله تعریف می‌شود.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EBD79F06-C229-4B75-86EC-2A0EA08FCD67)
+![گام اطلاعات پایه Provider از نوع موجودیت سیستم؛ عنوان Provider در همین مرحله تعریف می‌شود.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7720DE51-A4FB-4716-9E00-BDD20C704099)
 
-![گام انتخاب موجودیت؛ جدول، نوع موجودیت و نام موجودیت نمایش داده می‌شود. فرم‌ها و SubFormهای قابل انتخاب از این لیست انتخاب می‌شوند.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8FFEB73D-853C-44CF-B061-BE59CD8D33F7)
+![گام انتخاب موجودیت؛ جدول، نوع موجودیت و نام موجودیت نمایش داده می‌شود. فرم‌ها و SubFormهای قابل انتخاب از این لیست انتخاب می‌شوند.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2C6DCB34-4574-453B-BAF5-263B8C9B2D49)
 
-![گام انتخاب فیلدها؛ فیلدهای موجودیت انتخاب‌شده، نوع فیلد، عنوان و نام فیزیکی فیلد نمایش داده می‌شوند و می‌توان تعیین کرد کدام فیلدها وارد Provider شوند.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7049A018-B270-4195-BEDA-EBFB35279981)
+![گام انتخاب فیلدها؛ فیلدهای موجودیت انتخاب‌شده، نوع فیلد، عنوان و نام فیزیکی فیلد نمایش داده می‌شوند و می‌توان تعیین کرد کدام فیلدها وارد Provider شوند.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4D2629BB-560F-48FE-89EE-F050501AC4C7)
 
-![تنظیمات هر ستون؛ از آیکون تنظیمات کنار فیلد می‌توان نام ستون خروجی را تغییر داد و Alias مناسب برای خروجی Provider تعیین کرد.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=035ECAD9-E434-48CE-AE4E-24030EFE7142)
+![تنظیمات هر ستون؛ از آیکون تنظیمات کنار فیلد می‌توان نام ستون خروجی را تغییر داد و Alias مناسب برای خروجی Provider تعیین کرد.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=32970A04-B349-4EA8-A981-7F54657C1349)
 
-![گام تست Query؛ خروجی تولیدشده قبل از ذخیره قابل تست است و Aliasهای تعریف‌شده در عنوان ستون‌های نتیجه دیده می‌شوند.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0D82B471-90DE-4A46-8FB7-5D097C761131)
+![گام تست Query؛ خروجی تولیدشده قبل از ذخیره قابل تست است و Aliasهای تعریف‌شده در عنوان ستون‌های نتیجه دیده می‌شوند.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B64E8B1D-6727-4292-8543-F4C5FA94AE48)
 
-![صفحه جزئیات نهایی Provider موجودیت سیستم؛ Query تولیدشده، عنوان، نوع منبع و سایر اطلاعات نهایی قبل از ذخیره نمایش داده می‌شوند.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D40DAE6A-D311-4AB8-A1EA-38FDDEE0D107)
+![صفحه جزئیات نهایی Provider موجودیت سیستم؛ Query تولیدشده، عنوان، نوع منبع و سایر اطلاعات نهایی قبل از ذخیره نمایش داده می‌شوند.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4984E2AB-1B24-4B8B-9120-3035000E6131)
 
 **جمع‌بندی:** Systemic Entity برای زمانی مناسب است که منبع داده باید از Form/SubFormهای داخلی GraphBPMS ساخته شود و تیم پیاده‌سازی می‌خواهد انتخاب موجودیت، انتخاب ستون‌ها، Alias، شرط و Test Query را از Wizard انجام دهد. لیست Form/SubFormها نیز از ابتدا با دسترسی کاربر جاری محدود می‌شود.

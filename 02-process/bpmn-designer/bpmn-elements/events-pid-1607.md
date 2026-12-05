@@ -3,19 +3,19 @@ id: 1607
 title: "Eventها"
 englishTitle: "BPMN Events"
 category: "02-process/bpmn-designer/bpmn-elements"
-wikiPath: "1607"
-wikiUrl: "https://wiki.graphbpms.ir/1607"
+wikiPath: "Process/1601/1603/1607"
+wikiUrl: "https://wiki.graphbpms.ir/Process/1601/1603/1607"
 breadcrumbs: ["مدیریت و مدل‌سازی فرآیندها","طراحی و مدل‌سازی فرآیند","اجزای مدل BPMN","Eventها"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.383Z"
 ---
 
 # Eventها
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت و مدل‌سازی فرآیندها` ❯ `طراحی و مدل‌سازی فرآیند` ❯ `اجزای مدل BPMN` ❯ `Eventها`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1607](https://wiki.graphbpms.ir/1607)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Process/1601/1603/1607](https://wiki.graphbpms.ir/Process/1601/1603/1607)
 
 # استودیو — Eventها
 
@@ -43,7 +43,7 @@ Event نقطه شروع، انتظار، واکنش به یک رخداد یا پ
 
 ## Start Event؛ شروع توسط کاربر
 
-![نماد Start Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3C08B844-5113-41C9-ABE0-E767DC8B047F)
+![نماد Start Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1BE35BFA-B89B-45DB-8133-93F2E2534BA7)
 
 *Start Event*
 
@@ -64,7 +64,7 @@ Event نقطه شروع، انتظار، واکنش به یک رخداد یا پ
 
 ویرایشگر توضیحات ابزارهای اندازه و خانواده قلم، قالب متن، ضخیم، مورب، زیرخط، تراز، فهرست و درج محتوا دارد. در فیلد عنوان، علامت × برای پاک‌کردن مقدار در دسترس است.
 
-![پنل Start Event برای تعیین عنوان و توضیحات آغاز عادی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C115C20C-6615-43E8-BAA9-2C417A29A21A)
+![پنل Start Event برای تعیین عنوان و توضیحات آغاز عادی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A1C5EA6B-6C52-4D8F-841C-27C337652F7E)
 
 Start Event عادی ورودی شروع دستی Process از مسیر «کارتابل فرآیند ← فرآیندهای قابل شروع» است. دسترسی آغاز از Lane حاوی آن تعیین می‌شود؛ بنابراین نخست Lane شروع را تنظیم کنید و سپس مسیر خروجی Start را به گام بعد وصل کنید. عنوانی مانند «شروع درخواست» به کاربر کمک می‌کند ورودی درست مدل را تشخیص دهد.
 
@@ -82,7 +82,7 @@ Timer Start، Timer Boundary و Timer میانی به اجرای فعال زما
 4.  پیکربندی حساب اجرای تایمر و فعال‌سازی موتور را تکمیل کنید.
 5.  پس از تغییر تنظیمات، Application Pool را Recycle و وب‌سایت را Restart کنید تا تنظیمات جدید در برنامه بارگذاری شوند.
 
-![تنظیم Start Mode در Advanced Settings مربوط به Application Pool](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=85D009A1-2A42-4E25-9B8A-12F9D150B29B)
+![تنظیم Start Mode در Advanced Settings مربوط به Application Pool](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=75BD701B-6E92-4523-B6CC-681659B72DA9)
 
 _مقدار_ _AlwaysRunning_ _را برای Application Pool وب‌سایت GraphBPMS انتخاب کنید._
 
@@ -112,7 +112,7 @@ _مقدار_ _AlwaysRunning_ _را برای Application Pool وب‌سایت Gra
 
 ## Timer Start؛ آغاز طبق برنامه زمانی
 
-![نماد Timer Start Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1B7BE9CD-DD74-4D54-852E-01DAA12A1D7F)
+![نماد Timer Start Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AE755340-A58E-4DB0-8B65-D8B24FAA7361)
 
 *Timer Start Event*
 
@@ -130,7 +130,7 @@ Timer Start برای کاری مناسب است که باید بدون شروع 
 
 در یک فرآیند یک Timer Start تعریف کنید. همین فرآیند می‌تواند علاوه بر مسیر زمانی، Start عادی و مسیر شروع دستی نیز داشته باشد. برای نمونه، در یک Lane مسیر دستی ثبت درخواست قرار می‌گیرد و در Lane دیگر مسیر زمانی بررسی دوره‌ای درخواست‌ها اجرا می‌شود.
 
-![مسیر مستقل Timer Start به سرویس و پایان در همان فرآیند](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=50696667-F113-4AD8-9E6A-54048230CBB3)
+![مسیر مستقل Timer Start به سرویس و پایان در همان فرآیند](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B3484DF7-8A0C-4862-A55B-B95A42C10969)
 
 *شروع زمانی، سرویس دوره‌ای و پایان، یک مسیر مستقل از مسیر ثبت دستی تشکیل می‌دهند.*
 
@@ -140,7 +140,7 @@ Timer Start برای کاری مناسب است که باید بدون شروع 
 
 در پنجره زمان‌بندی، تقویم میلادی یا شمسی را متناسب با تقویم کاری انتخاب کنید. سپس بخش‌های دقیقه، ساعت، روز، ماه و سال را تنظیم کنید. انتخاب تقویم باید پیش از نهایی‌کردن مقادیر روز و ماه روشن باشد.
 
-![تنظیم زمان اجرای فرآیند با تقویم و بخش‌های برنامه زمانی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CBB17435-5DA2-469E-B681-543CBB096624)
+![تنظیم زمان اجرای فرآیند با تقویم و بخش‌های برنامه زمانی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BABB56EF-33A6-4D6B-AF91-99602DC9C742)
 
 *برنامه زمانی را از بخش‌های پنجره بسازید و نتیجه را همراه نوع تقویم بررسی کنید.*
 
@@ -163,7 +163,7 @@ Timer Start برای کاری مناسب است که باید بدون شروع 
 
 Timer Start یک اجرای جدید Process را مطابق برنامه زمانی آغاز می‌کند. پس از انتخاب نماد، دکمه «تنظیمات اجرای تایمر» پنجره «تنظیمات Cron» را باز می‌کند. عنوان و توضیحات Event را جدا از برنامه زمان‌بندی تنظیم کنید.
 
-![دسترسی به زمان‌بندی Timer Start از دکمه تنظیمات اجرای تایمر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C6BBADEA-2C6B-423C-8C18-5F6818DD5E45)
+![دسترسی به زمان‌بندی Timer Start از دکمه تنظیمات اجرای تایمر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6A51A143-55DA-4BAF-BEF7-7681EA12C674)
 
 در ابتدای Wizard نوع تقویم را بین «میلادی» و «شمسی» تعیین کنید. سپس با سایدبار بین بخش‌های دقیقه، ساعت، روز، ماه و سال جابه‌جا شوید. هر بخش Checkbox فعال‌سازی خود را دارد. ردیف پایین پنجره اجزای عبارت حاصل را در ستون‌های دقیقه، ساعت، روز ماه، ماه، روز هفته و سال نشان می‌دهد. پس از تکمیل همه بخش‌ها، «تأیید» تنظیمات را اعمال می‌کند؛ «لغو» و × برای خروج در دسترس‌اند.
 
@@ -174,9 +174,9 @@ Timer Start یک اجرای جدید Process را مطابق برنامه زما
 | دقیقه | هر دقیقه؛ از دقیقه انتخابی به صورت افزایشی؛ انتخاب دقایق موردنظر؛ بازه دقایق |
 | ساعت | هر ساعت؛ از ساعت انتخابی به صورت افزایشی؛ انتخاب ساعت/های موردنظر؛ بازه ساعت/ها |
 
-![انتخاب الگوی دقیقه در Wizard تنظیمات Cron](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=97BFFDBE-21FF-43C0-996D-20080219D6B3)
+![انتخاب الگوی دقیقه در Wizard تنظیمات Cron](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=738D22C2-ABAA-4802-92EA-B36D9D9111C5)
 
-![انتخاب الگوی ساعت در زمان‌بندی Cron](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CBD8D1EC-8043-456F-89BC-1C14C5489F3C)
+![انتخاب الگوی ساعت در زمان‌بندی Cron](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=43E72CB0-FE1B-42BE-8F52-9F19F8C690FA)
 
 #### روزهای هفته و ماه
 
@@ -190,7 +190,7 @@ Timer Start یک اجرای جدید Process را مطابق برنامه زما
 | انتهای ماه | آخرین روز ماه؛ آخرین روز هفته در ماه؛ آخرین روز انتخابی هفته در ماه؛ تعداد روز مانده به پایان ماه |
 | بازه | بازه روزهای هفته؛ بازه روزهای ماه |
 
-![تمام الگوهای روز در Wizard زمان‌بندی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B070A5F8-911B-479E-89CA-EB09975C57E5)
+![تمام الگوهای روز در Wizard زمان‌بندی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=614770C7-83CD-4EF9-9D42-2A47ED471B72)
 
 #### ماه و سال
 
@@ -199,13 +199,13 @@ Timer Start یک اجرای جدید Process را مطابق برنامه زما
 | ماه | هر ماه؛ از ماه انتخابی به صورت افزایشی؛ انتخاب ماه/های موردنظر؛ بازه ماه/ها |
 | سال | هر سال؛ از سال انتخابی به صورت افزایشی؛ انتخاب سال/های موردنظر؛ بازه سال/ها |
 
-![انتخاب ماه‌های برنامه زمان‌بندی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0B76B72E-F5C8-47CB-9254-5314465BD60A)
+![انتخاب ماه‌های برنامه زمان‌بندی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3EA15180-2CE9-4C64-86DB-A084601F7AFB)
 
-![انتخاب سال‌های برنامه زمان‌بندی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1B6B6A0B-BDCD-4622-8C98-9B5C1BC1686E)
+![انتخاب سال‌های برنامه زمان‌بندی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5F8563BD-F64E-47A2-9F68-C5BFE3B47503)
 
 برای محدودکردن برنامه به سال مشخص، بخش سال را نیز تکمیل کنید. انتخاب روز و ماه به تنهایی به معنی محدودیت سال نیست. در نمونه زیر مقدار سال 2026 است؛ مقادیر این نمونه را به برنامه کسب‌وکار خود تعمیم ندهید و موعد اجرای حاصل را با تقویم منتخب بررسی کنید.
 
-![پیش‌نمایش نمونه زمان‌بندی محدود به یک سال مشخص](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=ECEF55E4-F7AE-4CDA-B369-7FA721145E9C)
+![پیش‌نمایش نمونه زمان‌بندی محدود به یک سال مشخص](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6ADACF88-788E-43C8-8F73-C115A2D648CF)
 
 در نمونهٔ جدول برنامه، دقیقه‌ها `1-5` و ساعت `0` انتخاب شده‌اند؛ یعنی محدودیت دقیقه و ساعت جداگانه تنظیم می‌شود. مقدار روز ماه در تصویر `L-30`، ماه `*`، روز هفته `?` و سال `2026` است. تعبیر دقیق `L-30` در تقویم و موتور همین سامانه نیازمند تأیید فنی است؛ آن را بدون بررسی به «روز سی‌ام» یا «روز سی‌ویکم» تبدیل نکنید.
 
@@ -219,7 +219,7 @@ Timer Start یک اجرای جدید Process را مطابق برنامه زما
 
 اگر علاوه بر شروع تایمری به شروع دستی نیاز دارید، Start عادی را در Lane جداگانه با دسترسی کاربران یا نقش‌های کاری قرار دهید. وجود هر دو Start در یک Lane باعث می‌شود دسترسی کل Lane از Timer Start تأثیر بگیرد. سپس Sequence Flow هر ورودی را به گام مقصد متصل کنید. ورود با حساب مجری فرآیند برای دورزدن این تفکیک، الگوی شروع دستی کاربران نیست.
 
-![انتساب خودکار Lane شروع تایمری به کاربر مجری فرآیند](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=72FC7FAB-AA8C-4E33-92D9-A2F5A49CC072)
+![انتساب خودکار Lane شروع تایمری به کاربر مجری فرآیند](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FC7B829F-68B9-40C5-9FF7-78D97D54D174)
 
 اگر بعد از اجرای خودکار به اقدام یک کاربر کاری نیاز است، User Task مقصد باید در Lane با دسترسی مناسب همان کاربر یا نقش قرار گیرد. هویت اجرای زمان‌بند الزاماً هویت درخواست‌کننده نیست؛ در قواعدی که به کاربر جاری، نقش جاری یا مافوق آن‌ها وابسته‌اند، گیرنده بعد از تایمر را با هویت کسب‌وکار محاسبه کنید.
 
@@ -258,7 +258,7 @@ Timer میانی مسیر را پیش از ایجاد گام بعد نگه می�
 
 ## Intermediate Timer Catch؛ انتظار میان گام‌ها
 
-![نماد Intermediate Timer Catch Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A0D054FF-A33D-41D6-BE7C-7B62CE66E9CB)
+![نماد Intermediate Timer Catch Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=74DE1632-E198-4A56-938B-4E1A7D413D4C)
 
 *Intermediate Timer Catch Event*
 
@@ -275,7 +275,7 @@ Timer Intermediate Catch Event مسیر جاری را تا زمان تعیین�
 5.  فرآیند را ذخیره کنید و اجرا را تا رسیدن به تایمر ادامه دهید.
 6.  پیش از موعد، نبودن کار بعدی در کارتابل را بررسی کنید؛ پس از موعد، ایجاد همان کار را ببینید.
 
-![Timer میانی در مسیر میان تصمیم تأیید و کار بعدی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FC0EDEC2-F041-493C-A470-DE1A9EDF9013)
+![Timer میانی در مسیر میان تصمیم تأیید و کار بعدی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=41B7DBB3-A270-45E4-8CF4-60E47731E416)
 
 *ساعت در مسیر اصلی قرار دارد؛ شروع کار بعدی به پایان این انتظار وابسته است.*
 
@@ -283,7 +283,7 @@ Timer Intermediate Catch Event مسیر جاری را تا زمان تعیین�
 
 Intermediate Timer با رسیدن جریان به آن، زمان تعیین‌شده منتظر می‌ماند و سپس مسیر عادی را ادامه می‌دهد. زمان می‌تواند مقدار دستی یا دادهٔ Variable باشد؛ برای Variable، روش ساده یا پیشرفته و مسیر عضو مناسب را انتخاب کنید.
 
-![توقف یک‌دقیقه‌ای با مقدار دستی در Timer میانی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0DBA843F-D002-4639-AFBA-7FE3867F7CDE)
+![توقف یک‌دقیقه‌ای با مقدار دستی در Timer میانی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F4C016E2-658B-4272-A3D6-811774B3EE1C)
 
 ### حفظ هویت کاری هنگام ادامه از تایمر
 
@@ -306,7 +306,7 @@ Intermediate Timer با رسیدن جریان به آن، زمان تعیین‌
 
 ## Timer Boundary؛ مهلت انجام فعالیت
 
-![نماد Timer Boundary Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=41067AE5-8574-4F65-B706-56331D0CD909)
+![نماد Timer Boundary Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1A1E7710-4053-4859-95C2-2DED589BD942)
 
 *Timer Boundary Event*
 
@@ -321,7 +321,7 @@ Timer Boundary را وقتی به‌کار ببرید که کار به کارب�
 5.  Timer Boundary را انتخاب و روش تعیین زمان را تنظیم کنید.
 6.  فرم و گیرنده کار مقصد مسیر مرزی را تکمیل و فرآیند را ذخیره کنید.
 
-![Timer Boundary متصل به کار مدیر و مسیر ارجاع به جانشین](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=AC5C34E4-0017-4474-8FE2-94EBD2A6033B)
+![Timer Boundary متصل به کار مدیر و مسیر ارجاع به جانشین](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1A294C18-74B3-41FE-879A-6539F26CD6B9)
 
 *رویداد روی مرز کار قرار دارد و خروجی خودش را به ادامه پس از پایان مهلت می‌فرستد.*
 
@@ -329,13 +329,13 @@ Timer Boundary را وقتی به‌کار ببرید که کار به کارب�
 
 در تنظیمات TimerEventDefinition، «انتخاب نوع مقدار» دو گزینهٔ «انتخاب از متغیر» و «مقدار دستی» دارد. این انتخاب را پیش از تعیین مقدار انجام دهید. تنظیمات رویدادِ متصل به یک وظیفه با تقویم Cron رویداد شروع یکسان نیست.
 
-![انتخاب منبع مقدار تایمر مرزی: انتخاب از متغیر یا مقدار دستی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=390F7B52-256D-4842-B67F-7B0779408A8B)
+![انتخاب منبع مقدار تایمر مرزی: انتخاب از متغیر یا مقدار دستی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=585D5566-D800-4450-89CE-AE84465F1DDE)
 
 ### تعیین مهلت با مقدار دستی
 
 برای فاصله ثابت از زمان رسیدن فرآیند به کار، روش ورود دستی را انتخاب و **میزان توقف** را تکمیل کنید. مدت با اجزای ماه، روز، ساعت و دقیقه مشخص می‌شود. در مثال مهلت یک دقیقه، اجزای دیگر صفر و دقیقه برابر یک است.
 
-![انتخاب روش ورود دستی و میزان توقف تایمر مرزی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F58C92AC-9BA2-447A-A68C-93BDB1D6E3A5)
+![انتخاب روش ورود دستی و میزان توقف تایمر مرزی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=83B694CE-4D92-41D7-9664-62339390605F)
 
 *مدت را در قالب ماه، روز، ساعت و دقیقه وارد کنید؛ در این نمونه، فقط دقیقه برابر یک است. مدت را در قالب خود کنترل وارد کنید؛ مقدار کاملاً صفر برای تعیین مهلت معتبر نیست.*
 
@@ -353,7 +353,7 @@ Timer Boundary را وقتی به‌کار ببرید که کار به کارب�
 
 > **نکته — نوع مقدار موعد:** متغیر حاوی عدد `1` به معنای «یک دقیقه بعد» نیست. همچنین نمایش شمسی یک تاریخ در فرم را بدون تبدیل مناسب به‌عنوان مقدار موعد ندهید. روش دستی، مدت نسبی می‌گیرد؛ روش متغیر، زمان وقوع را مشخص می‌کند.
 
-![مهلت User Task با Timer مرزی و مقداردهی از Variable](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1087E566-D14A-4DF9-B5B1-8F59594A4A3D)
+![مهلت User Task با Timer مرزی و مقداردهی از Variable](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=21743BEB-016B-426D-8544-84E2D955E773)
 
 ### نتیجه اقدام کاربر و پایان مهلت
 
@@ -371,7 +371,7 @@ Timer Boundary روی User Task برای مهلت همان انتظار است. 
 
 ## Message Start؛ آغاز با فراخوانی بیرونی
 
-![نماد Message Start Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=08E79FD4-85BB-413E-B9A9-C89C5C82B418)
+![نماد Message Start Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F1BF9911-0191-4649-B056-FDD9E9F4FEBF)
 
 *Message Start Event*
 
@@ -398,7 +398,7 @@ Message Start نقطه ورودی فرآیندی است که باید با فر�
 
 Message Start نقطه آغاز یک نمونه جدید با فراخوانی بیرونی است؛ Message Boundary به User Task موجود متصل می‌شود و راه دیگری برای تکمیل انتظار جاری فراهم می‌کند. در تنظیم Message Start، پنل عمومی شناسه، عنوان، توضیحات و رفتارها نمایش داده می‌شود؛ داده آغاز از فراخواننده و Variableهای ورودی تأمین می‌شود.
 
-![Message Start با نماد پاکت و پنل تنظیمات عمومی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0F98A067-CE00-4340-98D7-26E264A94A88)
+![Message Start با نماد پاکت و پنل تنظیمات عمومی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7C7DBC61-94A1-48C9-87A4-C5BB0DC775C7)
 
 ### شروع از دکمه فرم
 
@@ -412,7 +412,7 @@ Message Start نقطه آغاز یک نمونه جدید با فراخوانی �
 6.  نحوه شروع، **به صورت سرویس** یا **به صورت معمولی**، را انتخاب کنید.
 7.  فرم را ذخیره و با کاربر مجاز اجرا کنید.
 
-![انتخاب فرآیند مقصد، ساخت عنوان و نحوه شروع در دکمه فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=24FFEDC1-F72C-4262-819F-4DF06FDA52BA)
+![انتخاب فرآیند مقصد، ساخت عنوان و نحوه شروع در دکمه فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=53D668B7-6018-41AD-BAC2-D9DD89710923)
 
 *عنوان نمونه می‌تواند از متن ثابت و مقادیر سیستمی مانند UserId و CurrentDate تشکیل شود. نحوه شروع، رفتار نمایش پس از فراخوانی را مشخص می‌کند.*
 
@@ -422,7 +422,7 @@ Message Start نقطه آغاز یک نمونه جدید با فراخوانی �
 
 در تنظیمات اختصاصی دکمه Form مبدأ، «نوع عملیات» را «شروع فرآیند» قرار دهید و Process مقصد را انتخاب کنید. برای عنوان نمونه، قطعات موردنظر را از مقدار ثابت، مقدار سیستمی، کنترل، کوئری استرینگ یا پارامتر فرم اضافه کنید. علامت + قطعه را به «نتیجه نهایی» اضافه می‌کند و × روی هر قطعه آن را حذف می‌کند.
 
-![پیکربندی دکمه Form برای شروع یک Process دیگر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E2160B19-97B2-43E0-91D6-23C634504581)
+![پیکربندی دکمه Form برای شروع یک Process دیگر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8707DECC-DD99-4188-98BE-A2C80676C3AD)
 
 در «نحوه شروع فرآیند»، حالت «به صورت سرویس» برای اجرای فراخوانی بدون بازشدن خودکار Form کار بعدی در همان محل و حالت «به صورت معمولی» برای نمایش ادامه Process است. در حالت معمولی، Target محل بازشدن را تعیین می‌کند؛ نمونه «بازکردن روی صفحه فعلی» است. «افزودن پارامتر» برای مقداردهی ورودی‌های Process مقصد به‌کار می‌رود. عنوان نمونه، ورودی منطق Process را جایگزین نمی‌کند.
 
@@ -485,7 +485,7 @@ Message Start نقطه آغاز یک نمونه جدید با فراخوانی �
 
 ## Message Boundary؛ ادامهٔ انتظار جاری
 
-![نماد Message Boundary Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=41DF7FCB-8F59-4B03-A325-4EA1B40A0B0D)
+![نماد Message Boundary Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0DD78638-F79E-47A5-A9A0-82A7168293A9)
 
 *Message Boundary Event*
 
@@ -503,7 +503,7 @@ Message Boundary امکان ادامه یک کار را از فراخوانی ب
 6.  کاربر مجاز برای ادامه بیرونی و تنظیم دسترسی مربوط را مشخص کنید.
 7.  فرآیند را ذخیره کنید و هر دو راه تکمیل را با نمونه‌های جدا بررسی کنید.
 
-![Message Boundary روی مرز UserTask بررسی درخواست](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A5EC7AA5-D596-470B-BF42-531D1FBA3065)
+![Message Boundary روی مرز UserTask بررسی درخواست](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DE3EF100-7137-4165-82FA-FFD82E067FE7)
 
 *رویداد پیام روی کار تأیید قرار دارد و خط خروجی مستقل آن، مسیر تکمیل بیرونی را مشخص می‌کند.*
 
@@ -524,7 +524,7 @@ Message Boundary امکان ادامه یک کار را از فراخوانی ب
 | تنظیمات اعلان شرح ارجاع | فعال‌سازی تنظیم مربوط به شرح ارجاع. |
 | ذخیره تغییرات | ثبت تنظیمات Message Boundary. |
 
-![منبع داده، پارامترها، خروجی و هویت اجرای Message Boundary](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=55EECA61-7BBA-43B7-971F-8DD8FF4E2BEA)
+![منبع داده، پارامترها، خروجی و هویت اجرای Message Boundary](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0A74A8BD-9557-4178-9528-D1DB17F276C7)
 
 برای تکمیل بیرونی باید نمونه منتظر و گام صحیح آن مشخص باشند؛ شناسه Record فرم، ProcessCreationID و شناسه گام یا ارجاع را به جای یکدیگر استفاده نکنید. وقتی ادامه از یکی از مسیرهای کارتابل یا فراخوانی بیرونی انجام شد، همان انتظار نباید بار دوم ادامه پیدا کند.
 
@@ -534,7 +534,7 @@ Providerِ Message Boundary **هنگام رسیدن نمونه به User Task** 
 
 Provider باید دو ورودی متناظر با `@@ProcessCreationID` و `@@CurrentSteps` داشته باشد. شناسهٔ نمونه، اجرای موردنظر را مشخص می‌کند و شناسهٔ گام، محل انتظار را. در تصویر، نام پارامترهای نمونه `first` و `second` است؛ آنچه باید با قرارداد Provider هماهنگ شود مقدارهای دو شناسه است، نه کپی‌کردن این نام‌های نمونه در همهٔ منبع‌های داده.
 
-![نگاشت دو شناسهٔ سیستمیِ لازم به ورودی‌های Provider مشترک Message Boundary و Receive Task.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2A809C81-B885-4E22-BDBE-449CA8545A20)
+![نگاشت دو شناسهٔ سیستمیِ لازم به ورودی‌های Provider مشترک Message Boundary و Receive Task.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=52EB482C-0005-4D41-BA9F-41B1D05AE0EE)
 
 در بخش «تنظیمات خروجی»، نتیجهٔ همین Provider را در صورت نیاز در Variable نگه دارید؛ برای مثال، شناسهٔ ردیفی که انتظار را در فهرست اختصاصی ثبت کرده است. این خروجی را با پیام ادامه‌ای که بعداً دریافت می‌شود یکی نگیرید.
 
@@ -557,7 +557,7 @@ Provider باید دو ورودی متناظر با `@@ProcessCreationID` و `@@
 
 سامانهٔ فراخواننده دو شناسهٔ ذخیره‌شده را برای ادامهٔ همان انتظار، از مسیر `ContinueProcess` در سرویس عمومی یا helper مربوط به `absoluteMethodHelper` ارسال می‌کند. هویت فراخوان باید با Token یا نشست معتبر احراز شده و مطابق تنظیم «کاربر معتبر» مجاز باشد؛ داشتن شناسهٔ صحیح نمونه و گام، به‌تنهایی مجوز ادامه نمی‌دهد.
 
-![Provider، خروجی و کاربر معتبر در تنظیمات Message Boundary.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CE0501B9-05BA-405F-8B8F-1C519ACA74CF)
+![Provider، خروجی و کاربر معتبر در تنظیمات Message Boundary.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6AE9BDB6-1020-41C0-9DA3-340FEC227268)
 
 | رخداد | نتیجهٔ انتظار میزبان |
 | --- | --- |
@@ -571,7 +571,7 @@ Provider باید دو ورودی متناظر با `@@ProcessCreationID` و `@@
 
 در این مدل، رویداد Message Boundary به لبهٔ UserTask متصل است و مسیر خروجی آن به ServiceTask «تغییر وضعیت درخواست» می‌رود. تنظیمات `MessageEventDefinition` مدیریت منبع داده، خروجی و «کاربر معتبر» را نشان می‌دهد. این نمای طراحی، اتصال رویداد و وظیفه را روشن می‌کند؛ احراز مجوز فرستنده و رفتار پیام تکراری باید جداگانه آزمون شود.
 
-![مدل نمونهٔ Message Boundary روی UserTask در کنار ReceiveTask و ServiceTask تغییر وضعیت درخواست.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D3E9B7B8-76D2-4C26-999E-A13CD7FB38A9)
+![مدل نمونهٔ Message Boundary روی UserTask در کنار ReceiveTask و ServiceTask تغییر وضعیت درخواست.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FC947897-D9BE-40F3-A4F4-CBB6893A9CE5)
 
 ### رفتار پس از یکی از دو روش تکمیل
 
@@ -587,7 +587,7 @@ Provider باید دو ورودی متناظر با `@@ProcessCreationID` و `@@
 
 ## Signal Start؛ آغاز با دریافت سیگنال
 
-![نماد Signal Start Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=168AE3B8-E268-4674-8925-CFA6D8C0B69B)
+![نماد Signal Start Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E34BA4A9-F6F8-4F8E-81B1-52530C26E1BC)
 
 *Signal Start Event*
 
@@ -595,21 +595,21 @@ Signal Start با دریافت سیگنال هم‌کلید، ورودی آغا�
 
 در Start دریافت‌کننده سیگنال، بخش «انتخاب کلید سیگنال» را باز و کلید موردنظر را از Dropdown انتخاب کنید. همین انتخاب در Intermediate Catch Signal Event نیز وجود دارد؛ تفاوت جای رویداد در مدل است: Start ورودی آغاز و Intermediate Catch انتظار در مسیر جاری است.
 
-![انتخاب Signal Key در Start دریافت‌کننده سیگنال](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6452DB7E-6958-409C-9BC3-C644E4C01F0C)
+![انتخاب Signal Key در Start دریافت‌کننده سیگنال](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BE041BA8-15EF-4E4B-BA28-595A6AB7ED98)
 
 ## Intermediate Catch Signal؛ دریافت سیگنال در مسیر جاری
 
-![نماد Intermediate Catch Signal Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4F7C7EB1-F690-427B-9AD5-88AC35BE458C)
+![نماد Intermediate Catch Signal Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=EE785814-3ABF-4268-9A31-C6AED6F93901)
 
 *Intermediate Catch Signal Event*
 
 Intermediate Catch Signal در مسیر یک نمونهٔ در حال اجرا منتظر دریافت سیگنال می‌ماند. در «انتخاب کلید سیگنال»، کلید موردنظر را از فهرست برگزینید؛ این انتظار، آغاز یک نمونهٔ تازه نیست.
 
-![انتخاب کلید در Intermediate Catch Signal Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7C3EA5E2-3C19-460E-901C-B61832D4A32B)
+![انتخاب کلید در Intermediate Catch Signal Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AEDB5432-5E2C-4BD5-B676-023E8FCB9C3B)
 
 ## Intermediate Throw Signal؛ ارسال سیگنال و ادامهٔ مسیر
 
-![نماد Intermediate Throw Signal Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2D9DAD65-FC2A-4AA8-9745-EABF7A3E449D)
+![نماد Intermediate Throw Signal Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1B5DC178-5830-448A-8E90-21E4363F8F0A)
 
 *Intermediate Throw Signal Event*
 
@@ -617,7 +617,7 @@ Intermediate Throw Signal سیگنال و مقادیر ورودی مقصد را 
 
 در Intermediate Throw Signal Event، «کلید سیگنال» و سپس «تنظیمات مقادیر ورودی» را تکمیل کنید. برای انتقال داده، Variable مقصد را مشخص و روش مقداردهی آن را انتخاب کنید.
 
-![تعیین کلید و مقادیر ورودی در Intermediate Throw Signal Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7570916D-30B3-46ED-A659-CBADC31A2D82)
+![تعیین کلید و مقادیر ورودی در Intermediate Throw Signal Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=743A5854-B824-400C-82DF-50A2AAEB3D9E)
 
 | روش ورودی | تنظیم لازم |
 | --- | --- |
@@ -628,11 +628,11 @@ Intermediate Throw Signal سیگنال و مقادیر ورودی مقصد را 
 
 جدول ورودی‌ها ستون‌های «متغیر مقصد»، «نوع ورودی» و «مقدار ورودی» دارد. با «افزودن/ویرایش متغیر» نگاشت را باز کنید، متغیر مقصد و مقدار را تنظیم و «ذخیره» را بزنید. «لغو» ویرایش همان نگاشت را کنار می‌گذارد. مثال SomeMayVariable و perm فقط نام‌های یک نگاشت نمونه‌اند.
 
-![نگاشت مقدار به Variable مقصد هنگام ارسال سیگنال](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=822DD1FA-7BFF-430D-9D74-BD80C26F1170)
+![نگاشت مقدار به Variable مقصد هنگام ارسال سیگنال](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0842A841-F519-4029-AFB3-3B39DD8A939C)
 
 ## End Throw Signal؛ ارسال سیگنال در پایان مسیر
 
-![نماد End Throw Signal Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2B127BBB-AE23-4072-A09B-775D628D42BD)
+![نماد End Throw Signal Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0B34640C-091B-45EB-94DB-333439DE15A1)
 
 *End Throw Signal Event*
 
@@ -640,17 +640,17 @@ End Throw Signal در پایان مسیر سیگنال منتشر می‌کند.
 
 Signal End Event افزون بر کلید سیگنال و تنظیمات مقادیر ورودی، «مدیریت متغیرهای خروجی» را دارد. خروجی نهایی End با ورودی‌هایی که همراه سیگنال مقداردهی می‌شوند دو تنظیم جدا هستند و باید هرکدام با مقصد خود هماهنگ باشند.
 
-![تنظیم سیگنال و خروجی‌های End پرتاب‌کننده سیگنال](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2F76682E-DCAD-456A-AD99-E9D21B36F661)
+![تنظیم سیگنال و خروجی‌های End پرتاب‌کننده سیگنال](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=82FC5ED4-036C-4E76-BA27-FE8628DF525B)
 
 ابتدا یک Node از جنس End را انتخاب کنید؛ سپس در منوی Change element، نوع Signal end event را برگزینید. گزینه‌های کم‌رنگ در زمینه انتخاب جاری قابل انتخاب نیستند؛ پیش از تغییر نوع، محل و اتصالات گام را بررسی کنید.
 
-![انتخاب Signal end event در منوی Change element](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CD81D18F-DCE9-4D3F-8DD6-B6774DD756DD)
+![انتخاب Signal end event در منوی Change element](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F017322F-D155-40E0-803A-E4764E752623)
 
 ### ترتیب عملیات در End Throw Signal
 
 **End Throw Signal** ابتدا عملیات Throw Signal را انجام می‌دهد و سپس رفتار End عادی را اجرا می‌کند: تولید متغیرهای خروجی و، هنگام تحقق پایان واقعیِ نمونه و باقی‌نماندن ارجاع منتظر، ثبت پایان رسمی. رسیدن یک شاخه به End در حضور انتظار فعالِ شاخهٔ دیگر، به‌تنهایی پایان کل نمونه نیست. بنابراین تنظیم Signal جای تنظیم خروجی End را نمی‌گیرد. در مدل داده، پایان رسمی با وضعیت `IsFinish` در `dbo.ProcessCreation` منعکس می‌شود؛ شرح و خروجی آخرین Node به‌تنهایی جای بررسی وضعیت نمونه را نمی‌گیرد.
 
-![تنظیم Signal و بخش‌های مشترک End در پنل End Throw Signal.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0D7C817D-3E2C-4D5D-B531-3DD1F6E71A83)
+![تنظیم Signal و بخش‌های مشترک End در پنل End Throw Signal.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=56FF0229-1FDA-4D73-8513-52E0BFA49B7D)
 
 ## رفتار اجرا، دسترسی و دادهٔ Signal
 
@@ -668,7 +668,7 @@ Signal یک ارتباط چندبه‌چند است. یک Throw می‌توان�
 
 ## End Event؛ پایان مسیر و خروجی نهایی
 
-![نماد End Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2B940854-63A1-4C68-8B63-A9D4F9C62AAB)
+![نماد End Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A66A305F-1683-4334-AA0A-61EB3C22D7FE)
 
 *End Event*
 
@@ -687,7 +687,7 @@ End را به آخرین گام مسیر وصل کنید. در فرآیند دا
 5.  ردیف‌های لازم را اضافه و تغییرات را ذخیره کنید.
 6.  برای هر مسیری که پایان و نتیجه متفاوت دارد، تنظیم End همان مسیر را بررسی کنید.
 
-![مدیریت متغیرهای خروجی End با مقدار ثابت و مقدار متغیر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7486FBE7-EEC5-4794-99DB-488FD365136D)
+![مدیریت متغیرهای خروجی End با مقدار ثابت و مقدار متغیر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=97C97962-7EA2-4F86-97BE-7C4913295815)
 
 *خروجی IsOk مقدار ثابت ۱ دارد و CreatedCustomTitle از متغیر @@CustomTitle مقدار می‌گیرد. این نام‌ها نمونه قرارداد خروجی هستند و باید با دریافت‌کننده نتیجه هماهنگ باشند.*
 
@@ -697,7 +697,7 @@ End را به آخرین گام مسیر وصل کنید. در فرآیند دا
 
 برای دریافت نتیجه از Process، End Event مسیر نهایی را انتخاب و «مدیریت متغیرهای خروجی» را باز کنید. نام کلید خروجی قرارداد دریافت نتیجه است؛ برای یکپارچگی یا Call Activity، نام کلید و روش نگاشت آن باید در هر دو طرف یکسان باشد.
 
-![مدیریت Variableهای خروجی در End Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EE1D9A09-0AD3-4A6D-81AA-A78D7EB71677)
+![مدیریت Variableهای خروجی در End Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2D5D6EA4-3F25-48DD-B410-AFA480D02F0B)
 
 1.  دکمه «افزودن/ویرایش متغیر» را انتخاب کنید.
 2.  نام کلید خروجی را تعیین کنید.
@@ -707,7 +707,7 @@ End را به آخرین گام مسیر وصل کنید. در فرآیند دا
 
 جدول امکان جستجوی کل جدول، فیلتر ستون‌ها و صفحه‌بندی دارد. ستون‌های «نام کلید»، «نوع ورودی» و «مقدار ورودی» برای بازبینی قرارداد خروجی کنار هم نمایش داده می‌شوند. تابعی مانند Concat می‌تواند مقدار خروجی را از چند جزء بسازد؛ خواندن Variable نیز می‌تواند داده ServiceData را به خروجی متصل کند.
 
-![انواع مقداردهی در جدول Variableهای خروجی End Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7B34A050-568B-495B-B032-497F1AD05BCC)
+![انواع مقداردهی در جدول Variableهای خروجی End Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8C626CFD-DD76-40B8-99A4-1BFD3E7EB25B)
 
 در Process دارای چند مسیر پایان، خروجی همان End که مسیر به آن رسیده است اهمیت دارد. در Call Activity، Process فرزند باید به پایان برسد تا Process پدر از فعالیت فراخوانی عبور کند؛ نگاشت خروجی‌های فرزند در تنظیم Call Activity پدر تکمیل می‌شود.
 
@@ -717,13 +717,13 @@ End را به آخرین گام مسیر وصل کنید. در فرآیند دا
 
 این طراحی در کاربرد Process به‌عنوان **ESB** الزام دارد؛ فرآیند ESB را با یک End واحد تنظیم کنید. در سایر مدل‌ها، یک End توصیه‌ای برای یکنواختی نتیجه و نگه‌داری ساده‌تر است و نباید آن را ممنوعیت عمومی چند End در همهٔ فرآیندها تلقی کرد.
 
-![ورود به مدیریت متغیرهای خروجی از تنظیمات End Event.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=273FA94F-DF4E-40D9-AB19-2BACE6963253)
+![ورود به مدیریت متغیرهای خروجی از تنظیمات End Event.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=25CE659A-1150-4706-B46E-537465EB3AC1)
 
 ### چهار روش ساخت Property خروجی
 
 در «مدیریت متغیرهای خروجی»، برای هر Property یک نام کلید و روش مقداردهی تعیین کنید. نام کلید، نام نتیجه‌ای است که مصرف‌کننده می‌بیند؛ لازم نیست با نام Variable داخلی یکی باشد. مقدار می‌تواند ثابت، بدون مقدار، انتخاب‌شده از Variable یا حاصل تابع باشد.
 
-![چهار خروجی نمونه: مقدار ثابت، بدون مقدار، دادهٔ Variable و نتیجهٔ تابع Concat.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=57578426-C72C-450D-B235-9822E8756E79)
+![چهار خروجی نمونه: مقدار ثابت، بدون مقدار، دادهٔ Variable و نتیجهٔ تابع Concat.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0C1D1D47-17BF-487A-B08A-C4AD9A5BB757)
 
 | کلید نمونه | روش مقداردهی | مقدار نمایش‌داده‌شده |
 | --- | --- | --- |
@@ -738,7 +738,7 @@ End را به آخرین گام مسیر وصل کنید. در فرآیند دا
 
 ## Error Boundary؛ هدایت خطای فعالیت
 
-![نماد Error Boundary Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C4E9C2D6-AC48-4F72-A5C1-8B1458B1FECC)
+![نماد Error Boundary Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=30E9C7F2-309F-4CD6-ADA1-E058E92C9F16)
 
 *Error Boundary Event*
 
@@ -764,11 +764,11 @@ Error Boundary روی User Task به کار نمی‌رود؛ برای رسید�
 6.  فرم و دریافت‌کننده گام رسیدگی را تکمیل کنید.
 7.  مسیر عادی فعالیت را نیز کامل نگه دارید تا در اجرای موفق ادامه عادی انجام شود.
 
-![Error Boundary متصل به مرز ServiceTask](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F944CBAC-DCC1-48DC-9257-4958130FA2A6)
+![Error Boundary متصل به مرز ServiceTask](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2005567E-1B4D-4034-ADF4-1FF3EA77EF93)
 
 *رویداد خطا روی لبه ServiceTask قرار می‌گیرد؛ مسیر عادی سرویس نیز به پایان متصل است.*
 
-![انتخاب متغیر ذخیره خطا و تنظیم شرح ارجاع Error Boundary](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8AA2B68E-1A4F-4708-A859-8ADA9273927D)
+![انتخاب متغیر ذخیره خطا و تنظیم شرح ارجاع Error Boundary](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B7A135B0-22F1-4418-83C5-946A32DCAB65)
 
 *متغیر خروجی را پیش از استفاده در فرم رسیدگی مشخص کنید؛ شرح ارجاع، متن همراه کار را تعیین می‌کند.*
 
@@ -776,7 +776,7 @@ Error Boundary روی User Task به کار نمی‌رود؛ برای رسید�
 
 Error Boundary را به فعالیتی متصل کنید که خطای آن باید به مسیر رسیدگی منتقل شود. در فیلد «ذخیره خطا در...» Variable مقصد خطا را انتخاب کنید. در صورت نیاز «استفاده از شرح ارجاع سفارشی» را فعال کنید و پس از تنظیم، «ذخیره تنظیمات» را بزنید.
 
-![ذخیره خطا در Variable منتخب و تنظیم شرح ارجاع](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5EEEC7D3-DA32-46A4-AD0C-02C664ABD3AF)
+![ذخیره خطا در Variable منتخب و تنظیم شرح ارجاع](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A695E988-C6DD-4CE0-8C7C-809A620EF9B9)
 
 متغیر خطا باید همان Variableای باشد که گام رسیدگی از آن می‌خواند. اطلاعات خطا می‌تواند شامل پیام، نوع و محل وقوع باشد؛ برای نمایش در Form، منبع ServiceData و مسیر موردنیاز را تعیین کنید. خروجی خالی مجاز در Service Task یا Script Task را با استثنای اجرا یکسان ندانید: وقتی خروجی Null مجاز است، نبودن داده به‌تنهایی شرط ورود به مسیر خطا نیست.
 
@@ -788,7 +788,7 @@ Error Boundary به استثنای فعالیت میزبان واکنش نشان
 
 **«استفاده از شرح ارجاع سفارشی»** برای متن شرح مسیر است و از دادهٔ ساختاریافتهٔ خطا مستقل است. عنوان یا شرحی با واژهٔ «خطا» به‌تنهایی استثنا ایجاد نمی‌کند؛ نتیجهٔ رد کسب‌وکار را با وقوع Exception فنی یکی نگیرید.
 
-![Variable نگه‌داری خطا و تنظیم شرح ارجاع سفارشی در Error Boundary.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7E5C4F32-290F-45BC-A905-925411315EEF)
+![Variable نگه‌داری خطا و تنظیم شرح ارجاع سفارشی در Error Boundary.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A3AA1A1C-68C1-4214-B03A-15D854325AD6)
 
 ### استفاده از اطلاعات خطا
 
@@ -800,7 +800,7 @@ Error Boundary به استثنای فعالیت میزبان واکنش نشان
 
 در یک مسیر رسیدگی به خطا، دادهٔ خطا را می‌توان در خروجی تعیین‌شده و سپس در فرم مرحلهٔ بعد بررسی کرد. نمونهٔ نمایش‌شده بخشی از `Exception@@` را با `ExceptionType` و `ExceptionMessage` در فیلد متنی دارد. متن پیام «داده‌های خروجی سرویس نامعتبر است» و نوع `InvalidOperationException` دیده می‌شود. مقدار فیلد به‌صورت افقی بریده است؛ این نما قرارداد کامل JSON خطا را مشخص نمی‌کند.
 
-![نمایش بخشی از دادهٔ خطا در فیلد فرمِ مسیر رسیدگی به خطا؛ متن JSON شامل ExceptionType و ExceptionMessage.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A0F55E72-D3AB-4D4A-BDE5-F4286BA8D55B)
+![نمایش بخشی از دادهٔ خطا در فیلد فرمِ مسیر رسیدگی به خطا؛ متن JSON شامل ExceptionType و ExceptionMessage.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FFE1BFF5-131E-4C6D-B415-2F061210BEA5)
 
 ### تفاوت خروجی خالی مجاز با خطای اجرا
 
@@ -814,13 +814,13 @@ Error Boundary به استثنای فعالیت میزبان واکنش نشان
 
 ## Notification Event؛ اعلان و اطلاع‌رسانی
 
-![نماد Notification Intermediate Throw Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B9A7E872-256D-4248-A21B-2ABE01D35040)
+![نماد Notification Intermediate Throw Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B57D8947-AC92-4391-BB44-3DB7340657E3)
 
 *Notification Intermediate Throw Event*
 
 `Notification Intermediate Throw Event` در زمان رسیدن اجرای فرآیند، اعلان را با پیکربندی همین Node به ماژول اطلاع‌رسانی می‌سپارد. Node را انتخاب کنید و از دکمهٔ **تنظیمات اعلان‌ها و اطلاع‌رسانی** وارد صفحهٔ تنظیمات شوید. عنوان و توضیحات روی بوم، مشخصات خود Event هستند؛ موضوع و بدنهٔ اعلان در پنجرهٔ ارسال تنظیم می‌شوند.
 
-![پنل Notification Throw و ورود به تنظیمات اعلان‌ها و اطلاع‌رسانی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2C7AA5E2-7EC3-49FE-9B06-425713C83D46)
+![پنل Notification Throw و ورود به تنظیمات اعلان‌ها و اطلاع‌رسانی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B2426D39-02F5-4C02-8EF4-6DA5C85F918C)
 
 این صفحه دو حالت ساده و پیشرفته دارد. منطق عمومی آن با صفحهٔ ارسال اعلان در «پیکربندی سیستم» متناظر است و در Process می‌توان مقدارها را از Variableهای اجرا تأمین کرد.
 
@@ -834,9 +834,9 @@ Error Boundary به استثنای فعالیت میزبان واکنش نشان
 
 در تب اول کاربرهای مقصد را علامت بزنید. فهرست، جست‌وجو در ستون‌ها، صفحه‌بندی و انتخاب ردیف دارد. در تب دوم نقش‌های مقصد را انتخاب کنید. انتخاب یک کاربر یا یک نقش محدودیت تعداد نیست: چند کاربر و چند نقش را می‌توان هم‌زمان انتخاب کرد تا اعلان برای مجموعهٔ گیرندگان تعیین‌شده ارسال شود.
 
-![گام اول حالت ساده؛ انتخاب کاربران گیرنده، جست‌وجو و صفحه‌بندی فهرست](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DD97FF3F-0B40-4C1C-8B67-AF8CFBE59679)
+![گام اول حالت ساده؛ انتخاب کاربران گیرنده، جست‌وجو و صفحه‌بندی فهرست](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A073B43E-55B2-49AC-93A9-AC1FBF49ECBD)
 
-![گام دوم حالت ساده؛ انتخاب نقش‌ها در کنار کاربران انتخاب‌شده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2CCFD8E3-5902-4956-A3DE-2E069A38210D)
+![گام دوم حالت ساده؛ انتخاب نقش‌ها در کنار کاربران انتخاب‌شده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=529369A7-5ED9-4635-8E59-4A7BF267B54F)
 
 حالت ساده برای دو رویهٔ سیستمی `Portal` و `OS` و گیرندگان قابل انتخاب از این لیست‌ها مناسب است. اگر فهرست UserID یا RoleID باید هنگام اجرا از Variable خوانده شود، به حالت پیشرفته بروید.
 
@@ -850,13 +850,13 @@ Error Boundary به استثنای فعالیت میزبان واکنش نشان
 
 پیش‌نمایش مسیر را بررسی کنید. نام فیلد باید با دادهٔ واقعی Variable یکسان باشد. در قسمت روش اطلاع‌رسانی، **اعلان پورتال** و **اعلان سیستم‌عامل** را مطابق نیاز انتخاب کنید؛ نمونهٔ تصویر هر دو را فعال کرده است.
 
-![گام سوم؛ موضوع از FormData، بدنه و انتخاب هم‌زمان Portal و OS](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8A38F54B-6823-44F9-9FBB-A3990205EE13)
+![گام سوم؛ موضوع از FormData، بدنه و انتخاب هم‌زمان Portal و OS](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B8F9FA44-61F3-4D60-8E37-948EC460BF3C)
 
 ### مقدار ترکیبی با تابع
 
 برای ساختن مقدار از چند جزء، نوع مقداردهی را «تابع» قرار دهید. نمونهٔ `Concat` متن ثابت و مقدار یک Variable را به هم متصل می‌کند. آرگومان‌ها را به ترتیب مورد نظر تنظیم و پیش‌نمایش را کنترل کنید.
 
-![تابع Concat با متن ثابت و Variable؛ نمونهٔ کنترل مقداردهی تابع در فیلد URL](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D9942AE2-F957-4DBC-8806-75E300170CB2)
+![تابع Concat با متن ثابت و Variable؛ نمونهٔ کنترل مقداردهی تابع در فیلد URL](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=62D2D295-3AC1-40B3-814A-0DFE53E046E7)
 
 در این تصویر از ورودی URL برای نمایش کار تابع استفاده شده است. در تنظیم واقعی اعلان، حاصل نهایی این ورودی باید آدرس مناسب مقصد باشد؛ هر متن ترکیبی، URL قابل استفاده نیست.
 
@@ -864,7 +864,7 @@ Error Boundary به استثنای فعالیت میزبان واکنش نشان
 
 آیکن اعلان را انتخاب کنید؛ فایل در Archive نگه‌داری می‌شود و نشانی آن در اعلان به کار می‌رود. در تب آخر، کاربران و نقش‌ها، موضوع، URL، بدنه، رویه‌های انتخاب‌شده و آیکن را مرور کنید و **ذخیره تنظیمات اعلان** را بزنید. سپس ذخیرهٔ Node و فرآیند را مطابق روال استودیو تکمیل کنید.
 
-![مرور نهایی گیرندگان و محتوای اعلان و ذخیرهٔ پیکربندی Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3F075E4F-5503-469A-A2E1-229E9677CF0C)
+![مرور نهایی گیرندگان و محتوای اعلان و ذخیرهٔ پیکربندی Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A45BEBF6-C41D-46CB-8007-4596EF183AD4)
 
 ذخیرهٔ این پنجره، تنظیمات را برای اجرای Event آماده می‌کند. ارسال اعلان هنگام رسیدن نمونهٔ فرآیند به این Event انجام می‌شود؛ عنوان تب «تأیید و ارسال» را به معنی ارسال مستقل و فوری در زمان طراحی تفسیر نکنید.
 
@@ -872,7 +872,7 @@ Error Boundary به استثنای فعالیت میزبان واکنش نشان
 
 در حالت پیشرفته، موضوع، URL و بدنه همچنان همان روش‌های مقداردهی را دارند. سپس یک پیکربندی ارسال اضافه و رویهٔ مقصد را انتخاب کنید. پنل فقط **پارامترهای پویای تعریف‌شده در همان رویه** را برای مقداردهی این اجرا نمایش می‌دهد. پارامترهای ثابت و دیگر تنظیمات تعریف رویه، ورودی پویای دوباره در این پنل نیستند.
 
-![حالت پیشرفته؛ محتوای اعلان، رویهٔ Portal، چهار پارامتر پویا و افزودن پیکربندی جدید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=16ABBDBB-51BB-47C6-997F-F5D0BD0ECE10)
+![حالت پیشرفته؛ محتوای اعلان، رویهٔ Portal، چهار پارامتر پویا و افزودن پیکربندی جدید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DF952CA4-8F6E-4DD2-8C2B-C063C25E7412)
 
 برای مثال تصویر، موضوع `s1` و بدنه متن ثابت‌اند؛ URL از نخستین سطر ServiceData گرفته می‌شود:
 
@@ -974,7 +974,7 @@ Notification Event برای تنظیم اعلان و اطلاع‌رسانی د�
 
 ## Graph Mobile Start؛ آغاز با ارسال دادهٔ همراه
 
-![نماد Graph Mobile Start Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=628D9FB9-2E80-436B-A2CA-A634BB5A8006)
+![نماد Graph Mobile Start Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B93FB0C8-1FD8-455C-88C5-69C7D7011A29)
 
 *Graph Mobile Start Event*
 
@@ -991,7 +991,7 @@ Graph Mobile Start دریافت داده یک کار همراه نامحدود �
 5.  ادامه مسیر، کارهای انسانی و پایان را تنظیم کنید.
 6.  فرآیند را ذخیره و نسخه موردنظر را فعال کنید.
 
-![انتخاب وظیفه همراه نامحدود در تنظیم Graph Mobile Start](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=270C3B39-77C8-4A7C-925B-2A0FD5E31384)
+![انتخاب وظیفه همراه نامحدود در تنظیم Graph Mobile Start](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=580DC547-D38C-4238-931F-C3DECFB6B87E)
 
 *ارتباط شروع موبایلی با انتخاب کار همراه نامحدود برقرار می‌شود.*
 
@@ -1003,41 +1003,41 @@ Graph Mobile Start یک Node اختصاصی GraphBPMS است که بر پایه�
 
 در پنجره «ایجاد/ویرایش کار»، تب «اطلاعات کار» شامل عنوان، انتخاب Form، «تنظیمات فیلدهای فرم»، توضیحات، از/تا تاریخ، از/تا ساعت، نوع وظیفه، حداقل و حداکثر کار است. Checkboxهای «فعال»، «ثبت آنلاین»، «محدوده اجرایی»، «قابلیت درج به صورت متوالی» و «ذخیره موقت» رفتار Task همراه را تنظیم می‌کنند. این گزینه‌ها تنظیمات Task همراه‌اند و نباید آن‌ها را Property خود Event معرفی کرد.
 
-![پیش‌نیاز شروع موبایلی: ایجاد/ویرایش Task با نوع نامحدود](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6D017531-2EFD-48AE-A1A0-596A01AB17B3)
+![پیش‌نیاز شروع موبایلی: ایجاد/ویرایش Task با نوع نامحدود](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F196DC71-19B4-4C7D-B778-723500881CE5)
 
 در تب «مدیریت کاربران»، نوع «کاربر» یا «نقش» را انتخاب، مورد مجاز را از Dropdown برگزینید و «افزودن» را بزنید. جدول، نام و نوع دسترسی را نشان می‌دهد. پس از ثبت دریافت‌کنندگان، «ذخیره» را انتخاب کنید.
 
-![تعیین کاربران و نقش‌های مجاز Task موبایلی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E7A3D721-2D35-4865-A3FF-EFFDC06B303F)
+![تعیین کاربران و نقش‌های مجاز Task موبایلی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=723CE183-D52F-4F27-92B9-87F2EAA6E612)
 
 #### انتخاب Task در Event و تنظیم Lane
 
 در پنل Graph Mobile Start، «لیست وظایف همراه نامحدود» را باز کنید، Task موردنظر را انتخاب و «ذخیره تغییرات» را بزنید. سامانه تنظیمات Lane را براساس تنظیمات Task انتخاب‌شده اعمال و پیام موفقیت این تطبیق را نمایش می‌دهد.
 
-![انتخاب وظیفه همراه نامحدود برای شروع Process](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DF3A1E51-A42C-41F2-913F-D395E62FCCD6)
+![انتخاب وظیفه همراه نامحدود برای شروع Process](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=75115458-4496-4F6F-8DC3-3AE43BBAE508)
 
-![تنظیم خودکار Lane بر اساس دسترسی Task موبایلی منتخب](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F496E445-EBF3-48EB-BBFA-CAB36565B5DC)
+![تنظیم خودکار Lane بر اساس دسترسی Task موبایلی منتخب](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F770CA73-6A6B-4B42-9098-4189C22973CC)
 
 #### اجرای Task در PWA
 
 کاربر مجاز Task نامحدود را در فهرست وظایف PWA با نماد بی‌نهایت می‌بیند. «دریافت وظایف» فهرست را دریافت می‌کند. با انتخاب Task، پنجره جزئیات شامل بازه تاریخ، ساعت مجاز روزانه، فرصت باقیمانده، توضیحات و دو Action «لیست داده‌ها» و «جدید» باز می‌شود.
 
-![مشاهده Task نامحدود در فهرست وظایف PWA](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=392FFE20-203A-41DE-9DED-C16114D6B6A2)
+![مشاهده Task نامحدود در فهرست وظایف PWA](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B74959C9-C702-464A-9A18-0710896A2CF4)
 
-![جزئیات Task موبایلی، بازه مجاز و ورود به فرم جدید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2FF0EE0F-6A0B-42BE-87DA-7D89B50E5545)
+![جزئیات Task موبایلی، بازه مجاز و ورود به فرم جدید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=07ACD7C7-684E-41E6-AFE7-2E935E2859A2)
 
 «جدید» Form مرتبط با Task را باز می‌کند. فیلدهای الزامی و Tabهای فرم را تکمیل و «ثبت» را انتخاب کنید. شکل و فیلدهای این Form تابع طراحی همان فرم‌اند؛ برای نمونه یک Form ممکن است چند Tab و دکمه «بعدی» داشته باشد.
 
-![تکمیل و ثبت Form مربوط به Task موبایلی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CAB50335-DE01-424B-B08B-66C8F6C6A9E9)
+![تکمیل و ثبت Form مربوط به Task موبایلی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=71295469-9083-4181-A31B-0C536685B95B)
 
 #### ارسال به سرور؛ نقطه شروع Process
 
 ذخیره محلی Form به‌تنهایی Process را آغاز نمی‌کند. در لیست داده‌های Task، «ارسال به سرور» همان رکورد را اجرا کنید. کارت رکورد، کد، تاریخ ثبت، نقش و Actionهای ارسال به سرور، ویرایش و حذف را نمایش می‌دهد. «لیست داده‌ها» و «لیست داده‌های آنلاین» وضعیت داده‌های محلی و آنلاین را جدا نشان می‌دهند.
 
-![ارسال رکورد ثبت‌شده به سرور از لیست داده‌های Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D420B013-D790-4694-82A4-FEFD9C071645)
+![ارسال رکورد ثبت‌شده به سرور از لیست داده‌های Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3BD78A8A-4791-4342-AC5D-A0F3D32CA107)
 
 مسیر دیگر، منوی سه‌نقطه Task در صفحه وظایف است. این منو «سنجاق به اول لیست»، «ارسال به سرور» و «لیست داده‌ها» دارد. با هر عملیات ارسال به سرور، برای هر Process متصل به آن Task از طریق Graph Mobile Start یک نمونه آغاز می‌شود. تمام رکوردهای همان ارسال، چه یک رکورد و چه چند رکورد، در همان نمونه قرار می‌گیرند. داده‌های ارسالی از طریق Variable سیستمی شروع موبایلی در اختیار Process قرار می‌گیرند.
 
-![دسترسی به ارسال به سرور از منوی Task در PWA](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E3509E03-5DCD-4789-A896-FAC3BC1CB4BA)
+![دسترسی به ارسال به سرور از منوی Task در PWA](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DC096F64-DDD7-42CA-86DA-CD4DE3BC5F04)
 
 داده آغاز از Variable سیستمی «داده‌های ارسالی از طریق شروع موبایلی» با نام MobileRecordData قابل دریافت است. این داده از جنس ServiceData است و می‌تواند لیست رکوردهای ارسالی Task را در خود داشته باشد؛ آن را FormData تک‌رکوردی فرض نکنید. در گام بعدی، برای مصرف کل رکورد از همه داده‌ها و برای یک فیلد از مسیر عضو ServiceData استفاده کنید. انتخاب Event به‌تنهایی عملیات ذخیره‌سازی یا پردازش دلخواه را انجام نمی‌دهد؛ آن منطق را در گام بعدی Process تنظیم کنید.
 

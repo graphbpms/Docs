@@ -3,19 +3,19 @@ id: 161
 title: "GenerateStimulExportFile"
 englishTitle: "Automated Stimulsoft Report Render API"
 category: "06-services/file-and-export"
-wikiPath: "161"
-wikiUrl: "https://wiki.graphbpms.ir/161"
+wikiPath: "modules/services"
+wikiUrl: "https://wiki.graphbpms.ir/modules/services"
 breadcrumbs: ["سرویس های عمومی گراف","GenerateStimulExportFile"]
 priority: 7
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.671Z"
 ---
 
 # GenerateStimulExportFile
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `سرویس های عمومی گراف` ❯ `GenerateStimulExportFile`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/161](https://wiki.graphbpms.ir/161)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/modules/services](https://wiki.graphbpms.ir/modules/services)
 
 # سرویس دریافت خروجی قالب چاپ (GenerateStimulExportFile)
 

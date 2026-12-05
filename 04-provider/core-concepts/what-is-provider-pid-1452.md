@@ -3,19 +3,19 @@ id: 1452
 title: "Provider چیست و مسیر دسترسی"
 englishTitle: "What is a Data Provider?"
 category: "04-provider/core-concepts"
-wikiPath: "1452"
-wikiUrl: "https://wiki.graphbpms.ir/1452"
+wikiPath: "1450/1451/1452"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1451/1452"
 breadcrumbs: ["مدیریت منابع داده Provider","آشنایی و شروع کار","Provider چیست و مسیر دسترسی"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.756Z"
 ---
 
 # Provider چیست و مسیر دسترسی
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `آشنایی و شروع کار` ❯ `Provider چیست و مسیر دسترسی`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1452](https://wiki.graphbpms.ir/1452)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1451/1452](https://wiki.graphbpms.ir/1450/1451/1452)
 
 # Provider چیست و مسیر دسترسی
 
@@ -47,15 +47,15 @@ Provider باعث می‌شود منطق دسترسی به داده از Form/UI
 
 نماهای مدیریت منابع داده و شروع ساخت Provider
 
-![انتخاب خانواده Web Service و نوع WSDL/REST هنگام ساخت Provider.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D4390E88-AF2F-4475-B839-7C3E6A0B63C4)
+![انتخاب خانواده Web Service و نوع WSDL/REST هنگام ساخت Provider.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A68A913B-25D6-4D2B-B5C7-6EB2A233986C)
 
-![صفحه اصلی مدیریت منابع داده و انواع Providerهای موجود.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B4BC02E5-B75A-4B08-B604-D46331CF104A)
+![صفحه اصلی مدیریت منابع داده و انواع Providerهای موجود.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=24E282EF-AAB2-424F-B560-79507721ECFE)
 
-![انتخاب Database Connection هنگام ایجاد Query Provider.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5BD26296-61EF-4DDC-A4C3-8BEA07CAB6B9)
+![انتخاب Database Connection هنگام ایجاد Query Provider.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=88AB7100-D3E6-4173-A21D-4DA90050A247)
 
-![فرم اطلاعات پایه Query Provider با انتخاب Database.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=66550FB6-81BD-4830-936F-877B454ABE2A)
+![فرم اطلاعات پایه Query Provider با انتخاب Database.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2ABFEA0D-F661-4DFA-BA3C-244ADAF89E39)
 
-![انتخاب نوع Provider بانک اطلاعاتی یا Web Service پس از پاک‌سازی نشانه‌گذاری دستی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=89B8EAA9-C976-41FC-8D01-A218B9C87574)
+![انتخاب نوع Provider بانک اطلاعاتی یا Web Service پس از پاک‌سازی نشانه‌گذاری دستی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=818C0030-E9E5-4E55-AAD6-0F4FF4BBDFEF)
 
 مسیر عمومی:
 

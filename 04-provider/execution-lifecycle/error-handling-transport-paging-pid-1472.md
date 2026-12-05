@@ -3,19 +3,19 @@ id: 1472
 title: "Error Handling، Transport داخلی، Paging و Lifecycle فرم"
 englishTitle: "Fault Tolerance & Transport Error Handling"
 category: "04-provider/execution-lifecycle"
-wikiPath: "1472"
-wikiUrl: "https://wiki.graphbpms.ir/1472"
+wikiPath: "1450/1468/1472"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1468/1472"
 breadcrumbs: ["مدیریت منابع داده Provider","اجرای Provider در کد","Error Handling، Transport داخلی، Paging و Lifecycle فرم"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.330Z"
 ---
 
 # Error Handling، Transport داخلی، Paging و Lifecycle فرم
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `اجرای Provider در کد` ❯ `Error Handling، Transport داخلی، Paging و Lifecycle فرم`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1472](https://wiki.graphbpms.ir/1472)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1468/1472](https://wiki.graphbpms.ir/1450/1468/1472)
 
 # Error Handling، Transport داخلی، Paging و Lifecycle فرم
 
@@ -26,7 +26,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   [46\. چه چیزهایی را runProvider خودش انجام می‌دهد؟](#wiki-runtime-advanced-section-03)
 -   [47\. providerDesigner.runProviderPaging](#wiki-runtime-advanced-section-05)
 -   [48\. Mapping پارامترهای Paging](#wiki-runtime-advanced-section-07)
--   [48\. Custom JS در سطح فرم و محل استفاده از absoluteMethodHelper](#wiki-runtime-advanced-section-08)
+-   [48\. Custom JS در سطح ف��م و محل استفاده از absoluteMethodHelper](#wiki-runtime-advanced-section-08)
 -   [49\. اجرای Provider در onLoad](#wiki-runtime-advanced-section-09)
 -   [50\. اجرای Provider قبل از Submit](#wiki-runtime-advanced-section-10)
 -   [51\. اجرای Provider بعد از Submit موفق](#wiki-runtime-advanced-section-11)

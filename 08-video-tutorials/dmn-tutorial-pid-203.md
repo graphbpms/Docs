@@ -3,19 +3,19 @@ id: 203
 title: "فیلم های آموزش DMN"
 englishTitle: "DMN Business Rules & Decision Tables"
 category: "08-video-tutorials"
-wikiPath: "203"
-wikiUrl: "https://wiki.graphbpms.ir/203"
+wikiPath: "VideoTraining/DMN"
+wikiUrl: "https://wiki.graphbpms.ir/VideoTraining/DMN"
 breadcrumbs: ["فیلم های آموزشی","ماژول موتور قواعد (DMN)","فیلم های آموزش DMN"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.474Z"
 ---
 
 # فیلم های آموزش DMN
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فیلم های آموزشی` ❯ `ماژول موتور قواعد (DMN)` ❯ `فیلم های آموزش DMN`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/203](https://wiki.graphbpms.ir/203)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/VideoTraining/DMN](https://wiki.graphbpms.ir/VideoTraining/DMN)
 
 # آموزش ماژول DMN (Decision Model and Notation)
 

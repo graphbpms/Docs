@@ -3,19 +3,19 @@ id: 1622
 title: "کارتابل‌های اختصاصی"
 englishTitle: "Specialized Work Queue Layouts"
 category: "02-process/task-inbox/custom-inbox"
-wikiPath: "1622"
-wikiUrl: "https://wiki.graphbpms.ir/1622"
+wikiPath: "Process/1620/1622"
+wikiUrl: "https://wiki.graphbpms.ir/Process/1620/1622"
 breadcrumbs: ["مدیریت و مدل‌سازی فرآیندها","کارتابل‌های اختصاصی","کارتابل‌های اختصاصی"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.844Z"
 ---
 
 # کارتابل‌های اختصاصی
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت و مدل‌سازی فرآیندها` ❯ `کارتابل‌های اختصاصی` ❯ `کارتابل‌های اختصاصی`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1622](https://wiki.graphbpms.ir/1622)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Process/1620/1622](https://wiki.graphbpms.ir/Process/1620/1622)
 
 # کارتابل‌های اختصاصی
 
@@ -36,7 +36,7 @@ updatedAt: "2026-11-22T14:11:08"
       └── گزارش روزانه  (انتخاب شده)
 ```
 
-![منوی پرتال کاربر نهایی با دسترسی به زیرمنوی کارتابل اختصاصی و انتخاب کارتابل گزارش روزانه.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0E6B1759-5C16-403F-9069-8E03AA39C5C5)
+![منوی پرتال کاربر نهایی با دسترسی به زیرمنوی کارتابل اختصاصی و انتخاب کارتابل گزارش روزانه.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=29DC0BA8-7D84-499A-857C-11EE7D148B90)
 
 *تصویر ۱: ناوبری کاربر در منوی پرتال و باز شدن کارتابل اختصاصی «گزارش روزانه» در پنجره اصلی با عنوان «مشاهده کارتابل».*
 
@@ -51,7 +51,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 هنگامی که کاربر روی منوی کارتابل اختصاصی کلیک می‌کند یا صفحه کارتابل را در مرورگر مشاهده می‌نماید، ساختار آدرس اینترنتی (URL) در مرورگر حاوی پارامترهای معنادار و حیاتی است.
 
-![ساختار URL صفحه کارتابل اختصاصی با پارامترهای forwardId و Receiver در نوار آدرس مرورگر.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FB0A6EAD-1467-4348-BC86-8B01E1DA86EF)
+![ساختار URL صفحه کارتابل اختصاصی با پارامترهای forwardId و Receiver در نوار آدرس مرورگر.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=56220AED-26F0-48C6-B81F-8DFE4ED258DD)
 
 *تصویر ۲: اجرای کارتابل اختصاصی و تحلیل پارامترهای تزریق‌شده به URL (forwardId=100000017 و Receiver=3).*
 
@@ -131,7 +131,7 @@ https://developer.graphbpms.ir/inboxManager/InboxViewConfig?forwardId=100000017&
 
 سناریوی جدول درخواست‌های سفارشی از یک Provider با نام نمونهٔ `Add received request` استفاده می‌کند. جدول سفارشی `AllReceivedRequests` ستون‌های `ProcessStepId`، `ProcessCreationId`، `RequestTitle`، `RequestDescription` و `Accepted` دارد و خروجی اعلام‌شده `reqid` از نوع `Int32` است. این سناریو مبتنی بر فرم و منبع دادهٔ سفارشی است.
 
-![منبع دادهٔ سفارشی Add received request برای ثبت درخواست و خروجی reqid از نوع Int32.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D56FCC4A-F72A-49CE-AA0C-D9617B5072F4)
+![منبع دادهٔ سفارشی Add received request برای ثبت درخواست و خروجی reqid از نوع Int32.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A76D28C3-F600-41AF-9470-64458F87E2A8)
 
 *تصویر ۳: منبع دادهٔ سفارشی Add received request برای ثبت درخواست و خروجی reqid از نوع Int32.*
 
@@ -139,7 +139,7 @@ https://developer.graphbpms.ir/inboxManager/InboxViewConfig?forwardId=100000017&
 
 در تنظیم پارامترها، نمونهٔ حاضر `ProcessStepId` را از `@@CurrentSteps`، `ProcessCreationId` را از `@@ProcessCreationID`، عنوان را از `@@Req:FormData['ReqTitle']` و توضیح را از `@@Req:FormData['ReqDesc']` می‌گیرد. `Accepted` یک مقدار ثابت صفر است. تطبیق شناسهٔ گام با گام منتظرِ دریافت پیام، بخش ضروری آزمون همین سناریو است.
 
-![نگاشت پارامترهای ثبت درخواست سفارشی به شماره گام، شماره نمونه و دادهٔ فرم؛ مقدار Accepted برابر صفر.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A1233404-545C-4B8F-85A9-49EC1226E102)
+![نگاشت پارامترهای ثبت درخواست سفارشی به شماره گام، شماره نمونه و دادهٔ فرم؛ مقدار Accepted برابر صفر.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5CA86B11-7D75-4810-BD69-DD33138BDCDE)
 
 *تصویر ۴: نگاشت پارامترهای ثبت درخواست سفارشی به شماره گام، شماره نمونه و دادهٔ فرم؛ مقدار Accepted برابر صفر.*
 
@@ -147,7 +147,7 @@ https://developer.graphbpms.ir/inboxManager/InboxViewConfig?forwardId=100000017&
 
 منبع دادهٔ `Get All Received Requests` در مثال، ردیف‌های جدول `AllReceivedRequests` را با شرط `Accepted = 0` به فرم متصل می‌کند. این شرط وضعیت تعریف‌شده در جدول سفارشی را فیلتر می‌کند تا تنها اقلام در انتظار نمایش داده شوند.
 
-![منبع دادهٔ فرمِ فهرست درخواست‌ها با شرط Accepted = 0.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BDB1C260-3C56-4ED5-ACD0-EC1B7537C6BA)
+![منبع دادهٔ فرمِ فهرست درخواست‌ها با شرط Accepted = 0.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0DFE3D78-1CA0-4662-B1B9-1743D733D2AC)
 
 *تصویر ۵: منبع دادهٔ فرمِ فهرست درخواست‌ها با شرط Accepted = 0.*
 
@@ -155,7 +155,7 @@ https://developer.graphbpms.ir/inboxManager/InboxViewConfig?forwardId=100000017&
 
 کنترل «ادامه فرآیند درخواست مربوطه» با نام `ContinueProcess` در فرم سفارشی یک عملیات اتصال داده دارد. در این مرحله، پارامتر `privateToken` از کنترل «توکن احراز هویت سامانه» خوانده شده و فراخوانی API ادامه فرآیند با شماره نمونه و شماره گام انجام می‌شود.
 
-![اتصال دادهٔ اقدام ContinueProcess و تأمین پارامتر privateToken از کنترل احراز هویت سامانه.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=928FA204-32D7-498E-95AB-D1600C7AB618)
+![اتصال دادهٔ اقدام ContinueProcess و تأمین پارامتر privateToken از کنترل احراز هویت سامانه.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=78C9B357-15D0-4F0B-99BE-D0F064DF85F4)
 
 *تصویر ۶: اتصال دادهٔ اقدام ContinueProcess و تأمین پارامتر privateToken از کنترل احراز هویت سامانه.*
 
@@ -163,7 +163,7 @@ https://developer.graphbpms.ir/inboxManager/InboxViewConfig?forwardId=100000017&
 
 در مرحلهٔ «تغییر وضعیت درخواست»، منبع داده با نام `update received request` در یک Service Task پس از ادامه فرآیند فراخوانی می‌شود تا با کلید رکورد ورودی، وضعیت رکورد را از حالت منتظر خارج کند.
 
-![انتخاب Provider تغییر وضعیت درخواست در ServiceTask پس از ادامهٔ فرآیند.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=16F05179-98FD-4AB3-8822-7342C5995F21)
+![انتخاب Provider تغییر وضعیت درخواست در ServiceTask پس از ادامهٔ فرآیند.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=867406C1-0D31-4704-B111-54C1F98C0C85)
 
 *تصویر ۷: انتخاب Provider تغییر وضعیت درخواست در ServiceTask پس از ادامهٔ فرآیند.*
 
@@ -171,6 +171,6 @@ https://developer.graphbpms.ir/inboxManager/InboxViewConfig?forwardId=100000017&
 
 نمای اجرایی فرم سفارشی برای هر ردیف، شناسهٔ درخواست، شناسهٔ گام فرآیند، شناسهٔ نمونهٔ فرآیند، عنوان، توضیحات و دکمهٔ «قبول درخواست» دارد. این دکمه پس از احراز هویت، شماره نمونه و گام را به عملیات ادامه ارسال می‌کند و ServiceTask با تغییر مقدار `Accepted` از صفر به یک، ردیف را از درخواست‌های منتظر خارج می‌سازد.
 
-![نمای اجرایی جدول درخواست‌های سفارشی با شناسهٔ درخواست، شماره گام، شماره نمونه و دکمهٔ قبول درخواست.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3078130A-7CE1-43EF-9F33-C5ECEBF162F9)
+![نمای اجرایی جدول درخواست‌های سفارشی با شناسهٔ درخواست، شماره گام، شماره نمونه و دکمهٔ قبول درخواست.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=63801945-06A7-444C-BD27-93BEE42673F9)
 
 *تصویر ۸: نمای اجرایی جدول درخواست‌های سفارشی با شناسهٔ درخواست، شماره گام، شماره نمونه و دکمهٔ قبول درخواست.*

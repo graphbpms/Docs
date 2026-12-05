@@ -3,19 +3,19 @@ id: 1487
 title: "معرفی Service Bus و فهرست سرویس‌های یک Provider"
 englishTitle: "Enterprise Service Bus Overview"
 category: "04-provider/service-bus-api"
-wikiPath: "1487"
-wikiUrl: "https://wiki.graphbpms.ir/1487"
+wikiPath: "1450/1486/1487"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1486/1487"
 breadcrumbs: ["مدیریت منابع داده Provider","Service Bus و انتشار API","معرفی Service Bus و فهرست سرویس‌های یک Provider"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.776Z"
 ---
 
 # معرفی Service Bus و فهرست سرویس‌های یک Provider
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `Service Bus و انتشار API` ❯ `معرفی Service Bus و فهرست سرویس‌های یک Provider`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1487](https://wiki.graphbpms.ir/1487)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1486/1487](https://wiki.graphbpms.ir/1450/1486/1487)
 
 # معرفی Service Bus و فهرست سرویس‌های یک Provider
 
@@ -28,45 +28,45 @@ updatedAt: "2026-11-22T14:11:08"
 
 تصاویر Service Bus، تنظیمات API و اسناد تولیدشده
 
-![فهرست Service Busهای یک Provider در حالت بدون رکورد؛ نقطه ورود برای افزودن سرویس جدید.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F53365B0-081D-481F-BD1A-BE4D26C44FCA)
+![فهرست Service Busهای یک Provider در حالت بدون رکورد؛ نقطه ورود برای افزودن سرویس جدید.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BB5AFCA5-3965-459D-BFE0-539A76EE92EE)
 
-![نمونه سند تولیدشده Service Bus شامل درخواست، خروجی، خطاها و دریافت Token.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5F978940-EF58-492F-841E-9A60BDF0881C)
+![نمونه سند تولیدشده Service Bus شامل درخواست، خروجی، خطاها و دریافت Token.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FA63E7F4-1B51-4D14-897C-BF3EE9A0787A)
 
-![نمای فشرده Service Bus متصل به Provider در Grid مدیریت منابع داده.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=24674780-BF54-494A-BAD7-6BF4A298EE28)
+![نمای فشرده Service Bus متصل به Provider در Grid مدیریت منابع داده.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=20E1DC5C-47FE-4D14-B8A9-AEBB1BFBF9E9)
 
-![Provider دارای چند Service Bus؛ نمایش سرویس‌های وابسته در زیر رکورد Provider.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D6AC3C64-76E6-42EB-AFAD-B9BFA658805A)
+![Provider دارای چند Service Bus؛ نمایش سرویس‌های وابسته در زیر رکورد Provider.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5BE7F59C-C7C7-4175-B408-FB7C4BD98574)
 
-![نمونه سند Service Bus از نوع GET با خروجی application/json.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=422EC7B3-80B6-4AC8-8C4B-7757F07778B8)
+![نمونه سند Service Bus از نوع GET با خروجی application/json.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=874AC140-B772-4334-B896-2120132B2860)
 
-![نمای Service Bus زیر Provider پس از پاک‌سازی نشانه‌گذاری دستی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=56A65B23-0C42-4F88-9B40-50ABD14E31CD)
+![نمای Service Bus زیر Provider پس از پاک‌سازی نشانه‌گذاری دستی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=873F9321-9F26-4421-83AF-B7148BD55F9B)
 
-![فرم Service Bus با خروجی application/json و حالت Anonymous.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=ED13A9F6-90B5-4058-A1C7-762D170DDC16)
+![فرم Service Bus با خروجی application/json و حالت Anonymous.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C9F6B1B0-55DA-4D3C-87B9-11B7AA5967A5)
 
-![فرم Service Bus با خروجی text/plain و کاربران مجاز.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=94093D77-FB0D-486C-99A1-ED2BBC75771F)
+![فرم Service Bus با خروجی text/plain و کاربران مجاز.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=EF0C877B-12AA-47A7-9676-09C17D4B27FA)
 
-![تعریف Static Input Parameter در Service Bus؛ نمونه FromUserId با مقدار ثابت.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D7442601-B11A-4949-8CF7-0E3B20F8837B)
+![تعریف Static Input Parameter در Service Bus؛ نمونه FromUserId با مقدار ثابت.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=936A1977-734F-42C0-9C61-0B486127C217)
 
-![نمای یک Service Bus متصل به Provider در Grid.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2C7DD331-04F4-498C-BAED-239C94B55D46)
+![نمای یک Service Bus متصل به Provider در Grid.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7F481F5E-DBA8-4F93-8F57-9084722FFA22)
 
-![لیست دو Service Bus مستقل روی یک Provider.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=AA56830D-22D0-457D-8FBE-EDFCDDC7AD4F)
+![لیست دو Service Bus مستقل روی یک Provider.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=706011D9-4E05-40D8-911C-644F740A8D12)
 
-![نمونه کامل سند Service Bus با بخش دریافت Token و خطاهای دسترسی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5F978940-EF58-492F-841E-9A60BDF0881C)
+![نمونه کامل سند Service Bus با بخش دریافت Token و خطاهای دسترسی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FA63E7F4-1B51-4D14-897C-BF3EE9A0787A)
 
-![فرم Service Bus با انتخاب text/plain در Response Content Type.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=94093D77-FB0D-486C-99A1-ED2BBC75771F)
+![فرم Service Bus با انتخاب text/plain در Response Content Type.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=EF0C877B-12AA-47A7-9676-09C17D4B27FA)
 
-![پنجره لیست Web Service/Service Bus برای Provider.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F53365B0-081D-481F-BD1A-BE4D26C44FCA)
+![پنجره لیست Web Service/Service Bus برای Provider.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BB5AFCA5-3965-459D-BFE0-539A76EE92EE)
 
-![نمای Service Bus زیر Provider پس از پاک‌سازی نشانه‌گذاری دستی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=56A65B23-0C42-4F88-9B40-50ABD14E31CD)
+![نمای Service Bus زیر Provider پس از پاک‌سازی نشانه‌گذاری دستی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=873F9321-9F26-4421-83AF-B7148BD55F9B)
 
-![نمونه سند استفاده از Web Service تولیدشده توسط GraphBPMS.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=422EC7B3-80B6-4AC8-8C4B-7757F07778B8)
+![نمونه سند استفاده از Web Service تولیدشده توسط GraphBPMS.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=874AC140-B772-4334-B896-2120132B2860)
 
-![Service Bus از نوع GET با خروجی application/json و Static Parameter.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=ED13A9F6-90B5-4058-A1C7-762D170DDC16)
+![Service Bus از نوع GET با خروجی application/json و Static Parameter.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C9F6B1B0-55DA-4D3C-87B9-11B7AA5967A5)
 
-![Service Bus از نوع POST با خروجی application/json.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=AA56830D-22D0-457D-8FBE-EDFCDDC7AD4F)
+![Service Bus از نوع POST با خروجی application/json.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=706011D9-4E05-40D8-911C-644F740A8D12)
 
-![لیست Service Busهای ساخته‌شده برای یک Provider.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D6AC3C64-76E6-42EB-AFAD-B9BFA658805A)
+![لیست Service Busهای ساخته‌شده برای یک Provider.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5BE7F59C-C7C7-4175-B408-FB7C4BD98574)
 
-![نمای Provider با یک Service Bus فعال در Grid.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2C7DD331-04F4-498C-BAED-239C94B55D46)
+![نمای Provider با یک Service Bus فعال در Grid.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7F481F5E-DBA8-4F93-8F57-9084722FFA22)
 
 Service Bus در این بخش لایه‌ای برای انتشار Provider به‌صورت یک API قابل مصرف است. هر Provider می‌تواند یک یا چند Service Bus / Web Service مستقل داشته باشد. هر سرویس نام، Method، نوع خروجی، دسترسی و سند مصرف خودش را دارد.
 

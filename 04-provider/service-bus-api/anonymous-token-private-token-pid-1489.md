@@ -3,19 +3,19 @@ id: 1489
 title: "Anonymous، کاربران مجاز، Token و privateToken"
 englishTitle: "Endpoint Security, Tokens & privateToken"
 category: "04-provider/service-bus-api"
-wikiPath: "1489"
-wikiUrl: "https://wiki.graphbpms.ir/1489"
+wikiPath: "1450/1486/1489"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1486/1489"
 breadcrumbs: ["مدیریت منابع داده Provider","Service Bus و انتشار API","Anonymous، کاربران مجاز، Token و privateToken"]
 priority: 3
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.318Z"
 ---
 
 # Anonymous، کاربران مجاز، Token و privateToken
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `Service Bus و انتشار API` ❯ `Anonymous، کاربران مجاز، Token و privateToken`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1489](https://wiki.graphbpms.ir/1489)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1486/1489](https://wiki.graphbpms.ir/1450/1486/1489)
 
 # Anonymous، کاربران مجاز، Token و privateToken
 

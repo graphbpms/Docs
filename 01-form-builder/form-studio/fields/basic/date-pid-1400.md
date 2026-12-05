@@ -3,19 +3,19 @@ id: 1400
 title: "Date - تاریخ"
 englishTitle: "Date Field"
 category: "01-form-builder/form-studio/fields/basic"
-wikiPath: "1400"
-wikiUrl: "https://wiki.graphbpms.ir/1400"
+wikiPath: "Form/1394/1396/1397/1400"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1396/1397/1400"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","فیلدهای فرم","فیلدهای پایه","Date - تاریخ"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.319Z"
 ---
 
 # Date - تاریخ
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `فیلدهای فرم` ❯ `فیلدهای پایه` ❯ `Date - تاریخ`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1400](https://wiki.graphbpms.ir/1400)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1396/1397/1400](https://wiki.graphbpms.ir/Form/1394/1396/1397/1400)
 
 # فیلد تاریخ — Date
 

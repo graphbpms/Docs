@@ -3,19 +3,19 @@ id: 1454
 title: "چرخه عمومی ساخت Provider"
 englishTitle: "Provider Lifecycle & Workflow"
 category: "04-provider/core-concepts"
-wikiPath: "1454"
-wikiUrl: "https://wiki.graphbpms.ir/1454"
+wikiPath: "1450/1451/1454"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1451/1454"
 breadcrumbs: ["مدیریت منابع داده Provider","آشنایی و شروع کار","چرخه عمومی ساخت Provider"]
 priority: 3
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.292Z"
 ---
 
 # چرخه عمومی ساخت Provider
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `آشنایی و شروع کار` ❯ `چرخه عمومی ساخت Provider`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1454](https://wiki.graphbpms.ir/1454)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1451/1454](https://wiki.graphbpms.ir/1450/1451/1454)
 
 # چرخه عمومی ساخت Provider
 

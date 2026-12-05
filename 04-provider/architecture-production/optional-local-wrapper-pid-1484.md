@@ -3,19 +3,19 @@ id: 1484
 title: "Wrapper محلی اختیاری"
 englishTitle: "High-Performance Local Wrapper Pattern"
 category: "04-provider/architecture-production"
-wikiPath: "1484"
-wikiUrl: "https://wiki.graphbpms.ir/1484"
+wikiPath: "1450/1480/1484"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1480/1484"
 breadcrumbs: ["مدیریت منابع داده Provider","طراحی معماری و Production","Wrapper محلی اختیاری"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.320Z"
 ---
 
 # Wrapper محلی اختیاری
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `طراحی معماری و Production` ❯ `Wrapper محلی اختیاری`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1484](https://wiki.graphbpms.ir/1484)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1480/1484](https://wiki.graphbpms.ir/1450/1480/1484)
 
 # Wrapper محلی اختیاری
 

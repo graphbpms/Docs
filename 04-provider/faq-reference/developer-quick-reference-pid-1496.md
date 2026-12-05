@@ -3,19 +3,19 @@ id: 1496
 title: "مرجع سریع توسعه‌دهنده"
 englishTitle: "Developer Quick Reference Cheat Sheet"
 category: "04-provider/faq-reference"
-wikiPath: "1496"
-wikiUrl: "https://wiki.graphbpms.ir/1496"
+wikiPath: "1450/1492/1496"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1492/1496"
 breadcrumbs: ["مدیریت منابع داده Provider","FAQ و مرجع توسعه‌دهنده","مرجع سریع توسعه‌دهنده"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.385Z"
 ---
 
 # مرجع سریع توسعه‌دهنده
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `FAQ و مرجع توسعه‌دهنده` ❯ `مرجع سریع توسعه‌دهنده`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1496](https://wiki.graphbpms.ir/1496)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1492/1496](https://wiki.graphbpms.ir/1450/1492/1496)
 
 # مرجع سریع توسعه‌دهنده
 

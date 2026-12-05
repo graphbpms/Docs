@@ -3,19 +3,19 @@ id: 1495
 title: "واژه‌نامه Provider"
 englishTitle: "Provider Terminology & Glossary"
 category: "04-provider/faq-reference"
-wikiPath: "1495"
-wikiUrl: "https://wiki.graphbpms.ir/1495"
+wikiPath: "1450/1492/1495"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1492/1495"
 breadcrumbs: ["مدیریت منابع داده Provider","FAQ و مرجع توسعه‌دهنده","واژه‌نامه Provider"]
 priority: 3
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.240Z"
 ---
 
 # واژه‌نامه Provider
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `FAQ و مرجع توسعه‌دهنده` ❯ `واژه‌نامه Provider`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1495](https://wiki.graphbpms.ir/1495)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1492/1495](https://wiki.graphbpms.ir/1450/1492/1495)
 
 # واژه‌نامه Provider
 

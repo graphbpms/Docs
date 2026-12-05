@@ -3,19 +3,19 @@ id: 1413
 title: "Button / Event - دکمه و رویداد"
 englishTitle: "Button & Event Control"
 category: "01-form-builder/form-studio/fields/layout-controls"
-wikiPath: "1413"
-wikiUrl: "https://wiki.graphbpms.ir/1413"
+wikiPath: "Form/1394/1396/1412/1413"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1396/1412/1413"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","فیلدهای فرم","کنترل‌های تعاملی و چیدمان","Button / Event - دکمه و رویداد"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.485Z"
 ---
 
 # Button / Event - دکمه و رویداد
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `فیلدهای فرم` ❯ `کنترل‌های تعاملی و چیدمان` ❯ `Button / Event - دکمه و رویداد`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1413](https://wiki.graphbpms.ir/1413)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1396/1412/1413](https://wiki.graphbpms.ir/Form/1394/1396/1412/1413)
 
 # دکمه / رویداد — Button / Event
 
@@ -25,11 +25,11 @@ updatedAt: "2026-11-22T14:11:08"
 
 تنظیمات اختصاصی دکمه مشخص می‌کنند فیلد چگونه فراخوانی شود و پیش از اجرای عملیات چه کنترل‌هایی انجام شوند.
 
-![نمای کلی تب تنظیمات اختصاصی فیلد دکمه در Form Builder GraphBPMS](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EBE99C32-ABF4-4117-BE65-953D8874765F)
+![نمای کلی تب تنظیمات اختصاصی فیلد دکمه در Form Builder GraphBPMS](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1B8FAB90-7761-4A00-AFCF-CAEFD6FE3AA5)
 
 *نمای کلی تب تنظیمات اختصاصی فیلد دکمه.*
 
-![نمای نزدیک پنل تنظیمات اختصاصی فیلد دکمه شامل Captcha، اعتبارسنجی، Confirm و Custom styles](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A858694C-687E-43B9-8EB5-6E62294E57CE)
+![نمای نزدیک پنل تنظیمات اختصاصی فیلد دکمه شامل Captcha، اعتبارسنجی، Confirm و Custom styles](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B04A435C-65FF-499D-8F83-D7BA92D4B3ED)
 
 *نمای نزدیک پنل تنظیمات اختصاصی فیلد دکمه.*
 
@@ -47,7 +47,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 **نوع عملیات** تنظیم اصلی و تعیین‌کننده فیلد دکمه است و مشخص می‌کند با فراخوانی آن چه کاری انجام شود. جزئیات هر عملیات در بخش‌های بعدی آمده است.
 
-![تنظیم نحوه اجرا و نوع عملیات فیلد دکمه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F58B48EE-E283-49E2-BD7E-7598D812DC3A)
+![تنظیم نحوه اجرا و نوع عملیات فیلد دکمه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5ACB8DBE-F73B-491A-8147-B34A8BE9687B)
 
 *تنظیم «نحوه اجرا» و انتخاب «نوع عملیات».*
 
@@ -61,7 +61,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   پایین؛
 -   Popup.
 
-![فعال‌سازی Captcha برای دکمه و تعیین نحوه نمایش آن](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DDE1992C-690C-48F3-A596-DC9F542FCB2D)
+![فعال‌سازی Captcha برای دکمه و تعیین نحوه نمایش آن](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=51865B82-3A16-48F3-A087-EB9960AC8C30)
 
 *فعال‌سازی Captcha و تعیین موقعیت نمایش آن نسبت به دکمه.*
 
@@ -75,7 +75,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   در حالت **اعتبارسنجی تمامی فیلدها**، همه فیلدهای فرم اعتبارسنجی می‌شوند.
 -   در حالت **اعتبارسنجی فیلدهای خاص**، فقط فیلدهایی که در گزینه انتخاب فیلدها برای اعتبارسنجی تعیین شده‌اند بررسی می‌شوند.
 
-![انتخاب فیلدهای خاص برای اعتبارسنجی پیش از اجرای عملیات دکمه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EF6DB612-9513-46CF-9385-FE65BF164175)
+![انتخاب فیلدهای خاص برای اعتبارسنجی پیش از اجرای عملیات دکمه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3EE7C13C-6145-40E3-B317-C0FA5F913E7F)
 
 *نمونه انتخاب فیلدهای خاص برای اعتبارسنجی پیش از اجرای عملیات.*
 
@@ -86,7 +86,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **فعال‌سازی:** قابلیت Confirm را روشن یا خاموش می‌کند.
 -   **پیام:** متن سؤال تأیید را مشخص می‌کند؛ برای مثال: «از انجام این کار اطمینان دارید؟»
 
-![فعال‌سازی Confirm و تعیین متن پیام تأیید عملیات دکمه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=26B60E02-6612-49FE-AE0A-48E501DF0AB0)
+![فعال‌سازی Confirm و تعیین متن پیام تأیید عملیات دکمه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=87717328-E661-4B54-A674-A53BCE051A7C)
 
 *فعال‌سازی Confirm و تعیین متن سؤال تأیید.*
 
@@ -105,11 +105,11 @@ updatedAt: "2026-11-22T14:11:08"
 -   **عرض:** عرض دکمه را تعیین می‌کند؛ نمونه مقادیر: 50%، 78px و auto.
 -   **ارتفاع:** ارتفاع دکمه را با همین الگو تعیین می‌کند.
 
-![تنظیم نوع دکمه و عرض و ارتفاع در بخش Custom styles](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A9B63450-C595-4653-B835-E0E6E4F9FE38)
+![تنظیم نوع دکمه و عرض و ارتفاع در بخش Custom styles](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3710C74B-919D-4B47-84E5-33C9F0C21081)
 
 *تنظیم نوع دکمه، عرض و ارتفاع.*
 
-![تنظیمات دکمه از نوع تصویر شامل انتخاب عکس و Fill و Contain و Cover](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=84BC5C7E-1C75-44FB-9C59-18DB13AF76C0)
+![تنظیمات دکمه از نوع تصویر شامل انتخاب عکس و Fill و Contain و Cover](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BC4EE5E8-B382-4C44-BBB0-EC6AE6BAFDAA)
 
 *تنظیمات اختصاصی دکمه از نوع تصویر.*
 
@@ -139,7 +139,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 وقتی **نوع عملیات** روی **اتصال داده** قرار می‌گیرد، دکمه یک Provider را اجرا می‌کند. در همین عملیات می‌توان پارامترهای ورودی، شرط اجرا و رفتارهای بعد از موفقیت یا خطا را تعیین کرد.
 
-![نمای تنظیمات عملیات اتصال داده شامل Provider و شرط اجرا و اقدامات پس از رخداد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FD76BC4B-20FA-44D9-9EA5-1FF15533B491)
+![نمای تنظیمات عملیات اتصال داده شامل Provider و شرط اجرا و اقدامات پس از رخداد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=63004519-4B8A-4FBC-A5D4-ACA8786200EF)
 
 *نمای کلی تنظیمات عملیات «اتصال داده».*
 
@@ -149,7 +149,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 با **تنظیم شرط اجرا** می‌توان اجرای Provider را مشروط کرد. اگر شرط برقرار باشد Provider اجرا می‌شود و در غیر این صورت اجرا نمی‌شود. اگر هیچ شرطی تعیین نشده باشد، Provider همیشه اجرا خواهد شد.
 
-![مقداردهی فرمولی پارامترهای Provider در عملیات اتصال داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DC9FCEB3-106A-4771-9A8C-6A3030324B68)
+![مقداردهی فرمولی پارامترهای Provider در عملیات اتصال داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E22405C4-6DCC-4E41-ACE6-472A2AD2BF3A)
 
 *مقداردهی پارامترهای Provider با فرمول‌ساز.*
 
@@ -159,7 +159,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 برای هر عملیات می‌توان شرط مستقلی تعیین کرد؛ برای مثال فقط وقتی Provider خروجی مشخصی برگرداند، آن عملیات اجرا شود. اگر شرطی تنظیم نشود، عملیات همیشه اجرا خواهد شد.
 
-![ساختار یک عملیات در اقدامات پس از پایان یا خطای رخداد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B3DDD0B8-144A-41F9-B7C3-E2B75A4CC754)
+![ساختار یک عملیات در اقدامات پس از پایان یا خطای رخداد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=25A463A5-A6F8-4D62-A6B7-9407DF7A2785)
 
 *ساختار یک عملیات در بخش اقدامات پس از رخداد.*
 
@@ -170,11 +170,11 @@ updatedAt: "2026-11-22T14:11:08"
 -   **فراخوانی عملیات:** می‌توان مجموعه‌ای از رویدادهای دیگر را انتخاب کرد و اجرای آن‌ها را روی حالت **همزمان** یا **متوالی** قرار داد.
 -   **عملیات فرم:** می‌توان ادامه عملیات پیش‌فرض را متوقف کرد، فرم جاری را بست یا همه/بخشی از فیلدها را خالی کرد.
 
-![تنظیم نمایش پیام در اقدامات پس از رخداد شامل Toast و Alert و متن فرمولی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=443E0F8B-6BC7-4360-BE14-D0F6AF60519A)
+![تنظیم نمایش پیام در اقدامات پس از رخداد شامل Toast و Alert و متن فرمولی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=18B35715-3806-4895-B739-CC3B413B564C)
 
 *تنظیم نمایش پیام در یک عملیات پس از رخداد.*
 
-![تنظیم عملیات فرم شامل جلوگیری از ادامه عملیات پیش‌فرض و بستن و خالی کردن فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A2C32F18-3C54-4767-A9D9-76BEEDCBBC96)
+![تنظیم عملیات فرم شامل جلوگیری از ادامه عملیات پیش‌فرض و بستن و خالی کردن فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=653F33E2-F928-4A39-A017-4FB0C4FBD4AE)
 
 *گزینه‌های بخش «عملیات فرم» در اقدامات پس از رخداد.*
 
@@ -196,11 +196,11 @@ updatedAt: "2026-11-22T14:11:08"
 
 وقتی در انتصاب‌ها یک Sub Form انتخاب شده باشد، گزینه‌ای برای خالی‌کردن داده‌های قبلی نمایش داده می‌شود. اگر این گزینه غیرفعال باشد، رکوردهای جدید به رکوردهای قبلی Sub Form اضافه می‌شوند. اگر فعال باشد، ابتدا رکوردهای قبلی حذف و سپس رکوردهای جدید اضافه خواهند شد.
 
-![نمونه انتصاب خروجی Provider به فیلدهای داخل Sub Form و تنظیم خالی کردن داده‌های قبلی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=061E5149-8258-4FE5-AFC8-C183AEAE86D9)
+![نمونه انتصاب خروجی Provider به فیلدهای داخل Sub Form و تنظیم خالی کردن داده‌های قبلی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=70BC7BB0-CAB4-48E5-BD9F-AF2BCFF47059)
 
 *نمونه پیکربندی انتصاب خروجی Provider به Sub Form.*
 
-![نمای نزدیک تنظیمات انتصاب خروجی Provider به Sub Form شامل خروجی، Index، فیلد مقصد و گزینه خالی‌کردن رکوردها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FDEA0F00-F10D-48AF-BA2A-62260A9AC6A8)
+![نمای نزدیک تنظیمات انتصاب خروجی Provider به Sub Form شامل خروجی، Index، فیلد مقصد و گزینه خالی‌کردن رکوردها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=421D86EA-39CD-422C-85A8-D675BCD0DB88)
 
 *نمای نزدیک تنظیمات انتصاب خروجی به Sub Form.*
 
@@ -210,7 +210,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 عملیات **باز شدن فرم/نگهدارنده (کانتینر)** بر اساس انتخاب طراح فرم، یک فرم یا یک نگهدارنده Popup داخل فرم جاری را نمایش می‌دهد.
 
-![انتخاب نوع باز شدن بین فرم و پاپ‌آپ نگهدارنده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=84B662F0-7E85-4C7A-9B55-59882BEBB587)
+![انتخاب نوع باز شدن بین فرم و پاپ‌آپ نگهدارنده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B3BFC02E-A80B-4E2C-99D9-F444D1CEBE11)
 
 *انتخاب نوع باز شدن: فرم یا Popup نگهدارنده.*
 
@@ -223,7 +223,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **نوع باز کردن فرم:** بین **Popup** و **Page** انتخاب می‌شود. در حالت Page، فرم در تب جدید باز می‌شود.
 -   **شناسه رکورد فرم:** وقتی نوع نمایش **ویرایش** یا **نمایش** باشد، شناسه رکوردی که باید باز شود در این گزینه تعیین می‌شود.
 
-![تنظیمات انتخاب فرم و نوع نمایش و نحوه باز شدن و شناسه رکورد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CAD55450-B4BF-4EB7-9EF5-2572CE5CEBF6)
+![تنظیمات انتخاب فرم و نوع نمایش و نحوه باز شدن و شناسه رکورد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=951F7587-6D39-4287-B217-5DB44511EE9B)
 
 *تنظیمات اصلی بازکردن یک فرم.*
 
@@ -232,7 +232,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **اندازه سفارشی:** با فعال‌کردن آن می‌توان اندازه Popup را تعیین کرد؛ در غیر این صورت سامانه اندازه پیش‌فرض را در نظر می‌گیرد.
 -   **عنوان سفارشی Popup:** در صورت نیاز عنوان Popup را مشخص می‌کند.
 
-![تنظیم اندازه سفارشی و عنوان سفارشی Popup فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2810B1E7-56E6-4C23-83FA-87AE4919C85B)
+![تنظیم اندازه سفارشی و عنوان سفارشی Popup فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4DE98C96-9E42-4E31-BC08-AE2FA8EAAF54)
 
 *تنظیمات نمایش Popup فرم.*
 
@@ -245,13 +245,13 @@ updatedAt: "2026-11-22T14:11:08"
 
 برای ارسال داده به فرم مقصد می‌توان در بخش **ارسال پارامتر به فرم** مجموعه‌ای از پارامترها تعریف کرد. هر پارامتر یک نام و یک مقدار فرمولی دارد. این قابلیت هم در حالت Popup و هم در حالت Page در دسترس است و فرم مقصد می‌تواند پارامترهای ارسال‌شده را دریافت کند.
 
-![تعریف نام و مقدار فرمولی پارامتر برای ارسال به فرم مقصد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A470D7D4-47B2-48B3-B966-C0B9A1FFAADB)
+![تعریف نام و مقدار فرمولی پارامتر برای ارسال به فرم مقصد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C76FF5EA-756D-4DDC-9329-4C3FD77B6A97)
 
 *تعریف پارامترهای ارسالی به فرم مقصد.*
 
 بخش **افزودن Query string به URL صفحه فرم** فقط زمانی فعال است که فرم در حالت **Page** باز شود. در این حالت می‌توان Query String موردنظر را به URL صفحه فرم اضافه کرد. این قابلیت در حالت Popup در دسترس نیست.
 
-![افزودن Query String فرمولی به URL صفحه فرم در حالت Page](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8FB6B3FF-7C6A-459F-91B0-22239B3581F3)
+![افزودن Query String فرمولی به URL صفحه فرم در حالت Page](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9AD7836B-CD15-441F-B8AB-352A95441048)
 
 *تعریف Query String برای حالت Page.*
 
@@ -275,7 +275,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 در عملیات **گزارش**، گزینه **گزارش مورد نظر** گزارش مقصد را مشخص می‌کند.
 
-![انتخاب گزارش موردنظر برای عملیات گزارش](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3751C99F-AC26-4C32-BB23-0D029F899F5D)
+![انتخاب گزارش موردنظر برای عملیات گزارش](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B2705AED-82C7-43DC-8241-A3B52CD447A0)
 
 *انتخاب گزارش موردنظر.*
 
@@ -286,7 +286,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 مقداردهی هر پارامتر زمانی فعال می‌شود که گزینه **تنظیم پارامتر** مربوط به همان پارامتر فعال شود. سپس فرمول‌ساز نمایش داده می‌شود و مقدار می‌تواند از مواردی مانند مقدار ثابت، مقدار سیستمی و کنترل ساخته شود. اگر هیچ مقداری در فرمول‌ساز قرار نگیرد، مقدار null در نظر گرفته می‌شود.
 
-![فعال‌سازی تنظیم پارامتر گزارش و مقداردهی آن با Formula Builder](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EA03997B-E567-4BE1-A00B-C6EFD1B56304)
+![فعال‌سازی تنظیم پارامتر گزارش و مقداردهی آن با Formula Builder](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=881C04D9-08E0-4B00-A36D-95B9B40D86FD)
 
 *تنظیم فرمولی پارامترهای منابع گزارش.*
 
@@ -300,7 +300,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **نوع خروجی:** یکی از PDF، HTML، CSV یا JPG.
 -   **نام فایل:** به‌صورت فرمولی تعیین می‌شود و می‌تواند ترکیبی از مقدار ثابت، مقدار سیستمی و موارد مشابه باشد.
 
-![تنظیم گزارش و قالب چاپ و پارامترها و نوع خروجی و نام فایل](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=82D83579-6996-4E87-BF49-90DECE12719B)
+![تنظیم گزارش و قالب چاپ و پارامترها و نوع خروجی و نام فایل](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CAA8AE9B-BBA8-4534-A8E6-0F6A03FF3558)
 
 *تنظیمات عملیات «قالب چاپ».*
 
@@ -318,7 +318,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 در بخش **پارامترهای فرآیند** می‌توان پارامترها را با همان منطق فرمولی پارامترهای Provider مقداردهی کرد. بخش‌های **اقدامات پس از پایان رخداد** و **اقدامات پس از خطا در رخداد** فقط در حالت سرویس نمایش داده می‌شوند و همان ساختار عملیات اتصال داده را دارند. بنابراین در هر اقدام می‌توان شرط اجرا تعیین کرد، پیام Toast یا Alert با متن فرمولی نمایش داد، کاربر را به URL فرمولی هدایت کرد، رخدادهای دیگر را به‌صورت همزمان یا متوالی فراخوانی کرد، عملیات فرم را کنترل کرد و خروجی را به فیلدها انتصاب داد.
 
-![تنظیم فرآیند و عنوان و نحوه شروع و Target و پارامترها و اقدامات پس از رخداد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=45E14FEB-E3FE-4F17-8619-524602104D29)
+![تنظیم فرآیند و عنوان و نحوه شروع و Target و پارامترها و اقدامات پس از رخداد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=292F90AF-2CD1-45C9-B33E-63BA9B52525E)
 
 *تنظیمات عملیات «شروع فرآیند».*
 
@@ -338,7 +338,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 Result\[0\].Id
 
-![تنظیم مدل تصمیم و Decision و پارامترهای DMN و اقدامات پس از رخداد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CBCE8E04-1087-41D9-A9CA-F07B540B9AC0)
+![تنظیم مدل تصمیم و Decision و پارامترهای DMN و اقدامات پس از رخداد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D20D3B80-3F18-4C1D-B21E-83C584D754F1)
 
 *تنظیمات عملیات «مدل تصمیم».*
 
@@ -351,7 +351,7 @@ Result\[0\].Id
 -   **انتخاب رویه‌های اطلاع‌رسانی:** رویه‌های موردنظر را انتخاب می‌کند. اگر هیچ رویه‌ای انتخاب نشود، رویه‌های پیش‌فرض سیستم در نظر گرفته خواهند شد.
 -   **پارامترها:** پارامترهای رویه‌های انتخاب‌شده را مقداردهی می‌کند. هر رویه پارامترهای خودش را دارد. کاربران و نقش‌هایی که قرار است اعلان برای آن‌ها ارسال شود نیز در همین بخش مقداردهی می‌شوند. مقدارها به‌صورت فرمولی تنظیم می‌شوند.
 
-![مقداردهی فرمولی پارامترهای رویه اطلاع‌رسانی و گیرنده اعلان](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C8368A93-EE4E-4683-ADFD-BA03A64EF65F)
+![مقداردهی فرمولی پارامترهای رویه اطلاع‌رسانی و گیرنده اعلان](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7C9B8E76-C66A-49CF-8386-AF311DE42068)
 
 *نمونه مقداردهی پارامترهای رویه اطلاع‌رسانی.*
 
@@ -361,11 +361,11 @@ Result\[0\].Id
 -   **محتوا:** بدنه اصلی اعلان به‌صورت فرمولی؛
 -   **URL:** آدرسی که دریافت‌کننده با کلیک روی اعلان به آن هدایت می‌شود، به‌صورت فرمولی.
 
-![تنظیم رویه اطلاع‌رسانی و موضوع و محتوا و URL اعلان](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DAA05F1E-3492-45AC-ADD0-820B1FC77491)
+![تنظیم رویه اطلاع‌رسانی و موضوع و محتوا و URL اعلان](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=16EF7167-0213-4EDE-B034-40C9A1416A72)
 
 *تنظیمات عملیات «ارسال اعلان».*
 
-**اقدامات پس از پایان رخداد** و **اقدامات پس از خطا در رخداد** همان منطق عملیات اتصال داده را دارند. در هر اقدام می‌توان شرط تعیین کرد، پیام Toast یا Alert با متن فرمولی نمایش داد، به URL فرمولی هدایت کرد، رخدادهای دیگر را به‌صورت همزمان یا متوالی فراخوانی کرد و عملیات فرم را کنترل کرد. دو تفاوت این عملیات:
+**اقدامات پس از پایان رخداد** و **اقدامات پس از خطا در رخداد** همان منطق عملیات اتصال داده را دارند. در هر اقدام می‌توان شرط تعیین کرد، پیام Toast یا Alert با متن فرمولی نمایش داد، به URL فرمولی هدایت کرد، رخدادهای دیگر را به‌صورت همزمان یا متوالی فراخوانی کرد و عملیات ��رم را کنترل کرد. دو تفاوت این عملیات:
 
 -   قابلیت **انتصاب به فیلد** وجود ندارد؛
 -   از خروجی عملیات ارسال اعلان در این بخش استفاده نمی‌شود.
@@ -378,7 +378,7 @@ Result\[0\].Id
 
 در عملیات **URL**، آدرس مقصد به‌صورت فرمولی تعیین می‌شود. گزینه **Target** مشخص می‌کند مقصد روی صفحه فعلی باز شود یا در تب جدید مرورگر.
 
-![تنظیم URL فرمولی و Target برای عملیات URL](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A54DF7F8-09AD-4A55-92FA-B50F5F57A93E)
+![تنظیم URL فرمولی و Target برای عملیات URL](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=63400AE1-7A03-48B9-99F7-765AAC0DBFC4)
 
 *تنظیم URL مقصد و Target.*
 
@@ -393,11 +393,11 @@ Result\[0\].Id
 
 در حالت Toast، رنگ پیام می‌تواند سبز، زرد، قرمز، آبی یا سفارشی باشد.
 
-![تنظیم پیام Toast و انتخاب رنگ سبز و زرد و قرمز و آبی یا سفارشی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B6AAF876-082E-4A05-A018-E6247A94168A)
+![تنظیم پیام Toast و انتخاب رنگ سبز و زرد و قرمز و آبی یا سفارشی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E179743B-1C55-4869-8652-F9F35C037FE3)
 
 *تنظیم حالت Toast و رنگ پیام.*
 
-![تنظیم نمایش پیام به صورت Alert و تعیین متن فرمولی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3FFA7036-9EA7-4A83-8029-F9EFAD09625B)
+![تنظیم نمایش پیام به صورت Alert و تعیین متن فرمولی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=739A5036-D852-4B17-BB56-0649FD44226B)
 
 *تنظیم نمایش پیام به‌صورت Alert.*
 
@@ -409,7 +409,7 @@ Result\[0\].Id
 
 در عملیات **بسته شدن فرم/نگهدارنده (کانتینر)**، گزینه **نوع بستن** تعیین می‌کند فرم فعلی بسته شود یا یک نگهدارنده مشخص در فرم جاری بسته شود.
 
-![انتخاب فرم به عنوان نوع بستن در عملیات بسته شدن فرم و نگهدارنده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=732DCD6F-422A-42AE-974A-60A94C36E4E7)
+![انتخاب فرم به عنوان نوع بستن در عملیات بسته شدن فرم و نگهدارنده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3A434C89-A8C4-4244-A5EC-C8C8615FB5FD)
 
 *بستن فرم جاری.*
 
@@ -417,7 +417,7 @@ Result\[0\].Id
 
 > **نکته:** نگهدارنده انتخاب‌شده باید حتماً در حالت Popup باشد.
 
-![انتخاب نگهدارنده پاپ‌آپی برای بسته شدن](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F2734021-74F2-41F1-A2B6-BC3676A0039B)
+![انتخاب نگهدارنده پاپ‌آپی برای بسته شدن](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=92379517-926B-4B5D-A890-768B84B5085D)
 
 *انتخاب نگهدارنده Popup برای بسته‌شدن.*
 
@@ -430,17 +430,17 @@ Result\[0\].Id
 1.  در حالت **خالی کردن تمامی فیلدها**، همه فیلدهای فرم خالی می‌شوند.
 2.  در حالت **خالی کردن فیلدهای خاص**، فقط فیلدهایی که در گزینه انتخاب فیلدها برای خالی کردن مشخص شده‌اند خالی می‌شوند.
 
-![تنظیم خالی کردن همه فیلدهای فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3A2DF06C-E408-4594-99D1-F2ABB844301C)
+![تنظیم خالی کردن همه فیلدهای فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=ADB3E395-E1E5-4631-9912-3DA983E8E3D4)
 
 *خالی‌کردن تمامی فیلدهای فرم.*
 
-![انتخاب فیلدهای خاص برای خالی کردن فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=07B3CD62-A4CB-4D62-A698-96E36776FFAA)
+![انتخاب فیلدهای خاص برای خالی کردن فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=918FFC46-D634-4C1C-8DCA-BCF291BDD445)
 
 *انتخاب فیلدهای خاص برای خالی‌کردن.*
 
 اگر نوع خالی‌کردن روی **Popup (نگهدارنده)** باشد، همان دو انتخاب برای نگهدارنده وجود دارد: خالی‌کردن همه فیلدها یا فقط فیلدهای خاص انتخاب‌شده.
 
-![انتخاب نگهدارنده پاپ‌آپی برای عملیات خالی کردن](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=97357E01-7CEC-4618-8D65-1246CA46C9A2)
+![انتخاب نگهدارنده پاپ‌آپی برای عملیات خالی کردن](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2410DBED-CF6C-429D-BFE3-3FD7BEE4A766)
 
 *تنظیم خالی‌کردن یک نگهدارنده Popup.*
 

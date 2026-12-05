@@ -3,19 +3,19 @@ id: 1490
 title: "Static Backend Parameters و قرارداد ورودی API"
 englishTitle: "Static Backend Parameters & Contracts"
 category: "04-provider/service-bus-api"
-wikiPath: "1490"
-wikiUrl: "https://wiki.graphbpms.ir/1490"
+wikiPath: "1450/1486/1490"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1486/1490"
 breadcrumbs: ["مدیریت منابع داده Provider","Service Bus و انتشار API","Static Backend Parameters و قرارداد ورودی API"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.319Z"
 ---
 
 # Static Backend Parameters و قرارداد ورودی API
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `Service Bus و انتشار API` ❯ `Static Backend Parameters و قرارداد ورودی API`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1490](https://wiki.graphbpms.ir/1490)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1486/1490](https://wiki.graphbpms.ir/1450/1486/1490)
 
 # Static Backend Parameters و قرارداد ورودی API
 

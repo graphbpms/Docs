@@ -3,19 +3,19 @@ id: 1628
 title: "API و Custom JavaScript فرآیند"
 englishTitle: "Process API & Custom JavaScript Engine"
 category: "02-process/integration-api"
-wikiPath: "1628"
-wikiUrl: "https://wiki.graphbpms.ir/1628"
+wikiPath: "Process/1627/1628"
+wikiUrl: "https://wiki.graphbpms.ir/Process/1627/1628"
 breadcrumbs: ["مدیریت و مدل‌سازی فرآیندها","توسعه و یکپارچه‌سازی","API و Custom JavaScript فرآیند"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.276Z"
 ---
 
 # API و Custom JavaScript فرآیند
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت و مدل‌سازی فرآیندها` ❯ `توسعه و یکپارچه‌سازی` ❯ `API و Custom JavaScript فرآیند`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1628](https://wiki.graphbpms.ir/1628)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Process/1627/1628](https://wiki.graphbpms.ir/Process/1627/1628)
 
 # مرجع فنی Process — API و Custom JS
 
@@ -25,7 +25,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 اگر هدف فقط شروع فرآیند از فرم است، در تنظیمات اختصاصی فیلد دکمه، نوع عملیات را «شروع فرآیند» قرار دهید. فرآیند مقصد، عنوان نمونه و پارامترها را تنظیم کنید. عنوان می‌تواند از مقدار ثابت، مقدار سیستمی، کنترل، Query String یا پارامتر فرم ترکیب شود. نحوهٔ شروع «معمولی» یا «به‌صورت سرویس» و Target بازشدن فرم نیز در همین بخش تعیین می‌شوند.
 
-![شروع فرآیند از فیلد دکمه؛ انتخاب مقصد، ساخت عنوان، نوع شروع، Target و افزودن پارامتر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4D2636B7-9BB3-49DB-8BAE-BFF2E1F4FFAC)
+![شروع فرآیند از فیلد دکمه؛ انتخاب مقصد، ساخت عنوان، نوع شروع، Target و افزودن پارامتر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A9670695-E8FD-440B-82B9-CDE94AFDE30C)
 
 آغاز به‌صورت سرویس برای مدلی است که تا پایان به گام انتظار نرسد. UserTask، GraphMobileTask، ReceiveTask، TimerIntermediateCatchEvent، SignalIntermediateCatchEvent و CallActivityTask در راهنمای این مسیر به‌عنوان گام‌های بازدارنده ذکر شده‌اند. انتخاب حالت سرویس، انتظار واقعی مدل را حذف نمی‌کند.
 
@@ -119,7 +119,7 @@ VerboseLevel شکل جزئیات پاسخ را تغییر می‌دهد. `HasErr
 | 1 | Lite | آرایهٔ Name/Value با تبدیل رشتهٔ JSON به Object/Array در صورت امکان |
 | 0 | BoostLite | Dictionary از نام به مقدار، با رفتار تبدیل Lite |
 
-راهنمای helper مقدار `null` را معادل پیش‌فرض Full معرفی می‌کند، اما پیاده‌سازی JavaScript فقط مقدار را عبور می‌دهد و خود آن را به 6 تبدیل نمی‌کند. این پیش‌فرض به قرارداد سرور وابسته است؛ برای نتیجهٔ قابل اتکا 6 را صریح بفرستید. تفاوت Lite و PlainLite در نمونهٔ مقدار سادهٔ «1» دیده نمی‌شود؛ آن را با یک رشتهٔ JSON معتبر جداگانه آزمون کنید.
+راهنمای helper مقدار `null` را معادل پیش‌فرض Full معرفی می‌کند، اما پیاده‌سازی JavaScript فقط مقدار ��ا عبور می‌دهد و خود آن را به 6 تبدیل نمی‌کند. این پیش‌فرض به قرارداد سرور وابسته است؛ برای نتیجهٔ قابل اتکا 6 را صریح بفرستید. تفاوت Lite و PlainLite در نمونهٔ مقدار سادهٔ «1» دیده نمی‌شود؛ آن را با یک رشتهٔ JSON معتبر جداگانه آزمون کنید.
 
 ### سطح 6
 
@@ -766,10 +766,10 @@ result = true;
 
 در مدیریت منبع دادهٔ REST، محل پارامتر، نام، مقدار ثابت و نوع داده در ستون‌های مستقل قرار دارند. نمونهٔ فراخوانی شروع فرآیند، `privateToken` را در `header` و `ProcessGroup` را در `body` تعریف می‌کند. نوع محتوا `application/json; charset=utf-8` است. منوی نوع، گزینه‌هایی مانند String، Int32، Boolean، DateTime، Guid، Complex و File دارد؛ نوع نهایی باید از قرارداد سرویس گرفته شود.
 
-![تعریف پارامترهای REST برای فراخوانی سرویس؛ privateToken در header و ProcessGroup در body.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F970AD83-27FF-4C80-B6D4-3C2DA0B87CF1)
+![تعریف پارامترهای REST برای فراخوانی سرویس؛ privateToken در header و ProcessGroup در body.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CEED5656-1379-4924-8D83-8F1133C439C4)
 
 ## پارامترهای قرارداد RunProcess
 
 در نمونهٔ آموزشی، مسیر `/Process/RunProcess` با نام‌های `ProcessGroup`، `Process`، `RoleID`، `UserID`، `RunType`، `Variables` و `ProcessTitle` آمده است. مقدار نمونهٔ `RunType` برابر `500002` است. این تصویر نمونهٔ مسیر داخلی `/Process/RunProcess` را نشان می‌دهد. برای آغاز پیام از مقدار نام‌دار `RunProcessType.MessageStartEvent` استفاده می‌شود. شروع با گروه، نسخهٔ فعال همان گروه را هدف می‌گیرد و Variables باید صریح ارسال شود. قرارداد `/SharedApi` و helper فرم را با این نمونه یکی نگیرید؛ [مرجع شروع در Context فرم](#technical-helper-start) و [سرویس‌های عمومی](#technical-public-api)، نام ورودی‌ها، احراز هویت و سطوح خروجی جاری را جدا توضیح می‌دهند. شناسه‌های عددی تصویر متعلق به نمونهٔ آموزشی‌اند.
 
-![نمونهٔ یادداشت قرارداد فراخوانی RunProcess با پارامترهای فرآیند، کاربر، نقش، متغیرها و عنوان.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E3F13320-161B-4961-9348-749B871B253E)
+![نمونهٔ یادداشت قرارداد فراخوانی RunProcess با پارامترهای فرآیند، کاربر، نقش، متغیرها و عنوان.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4D60F491-2A1F-4E2F-BFA5-76C3629AB26A)

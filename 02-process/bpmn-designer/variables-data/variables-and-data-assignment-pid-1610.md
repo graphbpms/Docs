@@ -3,19 +3,19 @@ id: 1610
 title: "Variableها و انتساب داده"
 englishTitle: "Process Variables & Data Mapping"
 category: "02-process/bpmn-designer/variables-data"
-wikiPath: "1610"
-wikiUrl: "https://wiki.graphbpms.ir/1610"
+wikiPath: "Process/1601/1609/1610"
+wikiUrl: "https://wiki.graphbpms.ir/Process/1601/1609/1610"
 breadcrumbs: ["مدیریت و مدل‌سازی فرآیندها","طراحی و مدل‌سازی فرآیند","داده‌ها و متغیرهای فرآیند","Variableها و انتساب داده"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.159Z"
 ---
 
 # Variableها و انتساب داده
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت و مدل‌سازی فرآیندها` ❯ `طراحی و مدل‌سازی فرآیند` ❯ `داده‌ها و متغیرهای فرآیند` ❯ `Variableها و انتساب داده`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1610](https://wiki.graphbpms.ir/1610)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Process/1601/1609/1610](https://wiki.graphbpms.ir/Process/1601/1609/1610)
 
 # استودیو — Variableها و انتساب داده
 
@@ -23,7 +23,7 @@ Variable واسطه انتقال داده میان گام‌هاست. از Toolb
 
 ## مدیریت Variableهای Process
 
-![مدیریت Variableها با دسته‌های سیستمی و فرآیندی، جستجو و مقدار](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8AD8B68B-91CC-455F-9A85-FD278DA7770A)
+![مدیریت Variableها با دسته‌های سیستمی و فرآیندی، جستجو و مقدار](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=372F1260-1A91-4CB7-800A-FD4A5B4163D9)
 
 1.  «متغیر جدید» را بزنید.
 2.  عنوان قابل فهم و نام متغیر را وارد کنید؛ نمونه عنوان `perm` و نام `@@perm` است.
@@ -31,7 +31,7 @@ Variable واسطه انتقال داده میان گام‌هاست. از Toolb
 4.  «ذخیره متغیر» را بزنید و فهرست را بررسی کنید.
 5.  برای استفاده از متغیر به عنوان خروجی یک Node، بخش تنظیمات خروجی آن Node را روی «متغیر» بگذارید و Variable را انتخاب کنید.
 
-![پنجره جزئیات Variable شامل عنوان، نام و مقدار اولیه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7F7825B2-F850-4F1F-B260-D9284BF19B0C)
+![پنجره جزئیات Variable شامل عنوان، نام و مقدار اولیه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1F201313-9B79-4B59-B1ED-512833A1E59C)
 
 جستجوی کل جدول، فیلتر زیر ستون‌ها، انتخاب ردیف و صفحه‌بندی در فهرست وجود دارد. دکمه‌های «تأیید» و «بستن» مربوط به پنجره مدیریت‌اند؛ «ذخیره متغیر» مربوط به جزئیات Variable است. نام Variable و مسیر داده آن را با عنوان نمایشی اشتباه نگیرید.
 
@@ -144,7 +144,7 @@ Variable واسطه انتقال داده میان گام‌هاست. از Toolb
 
 «تنظیمات عنوان اختیاری» عنوان اختصاصی نمونه را برای مرحله تعیین می‌کند. عنوان واردشده از گام بعدی قابل مشاهده است. با فعال بودن «افزودن به ادامه عنوان قبل»، متن به عنوان قبلی متصل می‌شود؛ فاصله یا جداکننده را صریح در متن وارد کنید و به ایجاد خودکار خط جدید متکی نباشید. در حالت غیرفعال، عنوان جایگزین می‌شود. عنوان اختیاری همان ProcessCreationTitle است؛ Variableهای در دسترس تا پیش از اجرای گام جاری قابل استفاده‌اند و نباید خروجی هنوز تولیدنشده همین گام را برای آن فرض کرد.
 
-![تنظیم عنوان اختیاری و افزودن متن دارای Variable به عنوان قبلی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=38E20A8A-03F4-4138-AF4A-8B1248E10E94)
+![تنظیم عنوان اختیاری و افزودن متن دارای Variable به عنوان قبلی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=16292D87-B0E4-4C0C-B447-2E329F28B78E)
 
 برای درج داده در متن از قالب‌های زیر استفاده کنید. وجود علامت Pipe در ابتدا و انتهای هر ارجاع الزامی است.
 
@@ -160,7 +160,7 @@ Variable واسطه انتقال داده میان گام‌هاست. از Toolb
 
 «تنظیمات اعلان شرح ارجاع» نیز متن متغیردار را می‌پذیرد و نوع شرح ارجاع سفارشی دارد؛ نمونه تصویر «اخطار» است. شرح ارجاع مربوط به گام را فعال و متن و نوع آن را تعیین کنید.
 
-![شرح ارجاع سفارشی با داده Variable و نوع اخطار](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DCAD4028-431F-4AB4-950D-A90A55EF14DB)
+![شرح ارجاع سفارشی با داده Variable و نوع اخطار](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=193FCE4E-0DC2-4C96-BF03-928D3E93977C)
 
 عنوان اجرای Process، عنوان Node و شرح ارجاع سه تنظیم مستقل‌اند. شرح نوشته‌شده توسط کاربر در فرم نیز تنظیم دریافت و نمایش خود را در User Task دارد.
 

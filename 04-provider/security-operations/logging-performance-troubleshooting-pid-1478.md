@@ -3,19 +3,19 @@ id: 1478
 title: "Logging، Performance و Troubleshooting"
 englishTitle: "Telemetry, Execution Logs & Profiling"
 category: "04-provider/security-operations"
-wikiPath: "1478"
-wikiUrl: "https://wiki.graphbpms.ir/1478"
+wikiPath: "1450/1474/1478"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1474/1478"
 breadcrumbs: ["مدیریت منابع داده Provider","امنیت، دسترسی و عملیات","Logging، Performance و Troubleshooting"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.324Z"
 ---
 
 # Logging، Performance و Troubleshooting
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `امنیت، دسترسی و عملیات` ❯ `Logging، Performance و Troubleshooting`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1478](https://wiki.graphbpms.ir/1478)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1474/1478](https://wiki.graphbpms.ir/1450/1474/1478)
 
 # Logging، Performance و Troubleshooting
 

@@ -3,19 +3,19 @@ id: 1002587
 title: "محدودیت نرخ درخواست (Rate Limit) در Service Bus پرووایدر"
 englishTitle: "محدودیت نرخ درخواست (Rate Limit) در Service Bus پرووایدر"
 category: "04-provider/service-bus-api"
-wikiPath: "rate-limit--service-bus"
-wikiUrl: "https://wiki.graphbpms.ir/rate-limit--service-bus"
+wikiPath: "1450/1486/rate-limit--service-bus"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1486/rate-limit--service-bus"
 breadcrumbs: ["مدیریت منابع داده Provider","Service Bus و انتشار API","محدودیت نرخ درخواست (Rate Limit) در Service Bus پرووایدر"]
 priority: 6
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.458Z"
 ---
 
 # محدودیت نرخ درخواست (Rate Limit) در Service Bus پرووایدر
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `Service Bus و انتشار API` ❯ `محدودیت نرخ درخواست (Rate Limit) در Service Bus پرووایدر`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/rate-limit--service-bus](https://wiki.graphbpms.ir/rate-limit--service-bus)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1486/rate-limit--service-bus](https://wiki.graphbpms.ir/1450/1486/rate-limit--service-bus)
 
 # محدودیت نرخ درخواست (Rate Limit) در Service Bus پرووایدر
 
@@ -66,7 +66,7 @@ Rate Limit برای هر Service Bus به‌صورت مستقل تنظیم می�
 6.  در صورت نیاز، **پیام خطای سفارشی** را بنویسید.
 7.  روی **ذخیره** کلیک کنید.
 
-![فرم پیکربندی محدودیت نرخ درخواست در Service Bus پرووایدر.](https://portal.graphbpms.ir/Archive/GetFile?id=3797A98F-193A-47A8-A1E8-B3D95514DD77)
+![فرم پیکربندی محدودیت نرخ درخواست در Service Bus پرووایدر.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4BF5EB0E-ACD1-44BD-ACD6-F3F7093D6F60)
 
 *فرم پیکربندی تنظیمات محدودیت نرخ درخواست (Rate Limit) در وب‌سرویس‌های منبع داده (Provider).*
 
@@ -119,7 +119,7 @@ Rate Limit برای هر Service Bus به‌صورت مستقل تنظیم می�
 وضعیت محدودیت نرخ درخواست: غیر فعال (بدون محدودیت)
 ```
 
-![نمایش مشخصات Rate Limit در سند تولیدشده Service Bus پرووایدر.](https://portal.graphbpms.ir/Archive/GetFile?id=9B71F451-DBBE-4951-AEF2-163D60A8AB13)
+![نمایش مشخصات Rate Limit در سند تولیدشده Service Bus پرووایدر.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3881F514-9511-4E07-AD76-EC1273BF826C)
 
 *نمایش رسمی مشخصات و مقادیر محدودیت نرخ درخواست در سند استفاده از وب‌سرویس منبع داده (Provider Document).*
 

@@ -3,19 +3,19 @@ id: 157
 title: "RunProcess"
 englishTitle: "Process Initiation API (RunProcess)"
 category: "06-services/process-execution"
-wikiPath: "157"
-wikiUrl: "https://wiki.graphbpms.ir/157"
+wikiPath: "modules/services"
+wikiUrl: "https://wiki.graphbpms.ir/modules/services"
 breadcrumbs: ["سرویس های عمومی گراف","RunProcess"]
 priority: 3
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.589Z"
 ---
 
 # RunProcess
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `سرویس های عمومی گراف` ❯ `RunProcess`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/157](https://wiki.graphbpms.ir/157)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/modules/services](https://wiki.graphbpms.ir/modules/services)
 
 # سرویس اجرای فرایند (RunProcess)
 

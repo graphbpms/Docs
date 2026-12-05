@@ -180,7 +180,6 @@
 * [فیلم های آموزش گزارش ساز دوره جدید](08-video-tutorials/new-report-tutorial-pid-205.md)
 * [آموزش ماژول میزکار (داشبورد)](08-video-tutorials/dashboard-tutorial-pid-207.md)
 * [آموزش ماژول مکان‌محور (GIS) GraphBPMS](08-video-tutorials/gis-tutorial-pid-208.md)
-* [01_GraphBPMS_Khodezhari_Shakhes_Fani_Abfa_Tehran_v1.4](08-video-tutorials/01-graphbpms-khodezhari-shakhes-fani-abfa-tehran-v1-4-pid-1002541.md)
 * [ماژول فرم ساز](08-video-tutorials/formgeneratortutorial-pid-48.md)
 * [فرم ساز](08-video-tutorials/form-builder-tutorial-pid-178.md)
 * [فیلم های آموزشی فرآیند](08-video-tutorials/process-tutorial-pid-196.md)

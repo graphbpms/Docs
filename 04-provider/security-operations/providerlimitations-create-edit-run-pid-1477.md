@@ -3,19 +3,19 @@ id: 1477
 title: "ProviderLimitations و تفاوت Create/Edit با Run"
 englishTitle: "Access Control & Execution Permissions"
 category: "04-provider/security-operations"
-wikiPath: "1477"
-wikiUrl: "https://wiki.graphbpms.ir/1477"
+wikiPath: "1450/1474/1477"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1474/1477"
 breadcrumbs: ["مدیریت منابع داده Provider","امنیت، دسترسی و عملیات","ProviderLimitations و تفاوت Create/Edit با Run"]
 priority: 3
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.316Z"
 ---
 
 # ProviderLimitations و تفاوت Create/Edit با Run
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `امنیت، دسترسی و عملیات` ❯ `ProviderLimitations و تفاوت Create/Edit با Run`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1477](https://wiki.graphbpms.ir/1477)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1474/1477](https://wiki.graphbpms.ir/1450/1474/1477)
 
 # ProviderLimitations و تفاوت Create/Edit با Run
 

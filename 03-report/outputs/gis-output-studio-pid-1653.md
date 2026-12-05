@@ -3,19 +3,19 @@ id: 1653
 title: "استودیوی خروجی مکان‌محور (GIS)"
 englishTitle: "Spatial Output Studio (GIS)"
 category: "03-report/outputs"
-wikiPath: "1653"
-wikiUrl: "https://wiki.graphbpms.ir/1653"
+wikiPath: "Report/1649/1653"
+wikiUrl: "https://wiki.graphbpms.ir/Report/1649/1653"
 breadcrumbs: ["گزارش ساز پیشرفته","خروجی‌های گزارش","استودیوی خروجی مکان‌محور (GIS)"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.432Z"
 ---
 
 # استودیوی خروجی مکان‌محور (GIS)
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `گزارش ساز پیشرفته` ❯ `خروجی‌های گزارش` ❯ `استودیوی خروجی مکان‌محور (GIS)`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1653](https://wiki.graphbpms.ir/1653)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Report/1649/1653](https://wiki.graphbpms.ir/Report/1649/1653)
 
 REPORT-06 REPORT استودیوی خروجی مکان‌محور (GIS)
 
@@ -80,7 +80,7 @@ REPORT-06 REPORT استودیوی خروجی مکان‌محور (GIS)
 
 شالوده هر گزارش نقشه در GraphBPMS بر بستر فرم‌های الکترونیک ماژول «فرم‌ساز (FormBuilder)» بنا نهاده می‌شود. برای حفظ پیوستگی کامل با سرفصل‌های پیشین گزارش‌ساز، این آموزش بر روی موجودیت محوری **«مشخصات پروژه» (موجودیت پایگاه داده: `GB_Project`)** پیاده‌سازی شده است.
 
-![محیط ثبت داده (Insert) فرم مشخصات پروژه با کنترل نقشه در GraphBPMS](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=93F8DB96-FCEF-40F5-B705-CEF8FE9054E2)
+![محیط ثبت داده (Insert) فرم مشخصات پروژه با کنترل نقشه در GraphBPMS](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4B5AD141-5876-4FB8-9EF8-E244E0645151)
 
 *محیط عملیاتی ثبت داده (Insert / Runtime View) فرم مشخصات پروژه (موجودیت GB\_Project)؛ ثبت موقعیت نقطه بر روی نقشه تهران و فیلدهای توصیفی*
 
@@ -95,15 +95,15 @@ REPORT-06 REPORT استودیوی خروجی مکان‌محور (GIS)
 
 در محیط طراحی فرم، کنترل «نقشه» از پالت ابزارهای پیشرفته به بوم افزوده شده و ویژگی‌های پایه‌ای نظیر نوع نقشه پایه و نحوه سنجش مکانی بر روی آن تنظیم می‌شود:
 
-![بوم استودیوی طراحی فرم مشخصات پروژه در FormBuilder](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FAFFE6A2-1FA3-4095-BB01-98A4C680F250)
+![بوم استودیوی طراحی فرم مشخصات پروژه در FormBuilder](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=39392939-3E50-4101-B548-00683B8F17DD)
 
 *بوم طراحی فرم مشخصات پروژه در استودیوی FormBuilder*
 
-![انتخاب فیلد نقشه در لیست فیلدهای فرم‌ساز](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1F8C6802-3390-4CC1-B7D6-AB65B5C6BDD2)
+![انتخاب فیلد نقشه در لیست فیلدهای فرم‌ساز](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0AAE7E73-70EE-4E39-A0DD-ACBF7C348409)
 
 *انتخاب فیلد موقعیت مکانی (Coordinates) در ساختار فیلدها*
 
-![تنظیمات اختصاصی کنترل نقشه در فرم‌ساز](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4375A312-BBA1-484A-8059-42833A090BC5)
+![تنظیمات اختصاصی کنترل نقشه در فرم‌ساز](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0330D6C3-DAE4-4192-9594-50670E99BBFC)
 
 *تنظیمات اختصاصی کنترل نقشه (نقشه پایه Google Map و اندازه‌گیری نقطه)*
 
@@ -155,11 +155,11 @@ REPORT-06 REPORT استودیوی خروجی مکان‌محور (GIS)
 
 پس از ثبت فرم‌ها، در گرید داده‌های فرم، هر رکورد دارای پیوندی به نام **«نمایش نقشه (۱)»** است که با کلیک روی آن، پنجره مودال کوچکی باز شده و پین تکی همان پروژه را بر روی نقشه به نمایش می‌گذارد:
 
-![گرید داده‌های فرم مشخصات پروژه با ۳ رکورد اولیه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D08BD0E2-C2D4-4FDC-9240-226B5DBB5487)
+![گرید داده‌های فرم مشخصات پروژه با ۳ رکورد اولیه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E6980EA2-F16E-415E-BB2E-5157B3AD431D)
 
 *گرید داده‌های ثبت‌شده فرم با پیوند «نمایش نقشه (۱)» در ستون موقعیت*
 
-![مدال نمایش نقشه برای یک رکورد ثبت‌شده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=31916AF2-DBDE-416C-8617-B73031BA2064)
+![مدال نمایش نقشه برای یک رکورد ثبت‌شده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9E05C657-A4E0-46BB-A7AB-FAF482508F0D)
 
 *باز شدن مدال نمایش نقشه با پین قرمز روی مختصات ثبت‌شده همان رکورد*
 
@@ -167,15 +167,15 @@ REPORT-06 REPORT استودیوی خروجی مکان‌محور (GIS)
 
 برای اتصال داده‌های فرم به ماژول گزارش‌ساز، باید از طریق «مدیریت منابع داده (Data Provider Manager)» یک منبع داده اختصاصی از نوع **«پرس و جو (Query)»** در بستر پایگاه داده `bpms` تعریف شود. منابع داده پل ارتباطی واکشی و تبدیل داده‌ها در معماری GraphBPMS به شمار می‌روند.
 
-![صفحه مدیریت منابع داده و دکمه ایجاد منبع جدید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=64054DEB-15B4-4891-A267-B0FFB96998C2)
+![صفحه مدیریت منابع داده و دکمه ایجاد منبع جدید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=36EA6CC2-68D7-4E41-ADA9-44F8C60E3BAA)
 
 *صفحه مدیریت منابع داده؛ دکمه آبی‌رنگ «ایجاد منبع داده»*
 
-![انتخاب نوع منبع پرس و جو و دیتابیس bpms](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=18253989-A46B-4BF6-A723-FD131830D39F)
+![انتخاب نوع منبع پرس و جو و دیتابیس bpms](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=096BEC7A-2B14-42CA-9ADC-D16D8D332D8C)
 
 *مدال انتخاب نوع منبع داده روی «پرس و جو (Query)» در پایگاه داده bpms*
 
-![نام‌گذاری منبع داده دریافت اطلاعات پروژه ها روی نقشه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8DADB8C7-5055-4837-8569-B295C0254D07)
+![نام‌گذاری منبع داده دریافت اطلاعات پروژه ها روی نقشه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CFE8B194-E114-48DE-991D-B8FCFF2487DB)
 
 *درج عنوان «دریافت اطلاعات پروژه ها روی نقشه» در تب اطلاعات اولیه*
 
@@ -203,7 +203,7 @@ WHERE P.Coordinates IS NOT NULL
   AND ((@CategoryId IS NULL) OR (P.CategoryId = @CategoryId));
 ```
 
-![ویرایشگر کوئری منبع داده با شرط Coordinates Is Not Null](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6629C93B-C9D1-4C36-9991-3A3FC1C2373D)
+![ویرایشگر کوئری منبع داده با شرط Coordinates Is Not Null](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=10B094B8-2CBC-427F-A092-4C1A841EF3EF)
 
 *ویرایشگر پرس‌وجوی SQL منبع داده با شرط حیاتی حذف رکوردهای بدون مکان و پارامتر انتخابی @CategoryId*
 
@@ -218,11 +218,11 @@ WHERE P.Coordinates IS NOT NULL
 
 در تب «پارامترها»، پارامتر `@CategoryId` به صورت انتخابی (Selective) با لیست آیتم‌های ثابت تنظیم می‌شود:
 
-![تنظیم لیست ثابت گزینه‌های دسته‌بندی در منبع داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BC304C7E-9909-42E8-95CC-99DAB2201FC5)
+![تنظیم لیست ثابت گزینه‌های دسته‌بندی در منبع داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=482D1CDB-8197-4F08-B917-466B0DA3BA30)
 
 *تعریف گزینه‌های ثابت دسته‌بندی (۱: عمرانی، ۲: IT، ۳: تأسیسات)*
 
-![جدول ۱۰ ستون خروجی منبع داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=73078907-EC6C-4956-B1CB-9C7CA36059B8)
+![جدول ۱۰ ستون خروجی منبع داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8113F3CF-63D4-4E53-83BD-87BC9383035C)
 
 *جدول خروجی‌های منبع داده شامل ۱۰ ستون بیزینسی و مکانی واکشی‌شده*
 
@@ -230,15 +230,15 @@ WHERE P.Coordinates IS NOT NULL
 
 پس از تثبیت منبع داده، وارد ماژول «گزارش‌ساز (ReportBuilder)» می‌شویم. با کلیک بر روی کلید «ایجاد گزارش»، عنوان عمومی **«گزارش پروژه ها روی نقشه»** و گروه گزارش را مشخص می‌کنیم:
 
-![صفحه لیست گزارش‌ها در گزارش‌ساز](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E104FD3B-86E6-4A3E-997A-87EDD9EB21A5)
+![صفحه لیست گزارش‌ها در گزارش‌ساز](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FFB35164-5063-4593-A80F-6A906632A7E4)
 
 *فهرست گزارش‌ها در سامانه گزارش‌ساز*
 
-![دکمه ایجاد گزارش جدید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1FF60C95-3CA3-4B70-88A2-2C8F9B7DF5A9)
+![دکمه ایجاد گزارش جدید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=29AC3C87-2B74-447F-99BC-5F0B0373A857)
 
 *کلیک بر روی دکمه آبی‌رنگ «ایجاد گزارش»*
 
-![تنظیمات عمومی گزارش جدید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A528AA99-EE76-4876-86B0-559236A1B300)
+![تنظیمات عمومی گزارش جدید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0F4556C1-328A-47DF-89D1-0FC540DFF533)
 
 *تعیین عنوان «گزارش پروژه ها روی نقشه» و گروه گزارش*
 
@@ -246,19 +246,19 @@ WHERE P.Coordinates IS NOT NULL
 
 از تب «منابع داده»، بر روی کلید «اتصال داده» کلیک کرده و گزینه **«منبع داده موجود»** را انتخاب می‌کنیم. سپس منبع داده ایجادشده با عنوان **«دریافت اطلاعات پروژه ها روی نقشه»** را فراخوانی می‌نماییم:
 
-![تب منابع داده و دکمه اتصال داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=528BF7FA-7996-43E7-BB77-A57E0682A646)
+![تب منابع داده و دکمه اتصال داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1375EC94-87B1-4C18-9EB4-71C6D75972BF)
 
 *تب منابع داده گزارش و انتخاب اتصال داده*
 
-![مدال انتخاب منبع داده موجود](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BD3C11DB-5ADE-4640-8B85-E674F5944C83)
+![مدال انتخاب منبع داده موجود](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=71264FC0-69E5-4396-9313-D6E780299F48)
 
 *انتخاب گزینه «منبع داده موجود»*
 
-![انتخاب منبع داده «دریافت اطلاعات پروژه ها روی نقشه» از لیست](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F4A72245-A474-4361-9467-68BF465BA959)
+![انتخاب منبع داده «دریافت اطلاعات پروژه ها روی نقشه» از لیست](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A75F7EA5-EFDF-4D55-9BA9-C81C20FAAED4)
 
 *گزینش منبع داده «دریافت اطلاعات پروژه ها روی نقشه»*
 
-![بوم استودیو پس از بارگذاری منبع داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1AE67EDA-7AA0-4AFB-87C0-79A4D5682030)
+![بوم استودیو پس از بارگذاری منبع داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8C2C03C7-8B8D-4183-81FF-0458E73BFAE8)
 
 *بوم گزارش‌ساز پس از اتصال منبع داده؛ چینش خودکار پارامترهای ورودی در بالا و کارت‌های خروجی در بدنه*
 
@@ -266,27 +266,27 @@ WHERE P.Coordinates IS NOT NULL
 
 برای بهبود تجربه کاربری، پارامتر `CategoryId` را با عنوان فارسی **«دسته بندی پروژه»** و نوع انتخابی (Selective) همراه با لیست ثابت بازنویسی می‌کنیم. همچنین عنوان تمام ۱۰ ستون خروجی، به‌ویژه ستون `Coordinates` به **«موقعیت مکانی»** تغییر می‌یابد:
 
-![باکس پارامتر CategoryId در بوم گزارش](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=044ED58C-E04E-4A91-8542-998C74F80B77)
+![باکس پارامتر CategoryId در بوم گزارش](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E491A957-B27C-46BB-82BB-FDE9F84042B3)
 
 *پارامتر ورودی CategoryId در تب تنظیمات منبع*
 
-![تغییر برچسب پارامتر به عنوان دسته بندی پروژه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DC5530E2-9DDA-4E26-A3B9-090B46E21150)
+![تغییر برچسب پارامتر به عنوان دسته بندی پروژه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5A1DC559-7844-406E-9606-25FF8AE92B2A)
 
 *تغییر نام پارامتر به عنوان فارسی «دسته بندی پروژه»*
 
-![تنظیم نوع پارامتر به انتخابی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2A21D1FD-ADE6-4474-9633-5338534BB707)
+![تنظیم نوع پارامتر به انتخابی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0DE277F1-779F-4AC9-9375-AD2A21BDCAEB)
 
 *تغییر نحوه ورود پارامتر به حالت انتخابی (Selective)*
 
-![تعریف گزینه‌های ثابت دسته‌بندی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=319C210B-926F-416D-B51D-13EC7B035B84)
+![تعریف گزینه‌های ثابت دسته‌بندی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9ABEAC34-43CB-45A0-B7D1-CD00021E41D0)
 
 *گزینه‌های ثابت ۱: عمرانی، ۲: IT، ۳: تأسیسات*
 
-![فارسی‌سازی عنوان ستون Coordinates به موقعیت مکانی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4AD1A056-16F4-4D42-96DB-9AABB46329F7)
+![فارسی‌سازی عنوان ستون Coordinates به موقعیت مکانی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0D28AAD6-8BBA-44D6-983F-573F34524ECC)
 
 *فارسی‌سازی عنوان فیلد Coordinates به «موقعیت مکانی»*
 
-![فارسی‌سازی سایر ستون‌های خروجی بخش ۱](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=667E0A36-C20F-49ED-920D-B3ECD03C2A6F)
+![فارسی‌سازی سایر ستون‌های خروجی بخش ۱](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F4F50792-2600-4C39-9F9D-78993A335623)
 
 *فارسی‌سازی عناوین خروجی متناسب با فیلدهای فرم*
 
@@ -294,7 +294,7 @@ WHERE P.Coordinates IS NOT NULL
 
 پیش از ورود به استودیوی نقشه، بر روی دکمه «پیش‌نمایش» کلیک می‌کنیم تا از حضور صحیح داده‌های GeoJSON در سطرها اطمینان یابیم:
 
-![جدول پیش‌نمایش گزارش و اعتبارسنجی داده‌های GeoJSON](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F09B318F-084D-4B4C-8496-99D60BF9A917)
+![جدول پیش‌نمایش گزارش و اعتبارسنجی داده‌های GeoJSON](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=82C70D7A-2380-42AA-9A7A-63A3C2C877AB)
 
 *پیش‌نمایش جدول گزارش؛ نمایش ۳ رکورد با عناوین فارسی و رشته‌های معتبر GeoJSON در ستون موقعیت مکانی*
 
@@ -302,17 +302,17 @@ WHERE P.Coordinates IS NOT NULL
 
 در جدول مدیریت گزارش‌ها، با قرار دادن نشانگر ماوس (Hover) بر روی سطر گزارش «گزارش پروژه ها روی نقشه» و ستون «قالب‌های گزارش»، بر روی **آیکون خروجی نقشه** کلیک می‌کنیم:
 
-![هاور ماوس روی آیکون خروجی نقشه در جدول گزارش‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F2442F0F-8F75-4118-B697-5BE3B83E3010)
+![هاور ماوس روی آیکون خروجی نقشه در جدول گزارش‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0C01FF76-2EA5-4ED7-BA72-43F1E6957BB5)
 
 *کلیک بر روی آیکون خروجی نقشه در ستون قالب‌های گزارش*
 
-![مدال مدیریت خروجی‌های نقشه گزارش و دکمه ایجاد خروجی نقشه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DA264926-8029-4B6B-B932-0B7E0E8CC01B)
+![مدال مدیریت خروجی‌های نقشه گزارش و دکمه ایجاد خروجی نقشه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=08F70579-787B-4B8D-A8C5-4820072EEE78)
 
 *مدال مدیریت قالب‌های نقشه و دکمه آبی‌رنگ «ایجاد خروجی نقشه» در پایین چپ*
 
 با کلیک بر روی دکمه «ایجاد خروجی نقشه»، محیط استودیوی ساخت نقشه (GIS Studio) بارگذاری می‌شود:
 
-![نمای اولیه استودیوی ساخت نقشه GraphBPMS](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=37D79346-4A30-48F5-8711-B0A3592D7655)
+![نمای اولیه استودیوی ساخت نقشه GraphBPMS](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=51698041-EEB4-4AEF-AB90-EBE69705D53A)
 
 *نمای اولیه استودیوی ساخت نقشه؛ تب تنظیمات اصلی در سمت راست، نوار ابزار بالا و بوم پیش‌نمایش در وسط*
 
@@ -320,7 +320,7 @@ WHERE P.Coordinates IS NOT NULL
 
 چنانچه پیش از تنظیم لایه پایه نقشه، بر روی دکمه «پیش‌نمایش» کلیک شود، سیستم هشداری صادر می‌نماید:
 
-![هشدار برای شما رونوشت ایجاد نشده در پیش‌نمایش نقشه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A4256B16-5171-4FDD-94C3-CCB346784031)
+![هشدار برای شما رونوشت ایجاد نشده در پیش‌نمایش نقشه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C800F0ED-682F-4DBA-8B76-60B683405E09)
 
 *هشدار سیستمی: «برای شما رونوشت ایجاد نشده و دسترسی لازم ندارید»*
 
@@ -349,25 +349,25 @@ WHERE P.Coordinates IS NOT NULL
 
 در پنل «تنظیمات اختصاصی»، طراح بستر گرافیکی نقشه را از دراپ‌داون «نقشه پایه» انتخاب می‌کند:
 
-![انتخاب نقشه پایه Google Map در تنظیمات اختصاصی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=48111C8F-8CFB-44CD-AF6C-3EE1ACB51BEC)
+![انتخاب نقشه پایه Google Map در تنظیمات اختصاصی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4F0F3055-5C31-4C76-8825-D01AB1246957)
 
 *انتخاب نقشه پایه Google Map از لیست بسترهای موجود*
 
-![انتخاب موفق Google Map در پنل تنظیمات](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DEDD01A8-8FD3-46A9-BA29-EDBB15FF0F5A)
+![انتخاب موفق Google Map در پنل تنظیمات](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CADDCA5F-C8B1-4DC5-9A18-0D2F177965D0)
 
 *تثبیت نقشه پایه گوگل بر روی قالب گزارش*
 
-![رندر کامل نقشه تهران در بوم پیش‌نمایش استودیو](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=67A5B1B1-9E33-4ED6-9010-87ABC40F30FE)
+![رندر کامل نقشه تهران در بوم پیش‌نمایش استودیو](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=66731C57-AFCF-4438-900B-B47214F5F9F7)
 
 *بارگذاری موفق تایل‌های زنده نقشه شهر تهران در بوم استودیو*
 
 ### سفارشی‌سازی زوم و فلسفه نقطه ثقل مرکزی (Center Point)
 
-![فیلدهای سفارشی‌سازی زوم حداقل، پیش‌فرض و حداکثر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9FDC7898-AB8D-499E-B7F8-0E4862738642)
+![فیلدهای سفارشی‌سازی زوم حداقل، پیش‌فرض و حداکثر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=671E936C-E92A-446C-BB4A-6FF78C15FEE2)
 
 *تنظیم حداقل، حداکثر و مقدار پیش‌فرض بزرگ‌نمایی نقشه*
 
-![فیلدهای لت و لانگ نقطه مرکزی سفارشی نقشه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=61950D1A-EA18-46CF-B967-C9FF13532021)
+![فیلدهای لت و لانگ نقطه مرکزی سفارشی نقشه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F5A94ED7-5826-439E-819E-4BB21270041B)
 
 *فیلدهای طول و عرض جغرافیایی نقطه مرکزی سفارشی نقشه*
 
@@ -387,19 +387,19 @@ WHERE P.Coordinates IS NOT NULL
 | **فوکوس خودکار روی داده‌های جغرافیایی** | فعال | محاسبه خودکار Bounding Box تمام نقاط فیلترشده و زوم بهینه بر روی محدوده عوارض هنگام بارگذاری اولیه. | `REPORT-06-GIS_gis_switch_focus_auto.png` |
 | **فعالسازی کلاستر (Clustering)** | فعال | تجمیع هوشمند نقاط متراکم در حباب‌های دایره‌ای عددی هنگام زوم‌های دوردست جهت جلوگیری از هم‌پوشانی مارکرها. | `REPORT-06-GIS_gis_switch_cluster_on.png` |
 
-![ویجت شناور فرم جستجو روی نقشه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=76241C72-E847-4FCE-BBA1-19465D91BF74)
+![ویجت شناور فرم جستجو روی نقشه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F05AE292-985A-43C5-9956-F9CA1D83D59B)
 
 *باز بودن پنل جستجو و فیلتر پارامترها در سمت راست بوم نقشه*
 
-![پنل شناور جستجو در حالت جمع‌شده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EF40D048-021F-42EE-8B90-8DB894CA3DD4)
+![پنل شناور جستجو در حالت جمع‌شده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F7F6ADBD-3367-4E2A-A292-40D334918129)
 
 *حالت جمع‌شده پنل جستجو با آیکون فلش آبی‌رنگ*
 
-![دکمه دراور با شمارنده ۳ در پایین نقشه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4941B0CF-3A29-49B2-A826-D430B3B163CF)
+![دکمه دراور با شمارنده ۳ در پایین نقشه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B179D210-CA5D-4261-A061-226161962E4B)
 
 *دکمه کشوی اطلاعاتی با بج شمارنده ۳ رکورد اولیه در پایین نقشه*
 
-![کشوی بازشده جدول اطلاعاتی زیر نقشه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0D57F135-5582-4666-AD7D-5C0EEA76A680)
+![کشوی بازشده جدول اطلاعاتی زیر نقشه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BE1DAC94-5BF5-4D6F-B9B9-561509696BDC)
 
 *باز شدن گرید تعاملی مشخصات پروژه‌ها بر روی نقشه*
 
@@ -407,11 +407,11 @@ WHERE P.Coordinates IS NOT NULL
 
 مهم‌ترین تنظیم در استودیوی نقشه، نگاشت ستون ژئورفرنس گزارش به فیلد **«ستون داده های جغرافیایی»** است. از دراپ‌داون این بخش، ستون `Coordinates` (یا همان «موقعیت مکانی») را انتخاب می‌نماییم:
 
-![دراپ‌داون خالی انتخاب ستون داده جغرافیایی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E4B2DAF0-D794-4AC0-A30D-CA2C778D2153)
+![دراپ‌داون خالی انتخاب ستون داده جغرافیایی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=324CA509-894D-4D7D-95C1-64B7DF7A8BA1)
 
 *دراپ‌داون انتخاب ستون داده جغرافیایی در تب تنظیمات اختصاصی*
 
-![رندر ۳ پین قرمز پروژه‌ها روی نقشه تهران](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EA756A13-3C0D-45D5-8262-9BC578A99296)
+![رندر ۳ پین قرمز پروژه‌ها روی نقشه تهران](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=980DC853-A740-44C6-9820-D1648737B42A)
 
 *رندر فوری ۳ پین مستقل پروژه‌ها در تهران (غرب، مرکز، شرق) پس از نگاشت ستون مکانی*
 
@@ -419,7 +419,7 @@ WHERE P.Coordinates IS NOT NULL
 
 برای سنجش توان عملیاتی موتور نقشه در مدیریت کلان‌داده‌ها و تست عملکرد الگوریتم کلاسترینگ، ۱۰۰۰ رکورد تستی با پراکندگی جغرافیایی در مناطق ۲۲گانه تهران در دیتابیس ثبت شد. به محض بارگذاری مجدد گزارش، نقاط نزدیک به یکدیگر به شکل خودکار در قالب دایره‌های نارنجی با شمارنده‌های عددی (نظیر `۱۰۲`، `۲۲۴`، `۲۲۵` و `۴۴۹`) تجمیع شدند:
 
-![رندر ۱۰۰۰ رکورد پروژه روی نقشه با کلاسترینگ فعال](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=94857828-2024-4724-A27F-655DFA978165)
+![رندر ۱۰۰۰ رکورد پروژه روی نقشه با کلاسترینگ فعال](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C2B08E10-D840-416C-8DD5-E002DD6CE11B)
 
 *عملکرد خیره‌کننده کلاسترینگ هوشمند؛ تجمیع ۱۰۰۰ پروژه متراکم در حباب‌های دایره‌ای با شمارنده دقیق بدون افت فریم مرورگر*
 
@@ -461,19 +461,19 @@ WHERE P.Coordinates IS NOT NULL
 | **۲. رنگ سفارشی (Custom Color)** | \- **رنگ Marker:** رنگ بدنه پین (مانند آبی `rgba(26,0,255,1)`)<br>\- **رنگ پس زمینه:** رنگ پرکننده محدوده (مختص عوارض مساحتی Polygon)<br>\- **ضخامت خط:** عرض مرز حاشیه (مختص عوارض خطی LineString) | تفکیک بصری رده پروژه‌ها بر اساس رنگ‌های سازمانی. |
 | **۳. عکس سفارشی (Custom Image)** | بارگذاری مستقیم فایل تصویر/آیکون دلخواه از حافظه محلی جهت جایگزینی با پین. | نمایش لوگوی شرکت، آیکون کارگاه، ایستگاه برق یا علائم استاندارد نقشه. |
 
-![منوی کشویی انواع حالت‌های نمایش مارکر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6313E684-804B-45F0-BEF9-CBB82448EF1E)
+![منوی کشویی انواع حالت‌های نمایش مارکر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=23973CEF-7E93-4EF6-BA59-69D8ED8CECA4)
 
 *منوی کشویی انتخاب حالت نمایش مارکر (پیش‌فرض، رنگ سفارشی، عکس سفارشی)*
 
-![تنظیم رنگ آبی، پس‌زمینه و ضخامت خط مارکر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D4D2DF93-DCB4-4FC0-BBE6-B1423F2194AF)
+![تنظیم رنگ آبی، پس‌زمینه و ضخامت خط مارکر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=13D1E5D2-5ACC-4CE9-B3B4-BAF390EBC46B)
 
 *شخصی‌سازی رنگ پین (آبی)، رنگ پس‌زمینه و ضخامت خط*
 
-![انتخاب گزینه عکس سفارشی و کلید انتخاب تصویر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5A710DBB-5758-4419-8F4F-95C833D1F8C3)
+![انتخاب گزینه عکس سفارشی و کلید انتخاب تصویر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=10AE546D-AA43-4F12-92FC-C84BCFB0E7FD)
 
 *حالت «عکس سفارشی» و کلید آپلود آیکون اختصاصی*
 
-![رندر آیکون تصویری آپلودشده روی تک‌نقاط نقشه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6F199624-5582-4EA7-9B53-7E24CB5770DF)
+![رندر آیکون تصویری آپلودشده روی تک‌نقاط نقشه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F9F89F5B-52FD-4F9F-9E34-F85F97936E76)
 
 *رندر موفق آیکون تصویری اختصاصی به جای پین استاندارد بر روی نقشه*
 
@@ -491,15 +491,15 @@ WHERE P.Coordinates IS NOT NULL
 
 یک نقشه مهندسی صرفاً نمایشگر موقعیت جغرافیایی نیست، بلکه حامل ویژگی‌های تفصیلی هر عارضه است. در بخش **«تنظیمات داده های توصیفی»**، طراح ستون‌هایی از منبع داده را انتخاب می‌کند که مایل است در پنجره اطلاعاتی نشانگر به کاربر ارائه شوند:
 
-![فیلد خالی تنظیمات داده‌های توصیفی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9E06DE25-2218-4FA4-8F58-CDAF721546AF)
+![فیلد خالی تنظیمات داده‌های توصیفی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=940626BF-4A4B-449C-B636-A5D987BB3983)
 
 *فیلد چندانتخابی داده‌های توصیفی پیش از انتخاب ستون‌ها*
 
-![انتخاب ۵ فیلد توصیفی از منوی کشویی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=12DA3BF6-3A1E-40E0-9B01-BC6EAAA7464F)
+![انتخاب ۵ فیلد توصیفی از منوی کشویی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F82721DA-7E97-4D5F-A9C4-58253C5AED3D)
 
 *انتخاب فیلدهای ProjectTitle، CategoryTitle، StartDateShamsi، ProgressPercent و BudgetAmount*
 
-![آکاردئون‌های ایجادشده برای تغییر عنوان فارسی فیلدها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A8958384-F14F-4732-8549-B405353D2B60)
+![آکاردئون‌های ایجادشده برای تغییر عنوان فارسی فیلدها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=61F23053-9D0C-449E-9267-049158EF7A31)
 
 *آکاردئون‌های خودکار جهت شخصی‌سازی برچسب فارسی (مانند تغییر CategoryTitle به «عنوان دسته بندی»)*
 
@@ -507,23 +507,23 @@ WHERE P.Coordinates IS NOT NULL
 
 در حالت اولیه، پنجره اطلاعاتی صرفاً سطرهای ساده کلید-مقدار را نمایش می‌دهد؛ اما استودیوی نقشه به موتور فرمول‌ساز توکن‌محور مجهز است که امکان خلق یک هدر اختصاصی و داینامیک را در بالای پاپ‌آپ فراهم می‌سازد:
 
-![پنجره اطلاعات پاپ‌آپ بدون عنوان فرمولی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7614AF28-7971-4534-B44C-20DBB12B04C2)
+![پنجره اطلاعات پاپ‌آپ بدون عنوان فرمولی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=44502EBC-F141-40C7-B8E9-3CE827FF7130)
 
 *پاپ‌آپ قبل از تنظیم فرمول عنوان (صرفاً سطرهای کلید-مقدار)*
 
-![کنترل‌های تنظیمات فرمول عنوان خالی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EF751A4D-F4D6-401E-9EC9-069041B62651)
+![کنترل‌های تنظیمات فرمول عنوان خالی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=008D5558-C611-4F3F-8D89-6E2A7B1AE6F6)
 
 *بخش «تنظیمات فرمول عنوان» شامل ستون‌ها، متن ثابت و کلیدهای افزودن (+)*
 
-![انتخاب فیلد ProjectTitle از دراپ‌داون فرمول](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EB609000-2581-4DD2-98E5-2C6FB85B3015)
+![انتخاب فیلد ProjectTitle از دراپ‌داون فرمول](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6088007C-E95B-4A1B-8F76-BA77C98C2F4E)
 
 *باز کردن ستون‌های قابل استفاده و انتخاب فیلد ProjectTitle*
 
-![درج توکن پویا @ProjectTitle@ در فرمول عنوان](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5E8351CA-E941-4138-A374-5FE354B98F04)
+![درج توکن پویا @ProjectTitle@ در فرمول عنوان](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8533F6F1-0634-4CF4-9DB3-B2237AF350E3)
 
 *درج چیپ توکن پویا @ProjectTitle@ در کادر فرمول با زدن دکمه +*
 
-![پنجره اطلاعاتی InfoWindow با عنوان برجسته پویا](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=00B538B4-CBB5-462C-B2E5-89F544D04E2D)
+![پنجره اطلاعاتی InfoWindow با عنوان برجسته پویا](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=87E8FF54-CE35-4138-BBA5-7BAF6D131897)
 
 *رندر نهایی پاپ‌آپ InfoWindow؛ درج عنوان درشت و سنترشده «توسعه زیرساخت مرکز داده و اتاق سرور» با استفاده از توکن @ProjectTitle@ در بالای مشخصات*
 
@@ -538,7 +538,7 @@ WHERE P.Coordinates IS NOT NULL
 
 با تکمیل تنظیمات، بر روی دکمه سبز رنگ **«ذخیره و بازگشت»** در نوار بالای استودیو کلیک می‌کنیم. سیستم تنظیمات را ذخیره کرده و به جدول مدیریت گزارش‌ها بازمی‌گردد. در سطر گزارش، بر روی آیکون قالب نقشه، یک **بج عددی آبی‌رنگ با رقم ۱** پدیدار می‌شود:
 
-![پدیدار شدن بج عددی ۱ روی آیکون قالب نقشه در جدول گزارش‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8DEE16E9-2A2B-47FC-B5B0-358144218731)
+![پدیدار شدن بج عددی ۱ روی آیکون قالب نقشه در جدول گزارش‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=66A7F288-4BCD-47FB-9F30-2A0E90E12DD3)
 
 *نشانگر عددی آبی‌رنگ (Badge ۱) بر روی آیکون قالب نقشه گزارش «گزارش پروژه ها روی نقشه» پس از ذخیره موفق*
 
@@ -546,7 +546,7 @@ WHERE P.Coordinates IS NOT NULL
 
 با کلیک روی آیکون نقشه، مدال «لیست قالبهای نقشه گزارش» باز می‌شود. با هاور ماوس بر روی سطر قالب نقشه («مشاهده پروژه ها روی نقشه»)، ۵ عملیات کلیدی در دسترس قرار می‌گیرد:
 
-![نوار ابزار هاور ۵گانه در لیست قالب‌های نقشه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1B0F50A6-61F2-4539-96B5-CFF0749FDD4A)
+![نوار ابزار هاور ۵گانه در لیست قالب‌های نقشه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1D22F727-15C5-4DAB-B476-40C5A18E8C14)
 
 *اکشن‌های ۵گانه سطری: مشاهده (چشم)، ویرایش (مداد)، کپی (دوبرگه)، ارسال رونوشت (سند)، و حذف (سطل زباله)*
 
@@ -613,15 +613,15 @@ WHERE P.Coordinates IS NOT NULL
 
 با کلیک بر روی آیکون رونوشت، مدال «ارسال رونوشت خروجی گزارش» باز می‌شود. می‌توان مخاطب را بر حسب «کاربر» یا «نقش» برگزید، پارامتر ورودی (`CategoryId`) را روی مقدار پیش‌فرض یا ثابت مقید نمود و رونوشت را ارسال کرد:
 
-![مدال ارسال رونوشت جدید به کاربر راهبر سیستم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4F0B324D-5FAC-4CEE-89C2-49AF68590190)
+![مدال ارسال رونوشت جدید به کاربر راهبر سیستم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FEE3E6F0-62B1-4317-9ACB-454D75E0930D)
 
 *مدال ارسال رونوشت جدید؛ انتخاب کاربر «راهبر سیستم» (rahbar) و تنظیم رفتار پارامتر*
 
-![تب رونوشت‌های ارسال شده و مانیتورینگ مجوزها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3A8A71A8-6274-422D-A553-0B426778897A)
+![تب رونوشت‌های ارسال شده و مانیتورینگ مجوزها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A96C0B30-749F-42C5-A034-49DFF01F8159)
 
 *تب «رونوشت های ارسال شده»؛ مانیتورینگ رونوشت‌های فعال اعطاشده به کاربران*
 
-![پرتال لیست گزارش‌ها در منوی کاربر نهایی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=222B5D76-0947-4FA5-8102-92B399D99405)
+![پرتال لیست گزارش‌ها در منوی کاربر نهایی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E4DCD7E6-777A-4B33-8266-600D95A4022F)
 
 *پرتال کاربر نهایی (ReportList)؛ حضور خودکار گزارش با آیکون نقشه در دسترس کاربر*
 
@@ -629,21 +629,21 @@ WHERE P.Coordinates IS NOT NULL
 
 هنگامی که کاربر روی گزینه «مشاهده» قالب نقشه کلیک می‌کند، به دلیل پارامتریک بودن منبع داده، ابتدا مدال دریافت مقادیر پارامترهای ورودی نمایان می‌شود. با انتخاب دسته‌بندی «عمرانی» و کلیک بر روی دکمه «مشاهده»، نقشه عملیاتی لود می‌گردد:
 
-![مدال دریافت پارامتر ورودی گزارش با فیلتر عمرانی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=813A700E-9928-4A2C-AA6E-99A315A4A944)
+![مدال دریافت پارامتر ورودی گزارش با فیلتر عمرانی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4CFE9152-1CC6-4073-A043-7D7805F63D00)
 
 *مدال دریافت پارامتر ورودی گزارش؛ انتخاب دسته‌بندی «عمرانی»*
 
-![اجرای نهایی نقشه با فوکوس خودکار روی غرب تهران](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2872D44E-77E9-4CEC-AD0A-8E2C7D2236B9)
+![اجرای نهایی نقشه با فوکوس خودکار روی غرب تهران](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C2402F43-1643-4AB5-8011-63E471669F6E)
 
 *محیط اجرای نهایی نقشه؛ اعمال فوکوس خودکار روی پروژه‌های عمرانی غرب تهران همراه با کلاسترها و پین مستقل*
 
 ### جعبه‌ابزار ناوبری و نوار هدر عملیاتی نقشه
 
-![نوار هدر ناوبری با دکمه بروزرسانی و تنظیم پارامتر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D19C540E-26F0-4F33-9143-6C8683E43905)
+![نوار هدر ناوبری با دکمه بروزرسانی و تنظیم پارامتر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=60F0906D-A231-4217-BF89-228776AACF56)
 
 *هدر نقشه شامل عنوان، دکمه آبی «بروزرسانی» و دکمه «تنظیم پارامتر»*
 
-![کنترل‌های نقشه زوم، قطب‌نما و لیست محدوده‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3D53089D-ACB5-497E-8A11-66E2BAF64F22)
+![کنترل‌های نقشه زوم، قطب‌نما و لیست محدوده‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5806543F-A541-4B88-BDAA-3A7CE6EF60DF)
 
 *ابزارهای اختصاصی نقشه: بزرگ‌نمایی (+)، کوچک‌نمایی (-)، قطب‌نما و فهرست محدوده‌ها*
 
@@ -651,11 +651,11 @@ WHERE P.Coordinates IS NOT NULL
 
 کاربر نیازی به خروج از نقشه یا بارگذاری مجدد کل صفحه ندارد؛ با باز کردن پنل کشویی جستجو در سمت راست، می‌تواند دسته‌بندی را از «عمرانی» به «تأسیسات» تغییر داده و روی «مشاهده» کلیک کند. موتور نقشه بلافاصله داده‌های جدید را واکشی کرده و کادر دید را بر روی موقعیت پروژه‌های جدید متمرکز می‌نماید:
 
-![پنل کشویی جستجو و فیلترها در سمت راست نقشه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F32673E0-2C53-4DB1-84E1-47656A61198E)
+![پنل کشویی جستجو و فیلترها در سمت راست نقشه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9D4D1B85-5045-4E7C-9B38-55BA94CAF6A1)
 
 *پنل کشویی فیلترها و دراپ‌داون دریافت خروجی نقشه*
 
-![اعمال فیلتر تأسیسات و به‌روزرسانی بلادرنگ نقشه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=35081D73-EFB6-41A0-9C33-D4EA20B05429)
+![اعمال فیلتر تأسیسات و به‌روزرسانی بلادرنگ نقشه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=778112AC-8838-4D25-946F-050DD0016BD7)
 
 *تغییر فیلتر به «تأسیسات» و تغییر بلادرنگ پین‌ها و خوشه‌ها در سطح تهران*
 
@@ -663,11 +663,11 @@ WHERE P.Coordinates IS NOT NULL
 
 در لبه پایینی نقشه، یک دکمه شناور دایره‌ای با نشانگر عددی **۳۳۴** تعبیه شده است. این شمارنده دقیقاً بیانگر تعداد رکوردهای فعلی لودشده روی نقشه است. با کلیک کاربر، کشوی اطلاعاتی بالا آمده و گرید جامع پروژه‌ها را به نمایش می‌گذارد:
 
-![دکمه کشوی اطلاعاتی با بج شمارنده ۳۳۴](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A0C6DCD6-5497-46C0-8096-2F789BEE21AE)
+![دکمه کشوی اطلاعاتی با بج شمارنده ۳۳۴](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=120515AF-FB2C-4FA4-AE53-46597404C4F4)
 
 *دکمه کشوی اطلاعاتی نقشه با شمارنده ۳۳۴ رکورد فیلترشده*
 
-![گرید کامل مشخصات پروژه‌ها در کشوی بازشده زیر نقشه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D04A2888-8B71-4C95-8751-5694E3F43F05)
+![گرید کامل مشخصات پروژه‌ها در کشوی بازشده زیر نقشه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C56BCA7D-DBD3-4E31-ACC5-F4B4E3B65012)
 
 *گرید تعاملی کشوی زیرین نقشه شامل صفحه‌بندی ۳۴ صفحه‌ای، جستجوی آنی، گروه‌بندی ستونی و خروجی اکسل*
 
@@ -675,7 +675,7 @@ WHERE P.Coordinates IS NOT NULL
 
 در پنل سمت راست نقشه، با کلیک بر روی دکمه **«دریافت خروجی نقشه»**، منویی جامع از استانداردهای بین‌المللی داده‌های مکانی باز می‌شود که به کاربر اجازه می‌دهد لایه جاری پروژه‌ها را در ۹ فرمت معتبر دانلود کند:
 
-![منوی دریافت خروجی نقشه با ۹ فرمت GIS و CAD](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6A1A865F-2AD6-4D8C-B722-4B55BD20D463)
+![منوی دریافت خروجی نقشه با ۹ فرمت GIS و CAD](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1CCD95B7-DAF1-48A6-BA64-CA5554CDF53D)
 
 *منوی استخراج چندگانه فرمت‌های مکانی شامل JSON، GeoJSON، Shapefile، KML، KMZ، WKT، GPX، CSV و AutoCAD (.dxf)*
 
@@ -697,15 +697,15 @@ WHERE P.Coordinates IS NOT NULL
 
 با کلیک بر روی گزینه‌های مختلف، فایل‌ها مستقیماً توسط مرورگر دانلود می‌شوند:
 
-![تاریخچه دانلود مرورگر و فایل‌های مختلف GIS](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9298D82B-0333-44E4-88E0-9336E706F396)
+![تاریخچه دانلود مرورگر و فایل‌های مختلف GIS](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=25B66ABE-E320-4CAE-A067-39DAF3538C49)
 
 *دانلود موفق انواع فایل‌های data.dxf، data.kmz، data.zip، data.geojson و data.json*
 
-![بررسی ساختار متنی فایل GeoJSON در ویرایشگر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F2559E3D-583E-4D13-8C93-D2D43268D90D)
+![بررسی ساختار متنی فایل GeoJSON در ویرایشگر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=19C60667-452B-4781-ADA6-9209006EAC2E)
 
 *ساختار معتبر FeatureCollection و آرایه مختصات در فایل data.geojson*
 
-![بررسی محتوای بسته فشرده KMZ حاوی doc.kml](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F6487E48-53D1-4287-A538-56D8CD50F4A2)
+![بررسی محتوای بسته فشرده KMZ حاوی doc.kml](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CEBF0ABC-5A7B-45A5-881E-765899353E82)
 
 *محتوای بسته فشرده KMZ شامل ساختار doc.kml جهت بازخوانی در Google Earth*
 
@@ -723,23 +723,23 @@ WHERE P.Coordinates IS NOT NULL
 6.  با انتخاب این گزارش، فیلد هوشمند **«لیست نقشه‌ها»** به صورت خودکار پدیدار شده و قالب **«مشاهده پروژه ها روی نقشه»** را انتخاب می‌کنیم.
 7.  در پنجره ذخیره، عنوان میزکار را ثبت کرده و تیک **«همزمان با ذخیره سازی منتشر شود»** را فعال می‌نماییم.
 
-![کلید چرخ‌دنده در هدر داشبورد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B3CD232A-DAE4-47C2-B686-331BA0770487)
+![کلید چرخ‌دنده در هدر داشبورد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E6768934-8086-4D78-8F4F-806EF2DC5D38)
 
 *کلید چرخ‌دنده در هدر داشبورد جهت ورود به مدیریت میزکارها*
 
-![صفحه مدیریت میزکار و دکمه طراحی میزکار جدید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F525C24D-A026-4CD4-B558-2209F7E322E9)
+![صفحه مدیریت میزکار و دکمه طراحی میزکار جدید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FE436084-BF83-4F39-BAF1-4F3DC824D2EC)
 
 *صفحه مدیریت میزکار و دکمه آبی «طراحی میزکار جدید»*
 
-![مدال تنظیمات ویجت و فیلد هوشمند لیست نقشه‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CD74589B-2752-4C73-AD10-01C4F8C05301)
+![مدال تنظیمات ویجت و فیلد هوشمند لیست نقشه‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=05D99F14-E245-428E-BFA6-4123BDF639A2)
 
 *تنظیمات ویجت؛ انتخاب ماژول گزارشات و پدیدار شدن فیلد هوشمند لیست نقشه‌ها*
 
-![مدال ذخیره میزکار با تیک انتشار همزمان](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0DECDC7E-82CF-4F0C-A97D-BD08B05A9C13)
+![مدال ذخیره میزکار با تیک انتشار همزمان](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BAE51862-E555-49E7-B01A-82208562D60E)
 
 *فرم ذخیره میزکار و فعال‌سازی تیک «همزمان با ذخیره سازی منتشر شود»*
 
-![نمای نهایی میزکار زنده نقشه در داشبورد اصلی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C03B4A45-0CB9-4D25-B77C-908A8349D583)
+![نمای نهایی میزکار زنده نقشه در داشبورد اصلی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=25E2F6B4-38CF-4DCA-88A1-5F0828DDA6D6)
 
 *نمای کامل و باشکوه داشبورد سازمانی GraphBPMS؛ تب اختصاصی «مشاهده پروژه ها روی نقشه» با ویجت تمام‌صفحه تعاملی، کلاسترها، پنل فیلتر و کشوی داده‌ها*
 

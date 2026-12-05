@@ -3,19 +3,19 @@ id: 1473
 title: "Server-Side Script و مثال‌های آموزشی"
 englishTitle: "Server-Side C# & Script Transformations"
 category: "04-provider/execution-lifecycle"
-wikiPath: "1473"
-wikiUrl: "https://wiki.graphbpms.ir/1473"
+wikiPath: "1450/1468/1473"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1468/1473"
 breadcrumbs: ["مدیریت منابع داده Provider","اجرای Provider در کد","Server-Side Script و مثال‌های آموزشی"]
 priority: 5
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.445Z"
 ---
 
 # Server-Side Script و مثال‌های آموزشی
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `اجرای Provider در کد` ❯ `Server-Side Script و مثال‌های آموزشی`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1473](https://wiki.graphbpms.ir/1473)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1468/1473](https://wiki.graphbpms.ir/1450/1468/1473)
 
 # Server-Side Script و مثال‌های آموزشی
 

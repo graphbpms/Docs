@@ -3,19 +3,19 @@ id: 1479
 title: "تست حرفه‌ای، DevTools و Naming Convention"
 englishTitle: "DevTools Inspection & Naming Conventions"
 category: "04-provider/security-operations"
-wikiPath: "1479"
-wikiUrl: "https://wiki.graphbpms.ir/1479"
+wikiPath: "1450/1474/1479"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1474/1479"
 breadcrumbs: ["مدیریت منابع داده Provider","امنیت، دسترسی و عملیات","تست حرفه‌ای، DevTools و Naming Convention"]
 priority: 5
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.447Z"
 ---
 
 # تست حرفه‌ای، DevTools و Naming Convention
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `امنیت، دسترسی و عملیات` ❯ `تست حرفه‌ای، DevTools و Naming Convention`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1479](https://wiki.graphbpms.ir/1479)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1474/1479](https://wiki.graphbpms.ir/1450/1474/1479)
 
 # تست حرفه‌ای، DevTools و Naming Convention
 

@@ -3,19 +3,19 @@ id: 1410
 title: "Questioner - پرسشنامه"
 englishTitle: "Questioner Field"
 category: "01-form-builder/form-studio/fields/advanced"
-wikiPath: "1410"
-wikiUrl: "https://wiki.graphbpms.ir/1410"
+wikiPath: "Form/1394/1396/1407/1410"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1396/1407/1410"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","فیلدهای فرم","فیلدهای پیشرفته","Questioner - پرسشنامه"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.442Z"
 ---
 
 # Questioner - پرسشنامه
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `فیلدهای فرم` ❯ `فیلدهای پیشرفته` ❯ `Questioner - پرسشنامه`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1410](https://wiki.graphbpms.ir/1410)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1396/1407/1410](https://wiki.graphbpms.ir/Form/1394/1396/1407/1410)
 
 # پرسشنامه — Questioner
 
@@ -25,11 +25,11 @@ updatedAt: "2026-11-22T14:11:08"
 
 پس از افزودن فیلد **Questioner** به فرم، تنظیمات اختصاصی آن از پنل تنظیمات فیلد در دسترس است. پرسشنامه‌ای که به این فیلد متصل می‌شود در همان فرم نمایش داده می‌شود و می‌تواند بخشی از جریان تکمیل فرم باشد.
 
-![نمای کلی فیلد پرسشنامه در Form Builder GraphBPMS](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A5D8425C-B888-464D-ACD5-62C68D49187E)
+![نمای کلی فیلد پرسشنامه در Form Builder GraphBPMS](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=018A0BA4-9E30-44DD-AA2F-15B67030E1D2)
 
 *نمای کلی فیلد پرسشنامه در Form Builder و محل تنظیمات اختصاصی آن.*
 
-![نمای دوم از فیلد پرسشنامه و پنل تنظیمات آن](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F37250D9-D874-4AB5-982C-75615BA5E6D7)
+![نمای دوم از فیلد پرسشنامه و پنل تنظیمات آن](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B3FFC486-809D-446C-B943-1F3886D4E375)
 
 *نمای فیلد پرسشنامه روی فرم و پنل تنظیمات مرتبط.*
 
@@ -43,11 +43,11 @@ updatedAt: "2026-11-22T14:11:08"
 
 در حالت **ثابت**، طراح فرم پرسشنامه مشخصی را انتخاب می‌کند. با کلیک روی **انتخاب پرسشنامه**، پنجره انتخاب پرسشنامه باز می‌شود و پرسشنامه موردنظر تعیین می‌شود.
 
-![اتصال ثابت و پرسشنامه انتخاب‌شده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=35EAC71A-3676-4C40-87F4-90ED8C837309)
+![اتصال ثابت و پرسشنامه انتخاب‌شده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F2E73220-4AAC-4A1F-872A-8DF3C0CF611B)
 
 *اتصال ثابت پس از انتخاب پرسشنامه.*
 
-![اتصال ثابت پیش از انتخاب پرسشنامه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F09324C5-46B0-4F4B-9132-130BFC271B1A)
+![اتصال ثابت پیش از انتخاب پرسشنامه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7B20E4FB-DE6E-4468-826E-2CE1BD00F06C)
 
 *اتصال ثابت پیش از تعیین پرسشنامه.*
 
@@ -55,7 +55,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 در حالت **کنترل**، طراح فرم یک کنترل را انتخاب می‌کند. مقدار آن فیلد به‌عنوان **شناسه پرسشنامه** در نظر گرفته می‌شود و پرسشنامه متناظر بر اساس همان مقدار بارگذاری می‌شود.
 
-![اتصال پرسشنامه بر اساس مقدار کنترل](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4B54729B-2F63-40CA-B2DD-9794E4BE3D82)
+![اتصال پرسشنامه بر اساس مقدار کنترل](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B8B64DAA-0CE0-4D75-B87F-50458BC0F9ED)
 
 *انتخاب کنترل برای تعیین شناسه پرسشنامه.*
 
@@ -65,7 +65,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 تنظیمات ظاهری و عناصر پیمایش پرسشنامه در چند بخش مستقل قرار گرفته‌اند و هرکدام در یک Accordion جدا نمایش داده می‌شوند. هر بخش روی یک جنبه از تجربه تکمیل پرسشنامه اثر می‌گذارد.
 
-![بخش تنظیمات عناصر پرسشنامه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=32582F54-9042-40F4-B970-410EB3562E88)
+![بخش تنظیمات عناصر پرسشنامه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B692A2B8-BFD8-48A4-ACD9-5C965335F1BF)
 
 *دسترسی به تنظیمات اقدامات و نوار پیشرفت.*
 
@@ -77,15 +77,15 @@ updatedAt: "2026-11-22T14:11:08"
 -   **تنظیمات دکمه قبلی:** تنظیمات اختصاصی دکمه قبلی در Accordion داخلی همین بخش قرار دارد.
 -   **تنظیمات دکمه بعدی:** تنظیمات اختصاصی دکمه بعدی نیز در Accordion داخلی همین بخش قرار دارد.
 
-![تنظیمات اقدامات پرسشنامه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=38D3DCC3-06E9-4FE6-A4A3-CABF497E4AC5)
+![تنظیمات اقدامات پرسشنامه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4A37AEA0-0121-43E8-9BA1-70ECA8DB7346)
 
 *فعال‌سازی دکمه‌های قبلی و بعدی و دسترسی به تنظیمات هر دکمه.*
 
-![تنظیمات دکمه قبلی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=551FCD0D-22F3-4CF9-AB62-A715BF8A2EF1)
+![تنظیمات دکمه قبلی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=88EFD625-66E3-40B8-8DA5-DF7922896EE9)
 
 *پنل تنظیمات دکمه قبلی.*
 
-![تنظیمات دکمه بعدی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BDDE4B67-CE4D-43AB-86B1-E3C7077024C5)
+![تنظیمات دکمه بعدی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A49179AC-907A-4735-B78D-45C466515123)
 
 *پنل تنظیمات دکمه بعدی.*
 
@@ -96,7 +96,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **نمایش نوار پیشرفت:** در صورت فعال بودن، نوار پیشرفت به کاربر نمایش داده می‌شود.
 -   **رنگ نوار پیشرفت:** رنگ نوار از این گزینه تعیین می‌شود. اگر مقدار رنگ خالی باشد، رنگ تم سامانه استفاده می‌شود.
 
-![تنظیمات نوار پیشرفت](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9B42D047-4299-4FEE-99A0-E2B090E857B4)
+![تنظیمات نوار پیشرفت](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=72DFF28D-BB08-46BC-AD68-036FC26DF8AE)
 
 *کنترل نمایش نوار پیشرفت و رنگ آن.*
 
@@ -130,7 +130,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 **رنگ پس‌زمینه** نیز رنگ زمینه پرسشنامه را تعیین می‌کند.
 
-![تنظیمات عمومی، نوع نمایش و اولویت عناصر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EA15F122-27B9-410C-9EF8-8D6E5F2A7DCF)
+![تنظیمات عمومی، نوع نمایش و اولویت عناصر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1DE4241E-2AC8-4727-9E3B-8741D2AB39C1)
 
 *تعیین نوع نمایش، اولویت عناصر و رنگ پس‌زمینه پرسشنامه.*
 
@@ -141,7 +141,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **صفحه‌بندی:** اگر فعال باشد، سؤالات لیست به‌صورت صفحه‌بندی‌شده نمایش داده می‌شوند. اگر غیرفعال باشد، همه رکوردهای لیست به‌صورت هم‌زمان نمایش داده می‌شوند.
 -   **تعداد در هر صفحه:** فقط وقتی صفحه‌بندی فعال است نمایش داده می‌شود و تعداد رکوردهای هر صفحه را تعیین می‌کند.
 
-![تنظیمات صفحه‌بندی حالت لیست](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F69F6ECE-78B9-4C0C-BECA-08025D888CE7)
+![تنظیمات صفحه‌بندی حالت لیست](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CE35101E-E42F-4603-ABAF-AAA58B201E60)
 
 *فعال‌سازی صفحه‌بندی و تعیین تعداد رکورد در هر صفحه.*
 
@@ -154,7 +154,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **عرض (px):** فقط در صورت فعال بودن حاشیه نمایش داده می‌شود و ضخامت حاشیه را بر حسب پیکسل تعیین می‌کند.
 -   **نوع نمایش:** فقط در صورت فعال بودن حاشیه نمایش داده می‌شود. گزینه‌ها شامل **خطی**، **نقطه‌ای** و **خط‌تیره‌ای** هستند.
 
-![تنظیمات خط حاشیه پرسشنامه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=ED7BB600-F72B-4741-925D-010823C73570)
+![تنظیمات خط حاشیه پرسشنامه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=EFF55344-296D-4D3D-B4D1-45C3AAC91AAF)
 
 *فعال‌سازی حاشیه و تعیین رنگ، عرض و نوع نمایش آن.*
 
@@ -162,11 +162,11 @@ updatedAt: "2026-11-22T14:11:08"
 
 در اتصال ثابت، دکمه **انتخاب پرسشنامه** مسیر انتخاب یک پرسشنامه موجود یا ساخت پرسشنامه جدید را باز می‌کند.
 
-![دکمه انتخاب پرسشنامه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=32BE73CA-7D8C-4921-A90E-530F1DC81B5E)
+![دکمه انتخاب پرسشنامه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C7B1A544-C1DE-4EF3-978D-2D4CFB1375D0)
 
 *دکمه انتخاب پرسشنامه در تنظیمات اتصال ثابت.*
 
-![پنجره انتخاب یا ساخت پرسشنامه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8E134D56-3EA2-4421-AB44-4519664A09F9)
+![پنجره انتخاب یا ساخت پرسشنامه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C52598F2-70C9-4D8B-8291-0E45948FA833)
 
 *پنجره انتخاب پرسشنامه‌های موجود یا شروع ساخت پرسشنامه جدید.*
 
@@ -176,11 +176,11 @@ updatedAt: "2026-11-22T14:11:08"
 2.  با دکمه **افزودن**، یک سؤال جدید به پرسشنامه اضافه می‌شود.
 3.  برای هر سؤال، عنوان، توضیحات، نوع پاسخ و گزینه‌های تکمیلی تنظیم می‌شوند.
 
-![نمای تمام‌صفحه ساخت پرسشنامه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9F6BCF04-58A4-4744-823D-22E74962354D)
+![نمای تمام‌صفحه ساخت پرسشنامه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B3B6BCAD-6647-4117-A1C3-9FF956BCDEE6)
 
 *فرم ساخت پرسشنامه با عنوان پرسشنامه، سؤالات و دکمه افزودن.*
 
-![تمرکز بر کارت سؤال در فرم ساخت پرسشنامه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=65ED9B7D-0083-4A7B-9F77-40999E16F38F)
+![تمرکز بر کارت سؤال در فرم ساخت پرسشنامه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1ABAA898-86C9-4C79-A512-ED6AF47C22BC)
 
 *اجزای اصلی یک سؤال در فرم ساخت پرسشنامه.*
 
@@ -196,11 +196,11 @@ updatedAt: "2026-11-22T14:11:08"
 -   **تنظیمات فیلد** در کنار نوع پاسخ: بر اساس نوع پاسخ انتخاب‌شده، تنظیمات همان فیلد را باز می‌کند تا طراح فرم آن را پیکربندی کند.
 -   **اجباری** در کنار نوع پاسخ: اگر فعال باشد، پاسخ دادن به سؤال الزامی است. تا زمانی که پاسخ وارد نشده باشد، کاربر اجازه رفتن به مرحله بعدی یا ثبت فرم را ندارد.
 
-![باز شدن تنظیمات فیلد پاسخ سؤال](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5C47A18E-B34A-4115-93DE-5E19E59EF29C)
+![باز شدن تنظیمات فیلد پاسخ سؤال](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4143F2B3-C0CE-482B-BBDB-9C3CCB6F2A68)
 
 *دسترسی از دکمه تنظیمات فیلد پاسخ به پنل تنظیمات نوع پاسخ انتخاب‌شده.*
 
-![پنل تنظیمات فیلد پاسخ](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D37F27BE-D2FD-4D7D-A9B6-663F3459A95D)
+![پنل تنظیمات فیلد پاسخ](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8FC644E2-A3B0-44C8-B082-5BDE245DA7FF)
 
 *نمای متمرکز از پنل تنظیمات فیلد پاسخ.*
 
@@ -213,7 +213,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **تنظیمات فیلد** در کنار قابلیت درج توضیحات، پنجره تنظیم ورودی توضیحات را باز می‌کند. این ورودی یک فیلد متنی است و تنظیمات آن همان تنظیمات فیلد متنی در فرم‌ساز است.
 -   **اجباری** در کنار قابلیت درج توضیحات، وارد کردن توضیح را الزامی می‌کند. اگر توضیح وارد نشود، کاربر اجازه رفتن به مرحله بعدی یا ثبت فرم را ندارد.
 
-![تنظیمات ورودی توضیحات سؤال](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8646EC72-16B6-46E3-9161-E573F777C409)
+![تنظیمات ورودی توضیحات سؤال](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DDB74BB2-12EF-41CA-8881-E9252C51CC2C)
 
 *باز کردن تنظیمات فیلد متنی مربوط به توضیحات سؤال.*
 
@@ -226,7 +226,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **تنظیمات فیلد** در کنار قابلیت درج فایل، پنجره تنظیم ورودی مستندات را باز می‌کند. این ورودی یک فیلد فایل است و تنظیمات آن همان تنظیمات فیلد فایل در فرم‌ساز است.
 -   **اجباری** در کنار قابلیت درج فایل، بارگذاری فایل را الزامی می‌کند. اگر فایل وارد نشود، کاربر اجازه رفتن به مرحله بعدی یا ثبت فرم را ندارد.
 
-![تنظیمات ورودی فایل سؤال](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=005F2CD9-1F18-412F-BE82-01491FB490FB)
+![تنظیمات ورودی فایل سؤال](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=662F97E4-30DC-4F06-BE81-AE2A0EFA3AAB)
 
 *باز کردن تنظیمات فیلد فایل مربوط به مستندات سؤال.*
 
@@ -234,11 +234,11 @@ updatedAt: "2026-11-22T14:11:08"
 
 برای هر سؤال داخل یک پرسشنامه می‌توان شرط تعریف کرد. تنظیم شرط از یک Filter Builder استفاده می‌کند و می‌تواند رفتار سؤال را بر اساس برقرار شدن شرط تغییر دهد.
 
-![باز کردن پنجره تنظیم شرط سؤال](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8428C0FF-D5CD-4BA7-B548-8E81EC5098E7)
+![باز کردن پنجره تنظیم شرط سؤال](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F228327B-F153-4A8E-A2CB-6A1E05FDD821)
 
 *دسترسی به تنظیم شرط از کارت سؤال.*
 
-![گزینه‌های قابل کنترل در شرط سؤال](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=47622943-4AF1-4DC7-839A-D64ED5C27299)
+![گزینه‌های قابل کنترل در شرط سؤال](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5090478A-2744-45BE-B822-3BA5E0549CE5)
 
 *گزینه‌های رفتاری که پس از برقرار شدن شرط قابل اعمال هستند.*
 
@@ -250,7 +250,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **پاسخ اجباری باشد:** اگر شرط برقرار باشد و گزینه فعال باشد، پاسخ سؤال اجباری می‌شود؛ اگر غیرفعال باشد، پاسخ سؤال اختیاری می‌شود؛ اگر مقدار خالی باشد، تغییری اعمال نمی‌شود.
 -   **توضیحات اجباری باشد:** اگر شرط برقرار باشد و گزینه فعال باشد، وارد کردن توضیحات اجباری می‌شود؛ اگر غیرفعال باشد، توضیحات اختیاری می‌شود؛ اگر مقدار خالی باشد، تغییری اعمال نمی‌شود.
 
-![تمرکز بر گزینه‌های رفتاری شرط](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9B9EA115-14BE-4167-9CE3-56705261B1DA)
+![تمرکز بر گزینه‌های رفتاری شرط](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F28D751D-49EF-425B-8E7E-DB97B005FC03)
 
 *نمای متمرکز از گزینه‌های تغییر رفتار سؤال هنگام برقرار شدن شرط.*
 
@@ -262,19 +262,19 @@ updatedAt: "2026-11-22T14:11:08"
 
 پرسشنامه‌ها علاوه بر مسیر داخل فرم‌ساز، از صفحه **پرسشنامه‌ها** نیز قابل مدیریت هستند. با انتخاب **افزودن پرسشنامه** در این صفحه، همان پنجره ساخت پرسشنامه باز می‌شود.
 
-![صفحه مدیریت پرسشنامه‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B6E639BE-FE09-4095-8D3F-72E883F3BB1D)
+![صفحه مدیریت پرسشنامه‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=88ECE24B-4DC2-4741-97C4-1441F97BC87F)
 
-*صفحه پرسشنامه‌ها برای ایجاد و مدیریت پرسشنامه‌ها.*
+*صفحه پرسشنامه‌ها برای ایجاد و مدیریت پرسشنا��ه‌ها.*
 
 ### بانک سؤالات
 
 در صفحه **بانک سؤالات** می‌توان سؤال‌هایی را از قبل در سامانه تعریف کرد تا بعداً هنگام ساخت پرسشنامه از آن‌ها استفاده شود. فرم ساخت سؤال در بانک سؤالات از نظر تنظیمات سؤال همان ساختار فرم سؤال داخل پرسشنامه را دارد.
 
-![صفحه بانک سؤالات](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=78203036-B35A-44A3-9865-06383574BCD3)
+![صفحه بانک سؤالات](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=17037AFE-9574-4162-BBEF-20E5D8552203)
 
 *فهرست سؤال‌های از پیش تعریف‌شده در بانک سؤالات.*
 
-![فرم ساخت سؤال در بانک سؤالات](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=93A35BD8-3EA2-4C6B-85E4-BE526C648D3F)
+![فرم ساخت سؤال در بانک سؤالات](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=ADB89150-82AB-4EA1-A4B2-D50DA48C3F4E)
 
 *ساخت سؤال مستقل برای استفاده مجدد در پرسشنامه‌ها.*
 
@@ -284,11 +284,11 @@ updatedAt: "2026-11-22T14:11:08"
 
 هنگام ساخت یا ویرایش پرسشنامه، با تایپ **عنوان سؤال** اگر سؤالی با همان عنوان از قبل در سامانه وجود داشته باشد، کاربر می‌تواند آن سؤال را انتخاب و مستقیماً در پرسشنامه استفاده کند.
 
-![پیشنهاد سؤال موجود هنگام تایپ عنوان](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0E326807-1F21-4C59-A2D6-5BBE79D9E620)
+![پیشنهاد سؤال موجود هنگام تایپ عنوان](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=601418BD-41C1-48E4-B2E1-A4D64AB9BAF5)
 
 *پیشنهاد سؤال موجود پس از وارد کردن عنوان سؤال.*
 
-![نمای متمرکز پیشنهاد سؤال موجود](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4ACE71AC-3593-4C64-870D-1010752A9825)
+![نمای متمرکز پیشنهاد سؤال موجود](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D9CEBE18-D234-40EC-B5B7-5BE702EC7B96)
 
 *انتخاب یک سؤال از سؤال‌های موجود سامانه.*
 
@@ -298,11 +298,11 @@ updatedAt: "2026-11-22T14:11:08"
 
 وقتی یک سؤال موجود برای پرسشنامه انتخاب می‌شود، **عنوان سؤال**، **نوع پاسخ** و **تنظیمات فیلد پاسخ** قابل تغییر نیستند.
 
-![سؤال موجود پس از انتخاب در پرسشنامه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DB18A89E-2192-42F0-9129-C80B6CB0F7B6)
+![سؤال موجود پس از انتخاب در پرسشنامه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6A0DEC30-88E6-4DA6-9243-DCB6FC970769)
 
 *سؤال انتخاب‌شده با بخش‌های اصلی غیرقابل ویرایش.*
 
-![نمای متمرکز سؤال انتخاب‌شده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D07037CE-FACF-4CCE-A2D9-F3346FD6939E)
+![نمای متمرکز سؤال انتخاب‌شده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DE26BA6F-C78B-431D-B48F-C35CD29115BC)
 
 *نمای متمرکز از سؤال موجود پس از انتخاب در پرسشنامه.*
 

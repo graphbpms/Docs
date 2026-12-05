@@ -3,19 +3,19 @@ id: 1409
 title: "SignaturePad - امضا"
 englishTitle: "SignaturePad Field"
 category: "01-form-builder/form-studio/fields/advanced"
-wikiPath: "1409"
-wikiUrl: "https://wiki.graphbpms.ir/1409"
+wikiPath: "Form/1394/1396/1407/1409"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1396/1407/1409"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","فیلدهای فرم","فیلدهای پیشرفته","SignaturePad - امضا"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.394Z"
 ---
 
 # SignaturePad - امضا
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `فیلدهای فرم` ❯ `فیلدهای پیشرفته` ❯ `SignaturePad - امضا`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1409](https://wiki.graphbpms.ir/1409)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1396/1407/1409](https://wiki.graphbpms.ir/Form/1394/1396/1407/1409)
 
 # فیلد امضاء SignaturePad
 
@@ -23,15 +23,15 @@ updatedAt: "2026-11-22T14:11:08"
 
 ## 01جایگاه SignaturePad در بوم طراحی و پنل اختصاصی
 
-در Form Builder، فیلد SignaturePad روی بوم طراحی فرم قرار می‌گیرد و تنظیمات اختصاصی آن از پنل **تنظیمات اختصاصی** قابل مشاهده است. در این پنل، گزینه‌های **رنگ پس‌زمینه**، **رنگ قلم**، **حداقل وزن قلم** و **حداکثر وزن قلم** در بخش **تنظیمات نمایشی** قرار دارند و **ارتفاع (px)** و **متن راهنما** در بخش **تنظیمات عمومی** دیده می‌شوند.
+در Form Builder، فیلد SignaturePad روی بوم طراحی فرم قرار می‌گیرد و تنظیمات اختصاصی آن از پنل **تنظیمات اختصاصی** قابل مشاهده است. در این پنل، گزینه‌های **رنگ پس‌زمینه**، **رنگ ��لم**، **حداقل وزن قلم** و **حداکثر وزن قلم** در بخش **تنظیمات نمایشی** قرار دارند و **ارتفاع (px)** و **متن راهنما** در بخش **تنظیمات عمومی** دیده می‌شوند.
 
-![نمای کلی Form Builder GraphBPMS با فیلد SignaturePad روی بوم و پنل تنظیمات اختصاصی در سمت چپ](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BF9FCC2A-C5B3-49D7-8276-7D2FB206A3D8)
+![نمای کلی Form Builder GraphBPMS با فیلد SignaturePad روی بوم و پنل تنظیمات اختصاصی در سمت چپ](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A90EDA3C-0B73-4C77-9810-B425C028B641)
 
 *نمای کلی فیلد SignaturePad روی بوم طراحی و پنل تنظیمات اختصاصی آن.*
 
 نمای نزدیک بوم طراحی، خود فیلد SignaturePad را در فرم نشان می‌دهد.
 
-![نمای نزدیک فیلد SignaturePad روی بوم طراحی فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1969AC0B-B548-40CB-BFAB-B9B0E9066C06)
+![نمای نزدیک فیلد SignaturePad روی بوم طراحی فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=33353CA5-CA3C-45E8-AE3F-729CA227FEA2)
 
 *نمای نزدیک فیلد SignaturePad روی بوم طراحی Form Builder.*
 
@@ -47,7 +47,7 @@ updatedAt: "2026-11-22T14:11:08"
 > [!NOTE]
 > **نکته:** مقدار پیش‌فرض **رنگ پس‌زمینه** برابر null است.
 
-![گزینه‌های رنگ پس‌زمینه و رنگ قلم در تنظیمات نمایشی SignaturePad](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3EF6D75B-C964-4C15-8996-D9F3B725C6C7)
+![گزینه‌های رنگ پس‌زمینه و رنگ قلم در تنظیمات نمایشی SignaturePad](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BCEAD27A-99BF-4F85-98D6-97C0183E513E)
 
 *گزینه‌های رنگ پس‌زمینه و رنگ قلم در تنظیمات نمایشی SignaturePad.*
 
@@ -62,7 +62,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 در نمای رابط این آموزش، مقدار **حداقل وزن قلم** برابر 0.5 و مقدار **حداکثر وزن قلم** برابر 2.5 دیده می‌شود.
 
-![مقادیر حداقل وزن قلم و حداکثر وزن قلم در SignaturePad](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=314C297A-75E6-4942-8293-D6B7C905C909)
+![مقادیر حداقل وزن قلم و حداکثر وزن قلم در SignaturePad](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D6B6F649-9FDE-4198-985C-845A9AC84E79)
 
 *فیلدهای حداقل و حداکثر وزن قلم در SignaturePad.*
 
@@ -77,7 +77,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 در نمای رابط، مقدار **ارتفاع (px)** برابر 500 دیده می‌شود و کادر **متن راهنما** خالی است.
 
-![تنظیم ارتفاع بر حسب پیکسل و کادر متن راهنما در SignaturePad](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D10446A0-EB98-406D-9875-2E0BB1DF6FC1)
+![تنظیم ارتفاع بر حسب پیکسل و کادر متن راهنما در SignaturePad](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=EDC5FAA4-2425-46A5-8F99-65933E7274CD)
 
 *تنظیم ارتفاع SignaturePad و متن راهنمای نمایش‌داده‌شده به کاربر نهایی.*
 

@@ -3,49 +3,49 @@ id: 109
 title: "فعال سازی آفلاین"
 englishTitle: "Offline License Activation"
 category: "05-system/license"
-wikiPath: "109"
-wikiUrl: "https://wiki.graphbpms.ir/109"
+wikiPath: "SystemSetting/License"
+wikiUrl: "https://wiki.graphbpms.ir/SystemSetting/License"
 breadcrumbs: ["مدیریت سیستم","مدیریت مجوز گراف","فعال سازی آفلاین"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.584Z"
 ---
 
 # فعال سازی آفلاین
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت سیستم` ❯ `مدیریت مجوز گراف` ❯ `فعال سازی آفلاین`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/109](https://wiki.graphbpms.ir/109)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/SystemSetting/License](https://wiki.graphbpms.ir/SystemSetting/License)
 
 # فعال سازی آفلاین مجوز
 
 بعد از اتمام فرایند نصب سامانه هنگامی که سامانه را در مرور گر خود باز می کنید صفحه سیستم مدیریت مجوز های گراف برای شما باز می شود
 
-![license7.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0CEB7612-BA75-477D-B889-3787484A994F.png)
+![license7.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DCAFB53A-DB9F-4248-8F47-6DB1C0B63B4F.png)
 
 *صفحه سیستم مدیریت مجوزهای گراف*
 
 با فشردن دکمه فعال سازی آفلاین صفحه زیر برای شما باز می شود
 
-![license8.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=29E0F4D9-84B7-4A69-9962-45D6EE57C206.png)
+![license8.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2D0B5FED-E308-4FE0-8DE8-61F00FE8805C.png)
 
 *صفحه فعال سازی آفلاین*
 
 در این بخش با فشردن دکمه ایجاد توکن فعال سازی آفلاین با صفحه زیر مواجه خواهید شد :
 
-![license9.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=374257C0-1686-41F1-8978-7607425DEF88.png)
+![license9.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5686E271-5072-4D44-9FEF-6510446907E5.png)
 
 *ایجاد توکن فعال سازی آفلاین*
 
 بعد از تایید این مورد که بیانگر اطمینان شما از فعال سازی این مجوز با رشته بانک اطلاعاتی موجود در Web.config شماست وارد مرحله بعدی می شوید :
 
-![license10.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EC56B282-8C14-4408-BD28-E521D05ABB1B.png)
+![license10.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6A1C631B-2A6D-4656-9B3B-1BE14E0B6B81.png)
 
 *تایید رشته بانک اطلاعاتی*
 
 در این بخش بعد مطالعه راهنما فعال سازی آفلاین مجوز ، برای اعمال مراحل باید دکمه بله را کلیک کرده و بعد از آن توکن ایجاد شده در کادر توکن فعال سازی مجوز مواجه می شوید :
 
-![license11.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=67DDB1B4-5CB0-488D-A27E-B24DBA46EBDA.png)
+![license11.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=EA70E034-69A4-4999-BCCF-AA29C91F8C52.png)
 
 *نمایش توکن فعال سازی مجوز*
 
@@ -60,25 +60,25 @@ updatedAt: "2026-11-22T14:11:08"
 
 وارد سامانه [https://graphbpms.ir](https://graphbpms.ir) شوید
 
-![license12.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=846A4710-BA06-4B3F-8A86-F6C5D28B8633.png)
+![license12.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=087EEA3A-D29D-4EF7-B62B-AE0B46B6CE4E.png)
 
 *ورود به سامانه graphbpms.ir*
 
 در صفحه اول وارد تب دریافت مجوز شوید و بعد از مشاهده ردیف مجوز مورد نظر که قصد فعال سازی آن را دارید و کلیک بر روی دکمه فعال سازی وارد صفحه زیر می شوید :
 
-![license13.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D5E7D88B-2FE5-4BA5-8413-40A4E46B4C4E.png)
+![license13.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0660B127-6DF5-47F5-B9A6-8DA2BFC086AD.png)
 
 *تب دریافت مجوز*
 
 در این قسمت با جایگذاری توکن کپی شده و فشردن دکمه "فعال سازی" با پیغام زیر مواجه خواهید شد :
 
-![license14.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=98DA19A6-5DF9-4063-BDE4-7452C298E13D.png)
+![license14.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E44F3D18-A5D2-416D-8AED-7646C4766B41.png)
 
 *جایگذاری توکن و فعال سازی*
 
 در این مرحله تایید و اطمینان خود را از فعال سازی محوز برای سامانه مورد نظر با فشردن دکمه "بله" ثبت کنید
 
-![license15.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D2978CBE-8CBD-43E4-A0A5-6612A92066A8.png)
+![license15.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=620F42AC-60AD-43BC-AB45-FB658C89E421.png)
 
 *تایید فعال سازی مجوز*
 
@@ -91,13 +91,13 @@ updatedAt: "2026-11-22T14:11:08"
 
 برای ادامه فرایند فعال سازی افلاین به صفحه مدیریت مجوز های گراف بازگردید و دکمه "اعمال کردن فایل مجوز دانلود شده " انتخاب کنید تا کادر زیر برای شما باز شود .
 
-![license16.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2232C9B5-5AC1-4369-BDAE-5D8C3142628B.png)
+![license16.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D8A61B20-5707-4FDE-A827-FA3AC7BA2DD4.png)
 
 *اعمال فایل مجوز دانلود شده*
 
 در این بخش باید فایل دانلود شده در مراحل قبل از سامانه graphbpms.ir را انتخاب کنید و دکمه open را کلیک کنید
 
-![license17.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=04328599-DC0B-4A3B-BC39-F378E103E02D.png)
+![license17.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=88C67450-74A5-4EA9-B910-38335CFCB044.png)
 
 *انتخاب فایل مجوز*
 
@@ -108,12 +108,12 @@ updatedAt: "2026-11-22T14:11:08"
 >
 > توجه داشته باشید که این بخش آخرین مرحله برای فعال سازی مجوز گراف به صورت آفلاین می باشد و در صورت موفقیت سامانه شما ریستارت شده و به صفحه ورود منتقل خواهید شد
 
-![license18.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2DB851A3-3A73-426F-A336-AFF147FA32E6.png)
+![license18.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8F7A6D66-20FF-48A3-9073-4CDF29F635BC.png)
 
 *تایید نهایی فعال سازی*
 
 در این مرحله سامانه شما با موفقیت فعال سازی شده است .
 
-![license19.png](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=97084E68-59F5-41A8-8A21-DC2B7C9DC27B.png)
+![license19.png](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4CD5B64B-0808-49AC-85E3-DC07FEC11D7C.png)
 
 *فعال سازی موفق سامانه*

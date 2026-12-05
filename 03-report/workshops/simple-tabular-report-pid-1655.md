@@ -3,19 +3,19 @@ id: 1655
 title: "کارگاه جامع گزارش‌ساز (سناریوی Master-Detail)"
 englishTitle: "Workshop: Simple Tabular Report"
 category: "03-report/workshops"
-wikiPath: "1655"
-wikiUrl: "https://wiki.graphbpms.ir/1655"
+wikiPath: "Report/1654/1655"
+wikiUrl: "https://wiki.graphbpms.ir/Report/1654/1655"
 breadcrumbs: ["گزارش ساز پیشرفته","مثال‌های کاربردی و کارگاه جامع گزارش‌ساز","کارگاه جامع گزارش‌ساز (سناریوی Master-Detail)"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:43.849Z"
 ---
 
 # کارگاه جامع گزارش‌ساز (سناریوی Master-Detail)
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `گزارش ساز پیشرفته` ❯ `مثال‌های کاربردی و کارگاه جامع گزارش‌ساز` ❯ `کارگاه جامع گزارش‌ساز (سناریوی Master-Detail)`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1655](https://wiki.graphbpms.ir/1655)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Report/1654/1655](https://wiki.graphbpms.ir/Report/1654/1655)
 
 REPORT-07 REPORT کارگاه جامع گزارش‌ساز (Report Builder Workshop)
 
@@ -92,7 +92,7 @@ REPORT-07 REPORT کارگاه جامع گزارش‌ساز (Report Builder Works
 
 این فرم شامل فیلدهای عنوان پروژه، کد پروژه، دسته‌بندی موضوعی، مبالغ بودجه و درصد پیشرفت است:
 
-![فرم الکترونیک تعریف پروژه در فرم‌ساز](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E2E9BC9E-7E9A-4178-972F-6C874ED98D54)
+![فرم الکترونیک تعریف پروژه در فرم‌ساز](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AC48EA64-7071-4E49-9361-B7D32892436B)
 
 *فرم الکترونیک پروژه‌ها در فرم‌ساز شامل کنترل‌های عنوان، دسته‌بندی، مبالغ و پیشرفت*
 
@@ -100,7 +100,7 @@ REPORT-07 REPORT کارگاه جامع گزارش‌ساز (Report Builder Works
 
 فرم دوم برای ثبت مبالغ صورت‌وضعیت‌ها طراحی شده و از طریق کلید خارجی `ProjectId` به پروژه والد متصل است:
 
-![فرم ثبت صورت‌وضعیت‌ها با اتصال به پروژه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3950822A-5034-4888-9263-AA04A056A511)
+![فرم ثبت صورت‌وضعیت‌ها با اتصال به پروژه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CD23C228-8D67-46E4-B3DD-57D106548A3A)
 
 *فرم ثبت صورت‌وضعیت‌ها شامل فیلدهای شماره صورت‌وضعیت، عنوان، مبلغ ریالی و کلید پروژه والد*
 
@@ -108,11 +108,11 @@ REPORT-07 REPORT کارگاه جامع گزارش‌ساز (Report Builder Works
 
 موتور فرم‌ساز GraphBPMS به‌صورت خودکار جداول `GB_Project` و `GB_Invoice` را در دیتابیس ساخته و داده‌های ثبت‌شده را در آن‌ها ذخیره می‌کند:
 
-![ثبت داده‌ها در پایگاه‌داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4C7A4923-8E33-4BA1-9944-C10447686881)
+![ثبت داده‌ها در پایگاه‌داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3A21A289-95B8-4980-8F5A-553D3811B100)
 
 *جدول رکوردهای ثبت‌شده پروژه‌ها با مقادیر واقعی بودجه، پیشرفت و شناسه‌ها*
 
-![ساختار فیلدهای جدول در پایگاه‌داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BA79933C-F52F-4B77-A4C4-CC17D9E17076)
+![ساختار فیلدهای جدول در پایگاه‌داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=87B184A7-6418-4769-85DE-3BBE3BC83801)
 
 *ساختار فیلدهای دیتابیس شامل شناسه‌های عددی، انواع متنی و فیلدهای محاسباتی*
 
@@ -120,7 +120,7 @@ REPORT-07 REPORT کارگاه جامع گزارش‌ساز (Report Builder Works
 
 از منوی **مدیریت منابع اطلاعاتی ← منبع داده** وارد بخش Provider Manager می‌شویم تا منابع داده SQL را پیکربندی کنیم:
 
-![پیشخوان مدیریت منابع داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=16CA5C1E-7885-433B-A15E-449917614ECB)
+![پیشخوان مدیریت منابع داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9635E4D2-4808-43AC-92B9-A90E5AC75E91)
 
 *پیشخوان مدیریت منابع داده (Data Provider Manager) در منوی منابع اطلاعاتی*
 
@@ -145,15 +145,15 @@ FROM GB_Project
 WHERE (@CategoryId IS NULL OR CategoryId = @CategoryId)
 ```
 
-![کوئری منبع داده Master در Query Builder](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=74C2B336-B495-41A8-91AF-DE6050062A90)
+![کوئری منبع داده Master در Query Builder](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E2245C3D-1CBF-47A7-95F7-C9E4084B246F)
 
 *کوئری استخراج اطلاعات پروژه‌ها و تعریف پارامتر فیلتر CategoryId*
 
-![تنظیم پارامتر ورودی CategoryId](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=946A5C1E-1050-441C-938B-5C9C9DE4FE2E)
+![تنظیم پارامتر ورودی CategoryId](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2E27E70C-446F-4E38-ACA2-18E492840CF9)
 
 *پیکربندی پارامتر @CategoryId در تب پارامترها و تعیین نوع داده عددی*
 
-![تست واکشی داده‌های منبع Master](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=00CA881B-44B2-4002-A25C-F42F8D743E14)
+![تست واکشی داده‌های منبع Master](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D79F7521-D40F-4C3D-9B08-B4390E998BF4)
 
 *تست موفقیت‌آمیز اجرای کوئری Master و بازگشت ۳ رکورد پروژه در Query Builder*
 
@@ -174,15 +174,15 @@ FROM GB_Invoice
 WHERE ProjectId = @ProjectId
 ```
 
-![کوئری شرطی منبع داده Detail](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4109EFF1-5F22-4606-A449-A555273D9F76)
+![کوئری شرطی منبع داده Detail](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=94B419A1-B028-4129-9F2C-A527332FA47D)
 
 *کوئری منبع داده صورت‌وضعیت‌ها با فیلتر دقیق بر روی کلید خارجی ProjectId = @ProjectId*
 
-![تعریف پارامتر ورودی ProjectId](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D7F4181F-843B-4D87-A39C-0F0DD6AA6755)
+![تعریف پارامتر ورودی ProjectId](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7943E2F2-6D01-4248-8BB6-ADB2070DBCF2)
 
 *پیکربندی پارامتر @ProjectId در منبع فرزند جهت دریافت شناسه پروژه از والد*
 
-![تست واکشی رکوردهای فرزند با مقداردهی آزمایشی کلید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9A1C530F-DBEE-4D1C-8122-BF0E0B6CAF1C)
+![تست واکشی رکوردهای فرزند با مقداردهی آزمایشی کلید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9D3890B7-4ADA-4CD3-A826-D723C91AF2C3)
 
 *تست اجرای کوئری فرزند با ارسال شناسه پروژه و واکشی دقیق صورت‌وضعیت‌های متناظر*
 
@@ -190,7 +190,7 @@ WHERE ProjectId = @ProjectId
 
 در پیشخوان گزارش‌ساز، دکمه **«+ ایجاد گزارش»** را زده و منبع داده Master پروژه‌ها را به عنوان منبع مبنا برمی‌گزینیم:
 
-![ثبت گزارش با منبع داده Master در پیشخوان](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=06F583F2-6698-439E-93B7-EE9BC3ABBC53)
+![ثبت گزارش با منبع داده Master در پیشخوان](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6F336E6B-F320-47E9-9E87-5EC5D3B85CB0)
 
 *فرم ایجاد گزارش جدید، انتخاب منبع داده «پروژه های عمرانی (master)» و ورود به استودیو*
 
@@ -198,7 +198,7 @@ WHERE ProjectId = @ProjectId
 
 با ورود به استودیو، کارت‌های فیلدهای منبع Master لود شده و عناوین ستون‌ها به فارسی خوانا بازتعریف می‌شوند:
 
-![بارگذاری کارت‌های فیلدهای منبع Master روی بوم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=AE37E447-A02C-4FB1-9B84-D392B40B8CB1)
+![بارگذاری کارت‌های فیلدهای منبع Master روی بوم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=280C3F0A-A531-45EC-9934-F48B308EB5CC)
 
 *بوم استودیو و استقرار کارت‌های فیلد منبع Master پروژه‌ها*
 
@@ -206,11 +206,11 @@ WHERE ProjectId = @ProjectId
 
 از زبانه منابع داده در سایدبار سمت راست، دکمه **«+ افزودن منبع داده»** را فشرده و منبع `صورت وضعیت ها (detail)` را اضافه می‌کنیم:
 
-![دکمه افزودن منبع داده دوم در سایدبار استودیو](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9E74D7F8-7B77-4482-AB20-E2BAD2C23AF4)
+![دکمه افزودن منبع داده دوم در سایدبار استودیو](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1F074ACB-8A96-484C-AC96-9894CF54341C)
 
 *کلیک بر روی «افزودن منبع داده» در پنل کناری استودیو جهت اضافه کردن لایه دوم داده*
 
-![انتخاب منبع Detail در لیست منابع داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A8BD546C-D203-4A69-B977-A5554C472032)
+![انتخاب منبع Detail در لیست منابع داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7CE06784-9AA6-4D48-A7B6-2191FE781925)
 
 *انتخاب منبع داده صورت‌وضعیت‌ها و بارگذاری ساختار آن در استودیو*
 
@@ -218,11 +218,11 @@ WHERE ProjectId = @ProjectId
 
 در تنظیمات منبع فرزند، پارامتر `@ProjectId` را به فیلد خروجی `Id` منبع والد مپ می‌کنیم. این نگاشت تضمین می‌کند که با کلیک روی هر پروژه، شناسه آن مستقیماً به کوئری فرزند ارسال شود:
 
-![ورود به تب اتصال پارامترها در استودیو](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C1736A9A-0EA3-4FC9-92E3-848FE3A9024C)
+![ورود به تب اتصال پارامترها در استودیو](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=182AB2D6-3D45-4CB8-8836-4E6E3BCE2002)
 
 *تب اتصال پارامترها (Parameter Binding) در تنظیمات منبع داده دوم استودیو*
 
-![اتصال پارامتر ProjectId فرزند به فیلد Id والد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=10FB84AE-63D9-409B-9DF2-97B09C0FE1D5)
+![اتصال پارامتر ProjectId فرزند به فیلد Id والد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C1ACE6E2-0271-41BB-B970-77F1B42AAF4D)
 
 *نگاشت قطعی پارامتر @ProjectId به فیلد Id منبع والد پروژه‌ها*
 
@@ -230,7 +230,7 @@ WHERE ProjectId = @ProjectId
 
 در تب پیش‌نمایش، گرید Master-Detail دو سطحی رندر می‌شود. کاربر با کلیک روی سطر هر پروژه، زیرجدول صورت‌وضعیت‌های آن را با سرعت بالا مشاهده می‌کند:
 
-![پیش‌نمایش تعاملی Master-Detail گرید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C20F7CFF-E93C-4486-BCFD-2AFA0E663FCB)
+![پیش‌نمایش تعاملی Master-Detail گرید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B65AEEF0-1130-4A3A-A659-81EBA2D3758A)
 
 *جدول پیش‌نمایش پروژه‌ها به‌همراه زیرجدول بازشونده صورت‌وضعیت‌ها با عناوین کاملاً فارسی*
 
@@ -242,11 +242,11 @@ WHERE ProjectId = @ProjectId
 
 در استودیوی نمودار ابتدا نمودار والد بر اساس منبع Master (محور X: عنوان پروژه، محور Y: بودجه مصوب ریالی) ساخته شده و سپس نمودار فرزند بر اساس منبع Detail (محور X: شرح صورت‌وضعیت، محور Y: مبلغ ریالی) تعریف می‌گردد.
 
-![سوئیچ فعال‌سازی Dril Down در بالای تنظیمات نمودار فرزند](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D774A309-4FF8-482B-B843-D077298BC57A)
+![سوئیچ فعال‌سازی Dril Down در بالای تنظیمات نمودار فرزند](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=582EB154-9012-4CF2-9D59-56DA0F1F4832)
 
 *روشن کردن سوئیچ کلیدی «فعال سازی Dril Down» در بالای آکاردئون‌های نمودار فرزند*
 
-![انتخاب نمودار والد در دریل‌داون](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=28D74D76-5C87-4E5D-8281-FF42BC7F5AE7)
+![انتخاب نمودار والد در دریل‌داون](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E690B3EA-5ADF-41ED-8EC3-502730FE9CC8)
 
 *انتخاب نمودار اول («نام پروژه و بودجه مصوب آن») به عنوان والد نمودار فرزند*
 
@@ -256,13 +256,13 @@ WHERE ProjectId = @ProjectId
 
 **۱. وضعیت اولیه پیش از کلیک (Pre-Click Master State):** ابتدا تنها نمودار والد با ۳ ستون بودجه ۵۰، ۲۵ و ۱۵ میلیارد ریالی ظاهر می‌شود و نمودار فرزند هنوز در حالت مخفی قرار دارد:
 
-![نمودار والد پروژه‌ها پیش از کلیک](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5442179D-C3C4-4CCD-9BEF-A17E86712DE6)
+![نمودار والد پروژه‌ها پیش از کلیک](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F8B30721-6BA2-44EB-9832-D4C2C90CF0D5)
 
 *وضعیت اولیه پیش‌نمایش چارت والد؛ نمایش ستون‌های بودجه ۵۰، ۲۵ و ۱۵ میلیارد ریالی پروژه‌ها*
 
 **۲. هاور ماوس روی ستون پروژه (Hover & Focus Preview):** کاربر نشانگر ماوس را روی ستون پروژه «توسعه زیرساخت مرکز داده و اتاق سرور» می‌برد. نشانگر تغییر حالت داده و خط تراز به برچسب 25B در محور عمودی متصل شده و تولتیپ بودجه ۲۵ میلیارد ریالی را نمایش می‌دهد:
 
-![هاور ماوس روی پروژه دیتاسنتر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BEC732B4-AF58-4ED8-9502-323DD4C44482)
+![هاور ماوس روی پروژه دیتاسنتر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2B33C023-B626-44B1-A584-E02D16379BE9)
 
 *هاور ماوس روی ستون پروژه دیتاسنتر؛ هایلایت سبز عنوان پروژه و نمایش مقدار ۲۵ میلیارد ریال*
 
@@ -272,11 +272,11 @@ WHERE ProjectId = @ProjectId
 -   **چیپ فیلتر فعال:** عبارت `محدود شده با مقادیر: [ProjectId: توسعه زیرساخت مرکز داده]` وضعیت فیلتر را شفاف می‌سازد.
 -   **رندر اقلام مالی تفکیکی:** دو قلم هزینه این پروژه شامل ۸۰۰ میلیون ریال (خرید رک‌های سرور) و ۲۰۰ میلیون ریال (مشاوره امنیت شبکه) روی نمودار رندر می‌شوند.
 
-![انتقال زنده به نمودار ریز اقلام هزینه با کلیک کاربر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=32E2B2D1-85F3-4A91-95BE-84ABE6771461)
+![انتقال زنده به نمودار ریز اقلام هزینه با کلیک کاربر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4A48BF7F-BAE7-4B45-8B2D-A8ED8EBCDB4D)
 
 *نمودار دریل‌داون اقلام هزینه پس از کلیک کاربر؛ همراه با دکمه «← بازگشت» و میله‌های تفکیکی ۸۰۰ و ۲۰۰ میلیون ریالی*
 
-![نمای تلفیقی دریل‌داون در کنار پنل تنظیمات](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BC7F540C-0C83-4240-AE04-A651CE8E43C7)
+![نمای تلفیقی دریل‌داون در کنار پنل تنظیمات](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=156DF3D5-49E5-4240-A2F3-5751FD21C759)
 
 *پیش‌نمایش خروجی دریل‌داون در کنار پنل تنظیمات محورها و سری وابسته در استودیوی ساخت چارت*
 

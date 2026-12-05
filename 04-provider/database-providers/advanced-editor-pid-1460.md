@@ -3,19 +3,19 @@ id: 1460
 title: "Advanced Editor"
 englishTitle: "Advanced Query Editor"
 category: "04-provider/database-providers"
-wikiPath: "1460"
-wikiUrl: "https://wiki.graphbpms.ir/1460"
+wikiPath: "1450/1456/1460"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1456/1460"
 breadcrumbs: ["مدیریت منابع داده Provider","Providerهای بانک اطلاعاتی","Advanced Editor"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.336Z"
 ---
 
 # Advanced Editor
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `Providerهای بانک اطلاعاتی` ❯ `Advanced Editor`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1460](https://wiki.graphbpms.ir/1460)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1456/1460](https://wiki.graphbpms.ir/1450/1456/1460)
 
 # Advanced Editor
 
@@ -82,4 +82,4 @@ Editor فعلی از Ace Editor در حالت SQL استفاده می‌کند.
 
 در ویرایشگر پیشرفته می‌توان یک Batch SQL کامل را به‌صورت مستقیم تعریف کرد. در صفحه نهایی، متن Query، پارامترهای شناسایی‌شده و فیلدهای خروجی در کنار هم نمایش داده می‌شوند تا قبل از ذخیره بتوان Contract نهایی Provider را کنترل کرد.
 
-![نمای نهایی Provider از نوع ویرایشگر پیشرفته؛ متن Batch SQL، پارامترهای ورودی و فیلدهای خروجی در صفحه جزئیات منبع داده نمایش داده می‌شوند.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5B86114D-48FC-429A-A416-62CBB46D6A08)
+![نمای نهایی Provider از نوع ویرایشگر پیشرفته؛ متن Batch SQL، پارامترهای ورودی و فیلدهای خروجی در صفحه جزئیات منبع داده نمایش داده می‌شوند.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DD1B4450-3EE6-4F63-8791-BDD9F08BC103)

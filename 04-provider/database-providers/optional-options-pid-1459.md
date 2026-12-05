@@ -3,19 +3,19 @@ id: 1459
 title: "Optional Options"
 englishTitle: "Optional Settings & Advanced Parameters"
 category: "04-provider/database-providers"
-wikiPath: "1459"
-wikiUrl: "https://wiki.graphbpms.ir/1459"
+wikiPath: "1450/1456/1459"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1456/1459"
 breadcrumbs: ["مدیریت منابع داده Provider","Providerهای بانک اطلاعاتی","Optional Options"]
 priority: 3
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.297Z"
 ---
 
 # Optional Options
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `Providerهای بانک اطلاعاتی` ❯ `Optional Options`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1459](https://wiki.graphbpms.ir/1459)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1456/1459](https://wiki.graphbpms.ir/1450/1456/1459)
 
 # Optional Options
 
@@ -89,11 +89,11 @@ Provider از نوع `OptionalOptions` برای نگهداری داده‌های
 
 در نمونه تصاویر، یک Provider با عنوان «ماه‌های سال» ساخته شده است. گروه، مجموعه ماه‌ها را مشخص می‌کند و هر ماه یک Option مستقل با Id، Code و Title خود است. نتیجه نهایی Provider همان لیستی است که در Selective قابل استفاده خواهد بود.
 
-![گام اطلاعات منبع داده برای Provider از نوع «گزینه‌های اختیاری»؛ عنوان منبع، توضیحات و انتخاب وابستگی به منبع/گروه دیگر در این مرحله مشخص می‌شود.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A11A1DE8-B964-4A99-943A-E2305DBDA658)
+![گام اطلاعات منبع داده برای Provider از نوع «گزینه‌های اختیاری»؛ عنوان منبع، توضیحات و انتخاب وابستگی به منبع/گروه دیگر در این مرحله مشخص می‌شود.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2FEDDBB3-42C2-4466-BC4B-730BEAA638EA)
 
-![مدیریت گزینه‌های یک گروه؛ هر گزینه دارای شناسه، Code، Title و در صورت نیاز وابستگی به گزینه دیگر است. در این نمونه ماه‌های سال به‌عنوان داده پایه تعریف شده‌اند.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B7BCB66B-CF3A-43B9-8EBF-FB07718C327E)
+![مدیریت گزینه‌های یک گروه؛ هر گزینه دارای شناسه، Code، Title و در صورت نیاز وابستگی به گزینه دیگر است. در این نمونه ماه‌های سال به‌عنوان داده پایه تعریف شده‌اند.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0098A49F-7504-41EF-929C-813090460B8D)
 
-![نمای مقادیر نهایی Provider گزینه‌های اختیاری؛ خروجی قابل‌مصرف در Form Builder از همین مجموعه گزینه‌ها تشکیل می‌شود.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9E0C625D-46A0-4138-A456-9D5C96F7EADD)
+![نمای مقادیر نهایی Provider گزینه‌های اختیاری؛ خروجی قابل‌مصرف در Form Builder از همین مجموعه گزینه‌ها تشکیل می‌شود.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=291E85D2-4997-403D-BEE6-A4B2AEBC3D9D)
 
 ## 10.7. الگوی پیشنهادی استفاده
 

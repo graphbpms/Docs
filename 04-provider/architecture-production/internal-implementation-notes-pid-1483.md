@@ -3,19 +3,19 @@ id: 1483
 title: "Internal Implementation Notes"
 englishTitle: "Internal Implementation & Memory Lifecycle"
 category: "04-provider/architecture-production"
-wikiPath: "1483"
-wikiUrl: "https://wiki.graphbpms.ir/1483"
+wikiPath: "1450/1480/1483"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1480/1483"
 breadcrumbs: ["مدیریت منابع داده Provider","طراحی معماری و Production","Internal Implementation Notes"]
 priority: 3
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.317Z"
 ---
 
 # Internal Implementation Notes
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `طراحی معماری و Production` ❯ `Internal Implementation Notes`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1483](https://wiki.graphbpms.ir/1483)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1480/1483](https://wiki.graphbpms.ir/1450/1480/1483)
 
 # Internal Implementation Notes
 

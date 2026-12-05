@@ -3,19 +3,19 @@ id: 155
 title: "راهنمای استفاده از سرویس های عمومی گراف"
 englishTitle: "Public Web Services Architecture"
 category: "06-services"
-wikiPath: "155"
-wikiUrl: "https://wiki.graphbpms.ir/155"
+wikiPath: "modules/services"
+wikiUrl: "https://wiki.graphbpms.ir/modules/services"
 breadcrumbs: ["سرویس های عمومی گراف","راهنمای استفاده از سرویس های عمومی گراف"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.575Z"
 ---
 
 # راهنمای استفاده از سرویس های عمومی گراف
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `سرویس های عمومی گراف` ❯ `راهنمای استفاده از سرویس های عمومی گراف`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/155](https://wiki.graphbpms.ir/155)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/modules/services](https://wiki.graphbpms.ir/modules/services)
 
 # سرویس های عمومی سیستم مدیریت فرآیندهای کسب و کار گراف
 

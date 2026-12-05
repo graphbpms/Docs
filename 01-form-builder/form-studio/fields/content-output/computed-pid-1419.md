@@ -3,19 +3,19 @@ id: 1419
 title: "Computed - محاسباتی"
 englishTitle: "Computed Expression Field"
 category: "01-form-builder/form-studio/fields/content-output"
-wikiPath: "1419"
-wikiUrl: "https://wiki.graphbpms.ir/1419"
+wikiPath: "Form/1394/1396/1416/1419"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1396/1416/1419"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","فیلدهای فرم","محتوا و خروجی","Computed - محاسباتی"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.506Z"
 ---
 
 # Computed - محاسباتی
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `فیلدهای فرم` ❯ `محتوا و خروجی` ❯ `Computed - محاسباتی`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1419](https://wiki.graphbpms.ir/1419)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1396/1416/1419](https://wiki.graphbpms.ir/Form/1394/1396/1416/1419)
 
 # فیلد محاسباتی — Computed
 

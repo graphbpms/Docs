@@ -3,19 +3,19 @@ id: 1471
 title: "File Input، File Output و File Input + Output"
 englishTitle: "Binary File Streaming & Attachments"
 category: "04-provider/execution-lifecycle"
-wikiPath: "1471"
-wikiUrl: "https://wiki.graphbpms.ir/1471"
+wikiPath: "1450/1468/1471"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1468/1471"
 breadcrumbs: ["مدیریت منابع داده Provider","اجرای Provider در کد","File Input، File Output و File Input + Output"]
 priority: 3
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.306Z"
 ---
 
 # File Input، File Output و File Input + Output
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `اجرای Provider در کد` ❯ `File Input، File Output و File Input + Output`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1471](https://wiki.graphbpms.ir/1471)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1468/1471](https://wiki.graphbpms.ir/1450/1468/1471)
 
 # File Input، File Output و File Input + Output
 

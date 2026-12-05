@@ -3,19 +3,19 @@ id: 1598
 title: "نمای کلی مدیریت و مدل‌سازی فرآیندها"
 englishTitle: "Process Management Overview"
 category: "02-process/overview"
-wikiPath: "1598"
-wikiUrl: "https://wiki.graphbpms.ir/1598"
+wikiPath: "Process/1597/1598"
+wikiUrl: "https://wiki.graphbpms.ir/Process/1597/1598"
 breadcrumbs: ["مدیریت و مدل‌سازی فرآیندها","شروع کار و مدیریت فرآیندها","نمای کلی مدیریت و مدل‌سازی فرآیندها"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.106Z"
 ---
 
 # نمای کلی مدیریت و مدل‌سازی فرآیندها
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت و مدل‌سازی فرآیندها` ❯ `شروع کار و مدیریت فرآیندها` ❯ `نمای کلی مدیریت و مدل‌سازی فرآیندها`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1598](https://wiki.graphbpms.ir/1598)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Process/1597/1598](https://wiki.graphbpms.ir/Process/1597/1598)
 
 # فرایندساز
 

@@ -3,19 +3,19 @@ id: 196
 title: "فیلم های آموزشی فرآیند"
 englishTitle: "BPMN Process Modeling Workshop"
 category: "08-video-tutorials"
-wikiPath: "196"
-wikiUrl: "https://wiki.graphbpms.ir/196"
+wikiPath: "VideoTraining/ProcessGeneratorTutorial"
+wikiUrl: "https://wiki.graphbpms.ir/VideoTraining/ProcessGeneratorTutorial"
 breadcrumbs: ["فیلم های آموزشی","ماژول فرآیند","فیلم های آموزشی فرآیند"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.567Z"
 ---
 
 # فیلم های آموزشی فرآیند
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فیلم های آموزشی` ❯ `ماژول فرآیند` ❯ `فیلم های آموزشی فرآیند`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/196](https://wiki.graphbpms.ir/196)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/VideoTraining/ProcessGeneratorTutorial](https://wiki.graphbpms.ir/VideoTraining/ProcessGeneratorTutorial)
 
 # آموزش جامع ماژول فرآیندساز GraphBPMS
 

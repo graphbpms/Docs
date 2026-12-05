@@ -3,19 +3,19 @@ id: 1470
 title: "Result و providerResult"
 englishTitle: "ProviderResult & Response Handling"
 category: "04-provider/execution-lifecycle"
-wikiPath: "1470"
-wikiUrl: "https://wiki.graphbpms.ir/1470"
+wikiPath: "1450/1468/1470"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1468/1470"
 breadcrumbs: ["مدیریت منابع داده Provider","اجرای Provider در کد","Result و providerResult"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.785Z"
 ---
 
 # Result و providerResult
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `اجرای Provider در کد` ❯ `Result و providerResult`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1470](https://wiki.graphbpms.ir/1470)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1468/1470](https://wiki.graphbpms.ir/1450/1468/1470)
 
 # Result و providerResult
 

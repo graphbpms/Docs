@@ -3,19 +3,19 @@ id: 160
 title: "SendFile"
 englishTitle: "Binary Document Upload API (SendFile)"
 category: "06-services/file-and-export"
-wikiPath: "160"
-wikiUrl: "https://wiki.graphbpms.ir/160"
+wikiPath: "modules/services"
+wikiUrl: "https://wiki.graphbpms.ir/modules/services"
 breadcrumbs: ["سرویس های عمومی گراف","SendFile"]
 priority: 6
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.669Z"
 ---
 
 # SendFile
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `سرویس های عمومی گراف` ❯ `SendFile`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/160](https://wiki.graphbpms.ir/160)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/modules/services](https://wiki.graphbpms.ir/modules/services)
 
 # سرویس ارسال فایل (SendFile)
 

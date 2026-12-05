@@ -3,19 +3,19 @@ id: 1476
 title: "امنیت REST — Secret، Constant/Default، Output حساس و SQL Injection"
 englishTitle: "Parameter Positioning & Content-Type Safety"
 category: "04-provider/security-operations"
-wikiPath: "1476"
-wikiUrl: "https://wiki.graphbpms.ir/1476"
+wikiPath: "1450/1474/1476"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1474/1476"
 breadcrumbs: ["مدیریت منابع داده Provider","امنیت، دسترسی و عملیات","امنیت REST — Secret، Constant/Default، Output حساس و SQL Injection"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.782Z"
 ---
 
 # امنیت REST — Secret، Constant/Default، Output حساس و SQL Injection
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `امنیت، دسترسی و عملیات` ❯ `امنیت REST — Secret، Constant/Default، Output حساس و SQL Injection`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1476](https://wiki.graphbpms.ir/1476)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1474/1476](https://wiki.graphbpms.ir/1450/1474/1476)
 
 # امنیت REST — Secret، Constant/Default، Output حساس و SQL Injection
 

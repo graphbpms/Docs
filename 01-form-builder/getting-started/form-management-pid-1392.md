@@ -3,19 +3,19 @@ id: 1392
 title: "مدیریت فرم‌ها"
 englishTitle: "Form Management"
 category: "01-form-builder/getting-started"
-wikiPath: "1392"
-wikiUrl: "https://wiki.graphbpms.ir/1392"
+wikiPath: "Form/1391/1392"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1391/1392"
 breadcrumbs: ["فرم‌ساز پیشرفته","شروع کار با فرم‌ساز","مدیریت فرم‌ها"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.282Z"
 ---
 
 # مدیریت فرم‌ها
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `شروع کار با فرم‌ساز` ❯ `مدیریت فرم‌ها`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1392](https://wiki.graphbpms.ir/1392)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1391/1392](https://wiki.graphbpms.ir/Form/1391/1392)
 
 # مدیریت فرم‌ها — آشنایی
 
@@ -25,7 +25,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 پس از ورود به فرم‌ساز، صفحه مدیریت فرم‌ها نمایش داده می‌شود. این صفحه شامل نوار عملیات بالای صفحه، فهرست فرم‌های موجود و مجموعه عملیات هر ردیف است.
 
-![نمای کلی صفحه مدیریت فرم‌ها در GraphBPMS؛ عنوان فرم‌های موجود Mask شده است.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1FEC72ED-5947-4025-B7C3-5F4F36A2EAD0)
+![نمای کلی صفحه مدیریت فرم‌ها در GraphBPMS؛ عنوان فرم‌های موجود Mask شده است.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=38ED2DFC-B820-40FE-9A57-27FE203E47FA)
 
 *نمای کلی مدیریت فرم‌ها و محل قرارگیری فهرست فرم‌ها و عملیات هر ردیف.*
 
@@ -33,7 +33,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 برای شروع ساخت یک فرم جدید، **ایجاد فرم** را انتخاب کنید. در همین نوار، **ایجاد فرم با اکسل**، **بانک سؤالات** و **پرسشنامه‌ها** نیز در دسترس هستند.
 
-![گزینه‌های اصلی بالای صفحه مدیریت فرم‌ها در GraphBPMS.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3A28CC4F-2843-4ED2-BA70-4657E3E8B540)
+![گزینه‌های اصلی بالای صفحه مدیریت فرم‌ها در GraphBPMS.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=EB2ABBD7-D0DC-4F8A-8505-F373BAD84303)
 
 *گزینه‌های اصلی بالای صفحه مدیریت فرم‌ها.*
 
@@ -47,7 +47,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 عملیات هر فرم در رابط فعلی از سمت راست به چپ قرار گرفته‌اند. راهنمای زیر شماره هر عملیات را برای شناسایی سریع آن نشان می‌دهد.
 
-![راهنمای شماره‌گذاری عملیات هر فرم در GraphBPMS.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FD506342-8588-4BEF-B466-AB97CC4D3E37)
+![راهنمای شماره‌گذاری عملیات هر فرم در GraphBPMS.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4E917587-9979-4478-911E-85594535661E)
 
 *راهنمای شناسایی ۱۳ عملیات هر فرم، از راست به چپ.*
 

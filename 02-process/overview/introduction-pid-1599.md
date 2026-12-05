@@ -3,19 +3,19 @@ id: 1599
 title: "آشنایی با مدیریت و مدل‌سازی فرآیند"
 englishTitle: "Introduction to BPMN Modeling"
 category: "02-process/overview"
-wikiPath: "1599"
-wikiUrl: "https://wiki.graphbpms.ir/1599"
+wikiPath: "Process/1597/1599"
+wikiUrl: "https://wiki.graphbpms.ir/Process/1597/1599"
 breadcrumbs: ["مدیریت و مدل‌سازی فرآیندها","شروع کار و مدیریت فرآیندها","آشنایی با مدیریت و مدل‌سازی فرآیند"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.077Z"
 ---
 
 # آشنایی با مدیریت و مدل‌سازی فرآیند
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت و مدل‌سازی فرآیندها` ❯ `شروع کار و مدیریت فرآیندها` ❯ `آشنایی با مدیریت و مدل‌سازی فرآیند`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1599](https://wiki.graphbpms.ir/1599)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Process/1597/1599](https://wiki.graphbpms.ir/Process/1597/1599)
 
 # آشنایی با مدیریت و مدل‌سازی فرآیند
 
@@ -36,7 +36,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 از منوی **مدیریت و مدل‌سازی فرآیند**، **لیست فرآیندها** و **پایش فرآیند (BAM)** در دسترس قرار می‌گیرند. ورود به استودیو از دکمه **مدل‌سازی فرآیند** یا عملیات **ویرایش فرآیند** انجام می‌شود.
 
-![منوی مدیریت و مدل‌سازی فرآیند در سامانه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4AED3EAB-794D-46C6-8289-0948E263F151)
+![منوی مدیریت و مدل‌سازی فرآیند در سامانه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=43FC637F-4ECE-4D8A-919F-27746653FDE3)
 
 *منوی مدیریت، مسیر ورود به لیست فرآیندها را در اختیار طراح قرار می‌دهد.*
 

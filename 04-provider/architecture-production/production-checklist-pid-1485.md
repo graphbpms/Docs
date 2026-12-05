@@ -3,19 +3,19 @@ id: 1485
 title: "چک‌لیست Production"
 englishTitle: "Enterprise Production Deployment Checklist"
 category: "04-provider/architecture-production"
-wikiPath: "1485"
-wikiUrl: "https://wiki.graphbpms.ir/1485"
+wikiPath: "1450/1480/1485"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1480/1485"
 breadcrumbs: ["مدیریت منابع داده Provider","طراحی معماری و Production","چک‌لیست Production"]
 priority: 5
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.449Z"
 ---
 
 # چک‌لیست Production
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `طراحی معماری و Production` ❯ `چک‌لیست Production`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1485](https://wiki.graphbpms.ir/1485)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1480/1485](https://wiki.graphbpms.ir/1450/1480/1485)
 
 # چک‌لیست Production
 

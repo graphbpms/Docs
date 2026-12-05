@@ -3,19 +3,19 @@ id: 1606
 title: "Gatewayها"
 englishTitle: "Branching Gateways"
 category: "02-process/bpmn-designer/bpmn-elements"
-wikiPath: "1606"
-wikiUrl: "https://wiki.graphbpms.ir/1606"
+wikiPath: "Process/1601/1603/1606"
+wikiUrl: "https://wiki.graphbpms.ir/Process/1601/1603/1606"
 breadcrumbs: ["مدیریت و مدل‌سازی فرآیندها","طراحی و مدل‌سازی فرآیند","اجزای مدل BPMN","Gatewayها"]
 priority: 3
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.284Z"
 ---
 
 # Gatewayها
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت و مدل‌سازی فرآیندها` ❯ `طراحی و مدل‌سازی فرآیند` ❯ `اجزای مدل BPMN` ❯ `Gatewayها`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1606](https://wiki.graphbpms.ir/1606)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Process/1601/1603/1606](https://wiki.graphbpms.ir/Process/1601/1603/1606)
 
 # استودیو — Gatewayها
 
@@ -49,13 +49,13 @@ Gateway نقطه تصمیم‌گیری یا هماهنگ‌کردن مسیرها
 
 ## Exclusive؛ ادامه از یک مسیر
 
-![نماد Exclusive Gateway](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3BB6F54B-6AB9-40B9-A4CB-89EE1ADD1937)
+![نماد Exclusive Gateway](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F124C450-3A62-4DB9-8B8D-D3B0A27967CE)
 
 *Exclusive Gateway*
 
 Exclusive برای تصمیمی به‌کار می‌رود که باید یک نتیجه داشته باشد. دو روش کاربردی آن، تصمیم خودکار از روی داده و تصمیم براساس اقدام کاربر هستند. پیش از تنظیم Gateway مشخص کنید تصمیم را کاربر با انتخاب اقدام می‌گیرد یا سامانه با بررسی مقدار متغیر.
 
-![ServiceTask محاسبه مدت مرخصی و Exclusive با دو مسیر تأیید و عدم تأیید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FC316FC4-AD45-4FD2-AE22-8F154E59069E)
+![ServiceTask محاسبه مدت مرخصی و Exclusive با دو مسیر تأیید و عدم تأیید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BDFD2267-E02B-480E-B0C5-387CA21BC966)
 
 *خروجی محاسبه مدت مرخصی وارد Exclusive می‌شود؛ مسیر تأیید به کار بعدی و مسیر عدم تأیید به پایان می‌رود.*
 
@@ -70,7 +70,7 @@ Exclusive برای تصمیمی به‌کار می‌رود که باید یک �
 5.  عملگر مقایسه را انتخاب و مقدار مقایسه را وارد کنید.
 6.  سایر مسیرها و در صورت نیاز مسیر پیش‌فرض را تکمیل کنید.
 
-![شرط کوچک‌تر یا مساوی بودن متغیر اختلاف تاریخ با مقدار ۱۰](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B580FF66-3F19-4E15-96D2-0836C3957513)
+![شرط کوچک‌تر یا مساوی بودن متغیر اختلاف تاریخ با مقدار ۱۰](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=EFC12D4A-0A7A-47AA-A5AE-C9FAE6927A36)
 
 *در این مثال، مسیر تأیید وقتی پذیرفته می‌شود که متغیر اختلاف تاریخ کوچک‌تر یا مساوی ۱۰ باشد. نام متغیر و عدد ۱۰ متعلق به قاعده همین فرآیند هستند.*
 
@@ -93,7 +93,7 @@ Exclusive یک مسیر را برای ادامه انتخاب می‌کند. ب�
 5.  در تنظیمات UserTask، **نوع نمایش اقدامات** را مشخص کنید؛ برای نمونه نمایش به‌صورت لیستی از دکمه‌ها.
 6.  فرم را با یک کاربر دریافت‌کننده باز کنید و بررسی کنید هر اقدام به مقصد خودش می‌رود.
 
-![مدل تأیید جانشین با مسیر برگشت به درخواست‌کننده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=55104B9A-B4C2-4299-A9C1-D1E8F3F0BEF2)
+![مدل تأیید جانشین با مسیر برگشت به درخواست‌کننده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1FD15E19-2889-457C-8ED7-9720904E5FF5)
 
 *در Gateway بعد از کار جانشین، اقدام تأیید به پایان می‌رود و عدم تأیید درخواست را برای اصلاح به گام ثبت اطلاعات برمی‌گرداند.*
 
@@ -109,7 +109,7 @@ Exclusive یک مسیر را برای ادامه انتخاب می‌کند. ب�
 4.  برای مسیر تأیید، مقدار منطقی فیلد را با `true` مقایسه کنید و مسیر عدم تأیید را پیش‌فرض قرار دهید. در این الگو، هر نتیجه‌ای که شرط تأیید را نداشته باشد به مسیر عدم تأیید می‌رود.
 5.  داده‌های حالت تأیید، عدم تأیید و مقدار خالی احتمالی را در نظر بگیرید تا هیچ درخواست بدون مسیر نماند.
 
-![شرط فیلد IsOk در داده ذخیره‌شده فرم برای مسیر تأیید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=28CCA521-E237-41E9-8AC8-2C6DCFBC9E10)
+![شرط فیلد IsOk در داده ذخیره‌شده فرم برای مسیر تأیید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=46BCD3AB-FCC3-494E-9B3C-48F9239E20DB)
 
 *شرط تأیید، مقدار فیلد IsOk از @@SavedData:FormData\['IsOk'\] را با true مقایسه می‌کند. در فرآیند خود نام متغیر و فیلد واقعی را انتخاب کنید.*
 
@@ -117,7 +117,7 @@ Exclusive یک مسیر را برای ادامه انتخاب می‌کند. ب�
 
 ### تعیین مسیر پیش‌فرض
 
-مسیر پیش‌فرض زمانی استفاده می‌شود که شرط هیچ‌یک از مسیرهای دیگر برقرار نباشد. برای نمونه، اگر درخواست واجد شرط مجازبودن مدت مرخصی نبود، آن را به مسیر عدم تأیید بفرستید.
+مسیر پیش‌فرض ��مانی استفاده می‌شود که شرط هیچ‌یک از مسیرهای دیگر برقرار نباشد. برای نمونه، اگر درخواست واجد شرط مجازبودن مدت مرخصی نبود، آن را به مسیر عدم تأیید بفرستید.
 
 1.  خط خروجی موردنظر را انتخاب کنید.
 2.  از منوی تغییر نوع اتصال، آن را به مسیر پیش‌فرض تبدیل کنید.
@@ -125,7 +125,7 @@ Exclusive یک مسیر را برای ادامه انتخاب می‌کند. ب�
 4.  مقصد مسیر را مشخص کنید و برای آن عنوان روشن بنویسید.
 5.  برای این مسیر شرط جداگانه نسازید؛ شرط‌های تصمیم را روی مسیرهای غیرپیش‌فرض تنظیم کنید.
 
-![پیام تنظیمات مسیر پیش‌فرض مبنی بر نیاز نداشتن به شرط](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=03BDE31A-EF18-406B-B801-AA5C2CCB98DB)
+![پیام تنظیمات مسیر پیش‌فرض مبنی بر نیاز نداشتن به شرط](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C265E49D-4124-4AB5-8254-812462D7F53E)
 
 *در تنظیمات مسیر پیش‌فرض، بخش شرط اعلام می‌کند که برای Sequence پیش‌فرض نیازی به تنظیم شرط نیست.*
 
@@ -141,11 +141,11 @@ Exclusive یک مسیر را برای ادامه انتخاب می‌کند. ب�
 
 در Exclusive Gateway تصمیم شرطی، هر مسیر خروجی با عنوان Action یا شناسه Sequence معرفی می‌شود. فیلد اولویت کنار خروجی قرار دارد؛ از ترتیب نمایش Actionها، ترتیب ارزیابی شرط را نتیجه نگیرید. دکمه `if…` سازنده شرط همان خروجی را باز می‌کند. شرط یک مسیر را در پنل خروجی همان مسیر تنظیم و سپس تغییرات Gateway را ذخیره کنید.
 
-![فهرست خروجی‌های Exclusive Gateway با اولویت و دکمه تنظیم شرط](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BB4880D4-0B89-4D8F-93C4-4D9C94B971F2)
+![فهرست خروجی‌های Exclusive Gateway با اولویت و دکمه تنظیم شرط](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=55A7FAC1-6CCA-4BF6-BEE1-85D2639BB42E)
 
 سازنده شرط، گروه منطقی AND و امکان افزودن یا حذف شرط/گروه دارد. طرف ورودی می‌تواند Variable و مسیر داده آن باشد. عملگرهای نمایان شامل برابر، نابرابر، بزرگ‌تر، بزرگ‌تر مساوی، کوچک‌تر، کوچک‌تر مساوی، بین دو مقدار، شامل، شامل نباشد، شروع با، پایان با، خالی و خالی نباشد هستند. نوع داده طرفین را با عملگر هماهنگ کنید.
 
-![ساخت شرط بر اساس Variable و انتخاب عملگر مقایسه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=04B8646A-5228-4D20-9DAA-338CEBF2D193)
+![ساخت شرط بر اساس Variable و انتخاب عملگر مقایسه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D852EB3F-4CF4-4EE0-8DA2-E1896417CF3B)
 
 شرح ارجاع سفارشی در بخش جداگانه پایین همین پنجره تنظیم می‌شود. تا وقتی کلید آن خاموش است، نوع و متن آن غیرفعال‌اند. این توضیح جانشین شرط مسیر نمی‌شود.
 
@@ -153,15 +153,15 @@ Exclusive یک مسیر را برای ادامه انتخاب می‌کند. ب�
 
 وقتی حداقل یک خروجی Gateway بدون شرط وجود دارد، اعتبارسنجی می‌تواند تعیین «نوع نمایش اقدامات» در User Task را مطالبه کند. در این وضعیت، اتصال مسیرها، Actionهای آنها و نوع نمایش User Task را مطابق سناریوی Action Based کنترل کنید.
 
-![پیام اعتبارسنجی برای خروجی بدون شرط و تعیین نوع نمایش اقدامات UserTask](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2A3F1661-C142-4BD5-9A21-23DC19F6C9E6)
+![پیام اعتبارسنجی برای خروجی بدون شرط و تعیین نوع نمایش اقدامات UserTask](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F9D58254-F798-4B9C-A9BA-D1A794A53FE0)
 
 ### تعیین Default Flow
 
 برای تبدیل یک اتصال به مسیر پیش‌فرض، Sequence Flow را انتخاب کنید و از «Change element» گزینه «Default flow» را بزنید. علامت خط مورب روی ابتدای مسیر، مسیر Default را مشخص می‌کند. این نشانگر با رنگ Action یا اولویت عددی یکسان نیست.
 
-![انتخاب Default flow از منوی تغییر نوع اتصال](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F20D3208-28C6-46F2-B06C-FD8D10AD53A2)
+![انتخاب Default flow از منوی تغییر نوع اتصال](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=300DCA4E-B8B8-414A-BF20-D7AE78F73813)
 
-![خط موربِ نشانگر مسیر پیش‌فرض در خروجی Gateway](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=42D03E14-2D47-4BDE-8BA7-494CEC96DD2B)
+![خط موربِ نشانگر مسیر پیش‌فرض در خروجی Gateway](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=741E8E02-5010-48DA-85DF-697A3CC4FAEA)
 
 مسیر پیش‌فرض برای حالتی است که مسیر شرطی دیگری انتخاب نمی‌شود. آن را با خروجی بدون شرطِ سناریوی Action Based اشتباه نگیرید؛ تصمیم توسط کاربر و تصمیم توسط داده، تنظیمات مرتبط خود را دارند.
 
@@ -189,7 +189,7 @@ Exclusive Diverging فقط **یک خروجی** را انتخاب می‌کند. 
 
 اگر حتی **یک خروجی** Condition داشته باشد، Gateway شرطی است؛ قرارگرفتن آن پس از User Task این قاعده را تغییر نمی‌دهد. در حالت شرطی، هر خروجی عادی باید شرط داشته باشد و خروجی بی‌شرط تنها با نقش صریح **Default** معتبر است. مخلوط‌کردن خروجی شرطی با خروجی بی‌شرطِ غیرDefault، هنگام ذخیره اعتبارسنجی می‌شود.
 
-![خطای اعتبارسنجی خروجی‌ها در تنظیم ناقص Gateway شرطی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A615FE76-2536-43D0-B374-040E76972E3C)
+![خطای اعتبارسنجی خروجی‌ها در تنظیم ناقص Gateway شرطی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=89653644-E4F0-41C0-830E-88A1E13F1031)
 
 | ساختار مدل | روش انتخاب مسیر |
 | --- | --- |
@@ -201,9 +201,9 @@ Exclusive Diverging فقط **یک خروجی** را انتخاب می‌کند. 
 
 شرط‌های خروجی ابتدا ارزیابی می‌شوند. Default برای حالتی است که هیچ مسیر شرطی انتخاب نشده باشد؛ خودش Condition ندارد. آن را برای مسیر جایگزین واقعی، مانند ارجاع به بررسی دستی در صورت تطبیق‌نداشتن قواعد، تنظیم کنید. علامت اسلش روی Sequence Flow مشخص می‌کند کدام خروجی Default است؛ برچسب متنی «پیش‌فرض» به‌تنهایی این نقش اجرایی را ایجاد نمی‌کند.
 
-![تنظیم خروجی پیش‌فرض و خالی‌بودن شرط آن در Gateway شرطی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3F2582DB-694D-4588-8A88-0AD09ACB41BB)
+![تنظیم خروجی پیش‌فرض و خالی‌بودن شرط آن در Gateway شرطی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=16F1F904-82A2-4604-8A63-F7A0BB127625)
 
-![علامت اسلشِ مسیر Default روی Sequence Flow خروجی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=22FCB626-2FDB-4E10-8C6E-50ED60DE3CB1)
+![علامت اسلشِ مسیر Default روی Sequence Flow خروجی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7676804A-54E5-4BC8-826C-AF876E5998C6)
 
 ## نمایش اقدام و شرح آن در User Task
 
@@ -211,17 +211,17 @@ Exclusive Diverging فقط **یک خروجی** را انتخاب می‌کند. 
 
 در User Task پیش از Exclusive بی‌شرط، بخش **«نوع نمایش اقدامات»** روش ارائهٔ گزینه‌ها را تعیین می‌کند و تنظیم آن لازم است: «به صورت لیست انتخابی»، «به صورت تک انتخابی» یا «به صورت لیستی از دکمه‌ها». این انتخاب، ظاهر تصمیم کاربر را تغییر می‌دهد و جای شرط‌های Gateway را نمی‌گیرد.
 
-![سه روش نمایش اقدام‌های Exclusive در تنظیمات User Task قبلی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F266E192-BA5E-493B-9469-B79DB048F7BD)
+![سه روش نمایش اقدام‌های Exclusive در تنظیمات User Task قبلی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6AC7CB5F-75E9-4D82-A801-1F1FEA2352B0)
 
 برای یک اقدام بی‌شرط نیز می‌توانید شرح ارجاع سفارشی تعریف کنید. پنل خروجی را باز کنید، «استفاده از شرح ارجاع سفارشی» را فعال و نوع و متن شرح را تنظیم کنید. موفقیت، هشدار و خطا نوع نمایش شرح‌اند؛ درج شرح خطا به معنی ایجاد Exception فنی یا فعال‌شدن Error Boundary نیست. وجود پنل «تنظیمات شروط» یا دکمهٔ if نیز به‌تنهایی Gateway را شرطی نمی‌کند؛ باید Condition واقعی تعریف شده باشد.
 
-![خروجی «ارسال پیامک» در حالت Action Based: بدون Condition و با امکان تنظیم شرح ارجاع.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=33DABC0E-D201-4E7F-8AC2-A033B303CBC3)
+![خروجی «ارسال پیامک» در حالت Action Based: بدون Condition و با امکان تنظیم شرح ارجاع.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FD01C4D1-0E75-44D7-BB6A-83040D78B3E0)
 
 ## مقدارهای لازم برای هر عملگر شرط
 
 برای هر شرط، مسیر دادهٔ سمت چپ، عملگر و مقدارهای موردنیاز همان عملگر را تعیین کنید. سمت مقابل نیز می‌تواند مقدار ثابت یا Variable باشد؛ وجود دو Variable در یک مقایسه مجاز است. نوع داده و مسیر خواندن FormData یا ServiceData را با مقدار واقعیِ ثبت‌شده تطبیق دهید.
 
-![عملگرهای شرط و نمونهٔ مقایسهٔ Property فرم با مقدار ثابت SomeValue.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BA5780A1-48BA-4306-87A4-79BD6F66186C)
+![عملگرهای شرط و نمونهٔ مقایسهٔ Property فرم با مقدار ثابت SomeValue.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=716C71D0-EA40-4E34-94B0-6BD437A3DC16)
 
 | گروه عملگر | مقدار مقایسهٔ لازم |
 | --- | --- |
@@ -248,7 +248,7 @@ Exclusive Diverging فقط **یک خروجی** را انتخاب می‌کند. 
 
 ## Parallel؛ اجرای همه شاخه‌ها
 
-![نماد Parallel Gateway](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=10AC8F1E-0A5A-41ED-914B-DA9A508102F0)
+![نماد Parallel Gateway](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F37EE361-0345-4A4C-A74A-03BAC6416824)
 
 *Parallel Gateway*
 
@@ -266,7 +266,7 @@ Parallel زمانی مناسب است که پس از رسیدن فرآیند ب�
 6.  اگر ادامه فرآیند باید پس از پایان همه کارها باشد، یک Parallel دیگر در نقطه جمع‌شدن قرار دهید و خروجی هر کار را به آن وصل کنید.
 7.  خروجی جمع‌کننده را به گام مشترک بعدی یا End وصل کنید. برای مسیرهای خروجی UserTaskها نیز اقدام روشن، مانند «اتمام از سمت مدیریت» و «اتمام از سمت درخواست‌دهنده»، تعریف کنید.
 
-![دو شاخه موازی برای مشاهده تأییدیه و جمع‌شدن آن‌ها در Parallel](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B78CDB9A-612D-4F6D-B4DE-883F402719F9)
+![دو شاخه موازی برای مشاهده تأییدیه و جمع‌شدن آن‌ها در Parallel](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4183F956-FA94-475B-99F7-02545417A474)
 
 *دو کار مستقل از Gateway پایین آغاز می‌شوند و پس از پایان در Gateway بالاتر به مسیر مشترک می‌رسند.*
 
@@ -288,11 +288,13 @@ Parallel زمانی مناسب است که پس از رسیدن فرآیند ب�
 
 Parallel Diverging با یک ورودی، همهٔ خروجی‌های متصل را فعال می‌کند. شرطی ارزیابی نمی‌کند و به تنظیم Condition احتیاج ندارد. برای کارهایی از آن استفاده کنید که باید در هر اجرای آن نقطه همگی آغاز شوند؛ اگر بعضی شاخه‌ها فقط با شرط لازم می‌شوند، منطق Inclusive را بررسی کنید.
 
-![Parallel Diverging با دو شاخهٔ هم‌زمان؛ در این نمونه یکی منتظر Signal و دیگری شامل Notification است.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E7E0F5BA-7215-40AD-A04C-3D4F67EE4685)
+![Parallel Diverging با دو شاخهٔ هم‌زمان؛ در این نمونه یکی منتظر Signal و دیگری شامل Notification است.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C387BE75-899B-46F2-A3BB-F8C8F0AC5AFF)
 
 Parallel Converging برای رسیدن جریان از **همهٔ ورودی‌های متصل به خودش** منتظر می‌ماند و سپس مسیر مشترک را ادامه می‌دهد. برخلاف Inclusive Converging، انتخاب Gateway مبدأ در پنل آن لازم نیست؛ تعداد ورودی‌های متصل، انتظار را مشخص می‌کند. مسیرهایی را به آن وصل نکنید که در یک اجرای معمول هرگز فعال نمی‌شوند، زیرا انتظار آن ورودی همچنان باقی خواهد ماند.
 
-![Parallel Converging منتظر هر دو ورودی؛ این پنل انتخاب مبدأ مانند Inclusive ندارد.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4B3A68F9-B4EF-49C3-9485-86E297B91391)
+![Parallel Converging منتظر ��ر دو ورودی؛ این پنل انتخاب مبدأ مانند Inclusive ندارد.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=EB779BB4-D30B-43CB-B9D4-B87F617657AF)
+
+*Parallel Converging منتظر هر دو ورودی؛ این پنل انتخاب مبدأ مانند Inclusive ندارد.*
 
 | Gateway جمع‌کننده | منتظر چه می‌ماند؟ | تنظیم مبدأ |
 | --- | --- | --- |
@@ -306,21 +308,21 @@ Parallel Converging برای رسیدن جریان از **همهٔ ورودی‌
 
 Parallel واگرای مسیرهای موازی را فعال می‌کند. در نمونه، مسیر دریافت Signal و مسیر ارسال Notification هر دو از یک Gateway منشعب می‌شوند. پنل آن عنوان، توضیحات و «تنظیمات رفتارها و عملکردها» دارد و جدول شرط مستقل برای هر خروجی در این نما وجود ندارد.
 
-![Parallel واگرا با دو شاخه هم‌زمان](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C559F250-4CB3-419D-A7C5-4BDC2D8AB14E)
+![Parallel واگرا با دو شاخه هم‌زمان](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=87F2E019-33B1-484E-9AA2-00E4CF99EE4C)
 
 Parallel همگرا برای پیوستن شاخه‌هاست. رسیدن یک شاخه به آن به معنی کامل شدن همه شاخه‌ها نیست؛ مسیر انتظار Signal در مثال باید نیز به نقطه همگرایی برسد. مدل را طوری طراحی کنید که شاخه مورد انتظار امکان رسیدن داشته باشد و در شاخه‌ای دیگر برای همیشه متوقف یا پایان داده نشود.
 
-![Parallel همگرا در انتهای شاخه‌های موازی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=94A75E46-F862-48B4-A0E6-DA31066F8DB1)
+![Parallel همگرا در انتهای شاخه‌های موازی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FBB9B104-1348-428D-A2FB-76ED9AEF7890)
 
 ## Inclusive؛ اجرای شاخه‌های دارای شرط
 
-![نماد Inclusive Gateway](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4C0D0DDA-1C6B-4529-BD96-06899F5F6EB0)
+![نماد Inclusive Gateway](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=02EA34DE-7105-48CB-AC56-7EA5AFDA80D3)
 
 *Inclusive Gateway*
 
 Inclusive برای انتخاب یک یا چند شاخه از میان خروجی‌ها به‌کار می‌رود. همه شاخه‌های دارای شرط برقرار فعال می‌شوند. برای نمونه، فرم دو انتخاب مستقل دارد: ارسال رونوشت به درخواست‌کننده و ارسال رونوشت به مدیریت. کاربر می‌تواند یکی یا هر دو را انتخاب کند.
 
-![دو Gateway نوع Inclusive برای انتخاب شاخه‌ها و جمع‌کردن نتیجه آن‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=19AA1A61-EE66-415A-9458-799AD7ED5DB2)
+![دو Gateway نوع Inclusive برای انتخاب شاخه‌ها و جمع‌کردن نتیجه آن‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=768D11E2-EEBC-405C-B4C3-1FFCA5EC738D)
 
 *نشان دایره داخل لوزی، Inclusive را از Parallel با نشان + متمایز می‌کند.*
 
@@ -334,7 +336,7 @@ Inclusive برای انتخاب یک یا چند شاخه از میان خروج
 6.  برای هر شاخه، شرح ارجاع مناسب را در صورت نیاز وارد کنید.
 7.  رفتار حالت انتخاب‌نشدن هیچ شاخه را با مسیر پیش‌فرض طراحی کنید.
 
-![شرط ارسال رونوشت به درخواست‌کننده از داده واقعی ذخیره‌شده فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0E2384A3-2E88-4E0A-940A-4F4777C447E6)
+![شرط ارسال رونوشت به درخواست‌کننده از داده واقعی ذخیره‌شده فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1D72AA0C-4BAD-4EDD-AD31-F77581FB0C8C)
 
 *شرط از @@SavedData:FormData\['CopyForRequester'\] می‌خواند. نام نمونه @@VarName در راهنمای قالب شرط را با متغیر واقعی فرآیند جایگزین کنید؛ کپی‌کردن الگوی عضو داده به‌تنهایی این جایگزینی را انجام نمی‌دهد.*
 
@@ -351,7 +353,7 @@ Inclusive برای انتخاب یک یا چند شاخه از میان خروج
 
 اگر پس از کارهای انتخاب‌شده ادامه مشترک دارید، در انتهای شاخه‌ها Inclusive جمع‌کننده قرار دهید. خروجی همه شاخه‌های مربوط را به آن متصل کنید؛ سپس خود جمع‌کننده را انتخاب و در فیلد **گیت وی مبدا**، Gateway منشعب‌کننده همین شاخه‌ها را مشخص کنید. تنظیمات را ذخیره کنید.
 
-![انتخاب گیت وی مبدأ در پنل جمع‌کننده Inclusive](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A04BE2EB-C497-4C47-B2DD-A0ABC2D6A94B)
+![انتخاب گیت وی مبدأ در پنل جمع‌کننده Inclusive](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=83646ADA-BD7B-41F4-BB13-1900F87C708F)
 
 *جمع‌کننده با انتخاب منشعب‌کننده مبدأ، تعداد مسیرهایی را که واقعاً فعال شده‌اند دنبال می‌کند.*
 
@@ -371,7 +373,7 @@ Inclusive برای انتخاب یک یا چند شاخه از میان خروج
 
 Inclusive Diverging همیشه بر پایهٔ شرط کار می‌کند و حالت Action Based ندارد. در Exclusive، اولین مسیر پذیرفته‌شده انتخاب می‌شود؛ در Inclusive، **همهٔ مسیرهایی که شرطشان درست است** فعال می‌شوند. برای مثال، یک درخواست ممکن است هم به بررسی مالی و هم به بررسی فنی نیاز داشته باشد؛ هر دو شرط درست می‌شوند و هر دو شاخه پیش می‌روند.
 
-![Inclusive Diverging و فهرست شرط‌های خروجی؛ چند شرط می‌توانند هم‌زمان پذیرفته شوند.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=ED3B9774-8A56-4A97-8E39-C374D3D1B79E)
+![Inclusive Diverging و فهرست شرط‌های خروجی؛ چند شرط می‌توانند هم‌زمان پذیرفته شوند.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F1A8F8B5-51AE-488D-9B95-2C092673B740)
 
 روش ساخت Conditionها همان الگوی تنظیم شرط در Exclusive است. Inclusive نیز می‌تواند Default Sequence Flow داشته باشد، اما Default فقط وقتی انتخاب می‌شود که **هیچ‌یک از شرط‌ها پذیرفته نشده باشد**. Default را شاخه‌ای تصور نکنید که همراه تمام مسیرهای پذیرفته‌شده اجرا می‌شود.
 
@@ -381,7 +383,7 @@ Inclusive Diverging همیشه بر پایهٔ شرط کار می‌کند و ح
 
 در پنل Converging، گزینهٔ **«گیت وی مبدا»** را روی Inclusive Diverging متناظر قرار دهید. این ارتباط مشخص می‌کند در آن انشعاب چند خروجی واقعاً پذیرفته شده است. اگر Diverging ده خروجی داشته و دو شرط درست شده‌اند، Converging برای همان دو شاخه منتظر می‌ماند؛ هشت شاخهٔ غیرفعال انتظار تازه‌ای ایجاد نمی‌کنند.
 
-![انتخاب Inclusive Diverging متناظر در «گیت وی مبدا» برای تعیین شاخه‌های مورد انتظار.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=91495E14-BE65-4A01-BA50-AB55BA77273C)
+![انتخاب Inclusive Diverging متناظر در «گیت وی مبدا» برای تعیین شاخه‌های مورد انتظار.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=80E3CCFB-1478-41E9-ADA2-37C9A9718CB1)
 
 هنگام آزمون، یک داده با تنها یک شرط درست و داده‌ای با چند شرط درست اجرا کنید. در حالت چندشاخه، رسیدن زودتر Script Task نباید گام بعد از Join را پیش از تکمیل شاخهٔ فعالِ منتظر باز کند.
 
@@ -389,21 +391,21 @@ Inclusive Diverging همیشه بر پایهٔ شرط کار می‌کند و ح
 
 Inclusive واگرا می‌تواند با برقرار بودن شروط، یک یا چند مسیر را فعال کند. در پنل، هر خروجی دکمه `if…` خود را دارد. برخلاف انتخاب انحصاری یک خروجی، چند شرط برقرار می‌توانند چند شاخه بسازند؛ این تفاوت را در طراحی همگرایی لحاظ کنید.
 
-![Inclusive واگرا و تنظیم شرط مستقل برای هر خروجی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7C444A7F-0F90-42B1-9E4B-A111889B17C6)
+![Inclusive واگرا و تنظیم شرط مستقل برای هر خروجی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DE72A5CF-DF90-4E4F-BF51-3B9652C9CEC0)
 
 در Inclusive همگرا، «گیت وی مبدأ» را انتخاب کنید. این انتخاب ارتباط همگرایی با انشعابی را مشخص می‌کند که شاخه‌های مربوط را فعال کرده است. عنوان و شناسه Gateway در Dropdown برای تشخیص گزینه درست به کار می‌روند؛ به‌ویژه وقتی چند Inclusive در مدل وجود دارد، تنها به عنوان مشابه اکتفا نکنید.
 
-![انتخاب Inclusive مبدأ در تنظیمات Gateway همگرا](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FCC85A59-97AA-40B7-9D85-E2A2AA5173CE)
+![انتخاب Inclusive مبدأ در تنظیمات Gateway همگرا](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6CCF6989-B567-4B64-BE68-D8FA54C7A47E)
 
 ## Complex؛ تصمیم براساس حد نصاب اقدامات
 
-![نماد Complex Gateway](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=64F7D045-8CEC-4D2B-8A8A-B0ED855F7898)
+![نماد Complex Gateway](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=24AB1EB8-29BF-4E59-98AC-1D4B43B4126B)
 
 *Complex Gateway*
 
 Complex برای تصمیم گروهی به‌کار می‌رود. در مثال جذب نیرو، اعضای کارگروه اطلاعات شخص را بررسی می‌کنند و اقدام خود را ثبت می‌کنند. Gateway سهم هر اقدام را با حد نصاب آن مقایسه می‌کند؛ اگر تأیید به حد نصاب برسد، پرونده به ریاست می‌رود و در نتیجه بررسی مجدد، به ثبت اطلاعات برمی‌گردد.
 
-![فرآیند جذب نیروی انسانی با کارگروه و Complex](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5E63ED78-B282-4B38-B84F-8059B74ED418)
+![فرآیند جذب نیروی انسانی با کارگروه و Complex](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DF01E0DB-E1BB-4B92-98C1-ADF6C1355A43)
 
 *Complex میان کار رأی‌دهی کارگروه و دو نتیجه تأیید یا بررسی مجدد قرار گرفته است.*
 
@@ -416,7 +418,7 @@ Complex برای تصمیم گروهی به‌کار می‌رود. در مثا�
 5.  Complex را بعد از UserTask قرار دهید و مسیرهای نتایج را به مقصدهای مربوط وصل کنید.
 6.  در تنظیمات Complex، UserTask مبدأ رأی‌دهی را انتخاب کنید.
 
-![تنظیم تفکیک ارجاع براساس اقدام و گزینه براساس هر اقدام](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=88D78304-C060-48C1-B308-1F4C123A9B55)
+![تنظیم تفکیک ارجاع براساس اقدام و گزینه براساس هر اقدام](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5560A96F-B7BB-44E1-99EE-3281496ED3FA)
 
 *تفکیک اقدامات باید در UserTask مبدأ فعال باشد تا رأی‌های افراد برای تصمیم گروهی قابل استفاده باشد.*
 
@@ -443,11 +445,11 @@ UserTask مبدأ و Lane آن جزئی از تعریف رأی‌گیری هست
 | نوع ورودی | تعیین ثابت بودن حد نصاب یا دریافت آن از متغیر/تابع |
 | مقدار ورودی | درصد حد نصاب یا منبع تولید آن |
 
-![جدول تنظیم درصد برای اقدام تأیید](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2213F605-95AA-408A-A622-2CE51F638D8A)
+![جدول تنظیم درصد برای اقدام تأیید](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C4F83830-D5DC-48CA-A0A8-B16A5CD4A8AD)
 
 *هر دو اقدام تأیید و بررسی مجدد در این نمونه با مقدار ثابت ۵۰ و عملگر بزرگ‌تر یا مساوی تنظیم شده‌اند.*
 
-![عملگرهای مقایسه و روش‌های مقداردهی حد نصاب](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8D224859-9991-4E15-ADA0-D17D1756D92C)
+![عملگرهای مقایسه و روش‌های مقداردهی حد نصاب](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E1AF25DD-1163-46A0-9973-DDCA259DA43F)
 
 *عملگر را با معنای فارسی آن انتخاب کنید؛ مقدار حد نصاب می‌تواند ثابت یا وابسته به داده فرآیند باشد.*
 
@@ -481,13 +483,13 @@ UserTask مبدأ و Lane آن جزئی از تعریف رأی‌گیری هست
 
 Complex Gateway محاسبه Actionها را به User Task مبدأ مرتبط می‌کند. در پنل، ابتدا «Usertask مبدأ» را انتخاب کنید، سپس «تنظیمات Gateway» را باز کنید. فهرست مبدأ نام و شناسه Activityها را نشان می‌دهد تا User Task صحیح قابل تشخیص باشد.
 
-![پنل Complex Gateway پیش از انتخاب User Task مبدأ](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F0D9F8A6-D11D-4625-A3BD-61556B29EF89)
+![پنل Complex Gateway پیش از انتخاب User Task مبدأ](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0379ED85-D156-4411-B3F9-76457152940F)
 
-![انتخاب User Task مبدأ از فهرست Activityها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5EFB73BF-64C5-43E5-A527-1E63D0CBEDF0)
+![انتخاب User Task مبدأ از فهرست Activityها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E8284093-1435-40C8-826A-061B905820A2)
 
 در User Task مبدأ، تنظیم «تفکیک ارجاع براساس اقدام» و حالت «براساس هر اقدام» برای تفکیک پاسخ‌ها معنا دارد. «اولین کاربر از نقش» نیز تعیین می‌کند رسیدگی در سطح نقش چگونه محدود شود. پیکربندی این دو را با تعداد اقدام‌کنندگان موردنظر هماهنگ کنید؛ رأی نقش و رأی تک‌تک کاربران را یکی ندانید.
 
-![تنظیم نوع نمایش Action و تفکیک ارجاع براساس هر اقدام در User Task مبدأ](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0E42F4E7-1A23-4218-9D76-2B0F377A652E)
+![تنظیم نوع نمایش Action و تفکیک ارجاع براساس هر اقدام در User Task مبدأ](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C2C3FB47-84A1-43C3-BD29-9B25B7A233B2)
 
 در تنظیمات شروط Complex، درصد اقدام‌کنندگان برای Actionها با مقادیر ۱ تا ۱۰۰ بیان می‌شود. شرط‌های نمونه ۳۰ و ۷۰ را در همین قرارداد تفسیر کنید. روش تعیین جمعیت مبنا در ترکیب‌های چندنقشی و اولویت هنگام برقرار شدن هم‌زمان چند شرط، باید با سناریوی واقعی و تنظیم ارجاع تطبیق داده شود؛ برای حالت‌های فاقد شاهد اجرایی، تأیید فنی لازم است.
 
@@ -495,11 +497,11 @@ Complex Gateway محاسبه Actionها را به User Task مبدأ مرتبط 
 
 Complex Gateway در GraphBPMS برای تصمیم‌گیری بر اساس اقدام‌های یک User Task به کار می‌رود؛ برای مثال، رأی‌گیری با اقدام‌های «تأیید» و «انصراف». این Gateway پس از User Task معنا دارد. شرط‌های آن دربارهٔ نتیجهٔ اقدام‌ها و درصد/تعداد آن‌هاست؛ جای یک Gateway شرطی عمومی پس از Service Task یا Gateway دیگر را نمی‌گیرد.
 
-![Complex Gateway، انتخاب User Task مبدأ و ورود به تنظیمات Gateway.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B817E77D-B13A-41E2-A7B5-281F5ABC8EDB)
+![Complex Gateway، انتخاب User Task مبدأ و ورود به تنظیمات Gateway.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6E67550D-7B24-4C57-B0EE-5B79BB2C04BE)
 
 در **«Usertask مبداء»**، User Task موردنظر را انتخاب کنید. این انتخاب الزامی است و سپس تنظیمات Gateway برای تعریف قواعد در دسترس قرار می‌گیرد. فهرست، نام و شناسهٔ Element را کنار هم نشان می‌دهد؛ اگر چند Task هم‌نام دارید، شناسه را برای انتخاب صحیح بررسی کنید.
 
-![انتخاب User Task مبدأ با نام و شناسه برای تفکیک Taskهای هم‌نام.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2D449ADE-447C-49C0-8378-7A471010318E)
+![انتخاب User Task مبدأ با نام و شناسه برای تفکیک Taskهای هم‌نام.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1A1F132D-9B81-4CA5-9739-36F226203816)
 
 ## تعداد رأی‌ها از چه چیزی به دست می‌آید؟
 
@@ -507,7 +509,7 @@ Complex Gateway در GraphBPMS برای تصمیم‌گیری بر اساس اق
 
 برای مثال، اگر پنج نقش مجازند و «اولین کاربر از نقش» فعال است، پنج واحد رأی دارید؛ نخستین اقدام معتبر از هر نقش سهم آن نقش را پوشش می‌دهد، حتی اگر هر نقش صدها کاربر داشته باشد. اگر کاربران را به روش دیگری مخاطب قرار داده‌اید، تعداد واجدان اقدام را مطابق همان تنظیم واقعی محاسبه کنید.
 
-![تنظیمات User Task مبدأ: نمایش اقدام‌ها، تفکیک ارجاع بر اساس اقدام و اولین کاربر از نقش.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E8AB3B67-9B9D-48C5-8C85-A2F89F7B9745)
+![تنظیمات User Task مبدأ: نمایش اقدام‌ها، تفکیک ارجاع بر اساس اقدام و اولین کاربر از نقش.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4BBC6F33-8B13-4952-8F6F-BB557A787A6F)
 
 درصد را روی همین مجموعهٔ واجدان اقدام بسنجید. شرط نمونهٔ تأیید **بزرگ‌تر یا مساوی ۷۰ درصد** است؛ برای ده واحد رأی، هفت تأیید به این آستانه می‌رسد. آستانه می‌تواند مقدار ثابت یا مقدار خوانده‌شده از Variable باشد. عملگر «بزرگ‌تر» با «بزرگ‌تر یا مساوی» یک نتیجه ندارد؛ مرز شرط را عمداً انتخاب کنید.
 
@@ -528,7 +530,7 @@ Complex Gateway در GraphBPMS برای تصمیم‌گیری بر اساس اق
 
 برای Complex Gateway ابتدا User Task مرتبط را انتخاب کنید و تنظیمات Actionهای مسیر را باز کنید. در پنجره «تنظیمات Sequence»، هر Action می‌تواند قاعده محاسباتی داشته باشد و سامانه بر اساس تعداد اقدام‌کنندگان، یکی از مسیرها را انتخاب می‌کند. جدول شامل نام اقدام، عملگر، نوع ورودی و مقدار ورودی است.
 
-![شرایط Complex Gateway؛ انتخاب ردیف Action و تعیین عملگر و مقدار ورودی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0F697534-BFDC-4F6B-9DCD-B29CF3AC69A2)
+![شرایط Complex Gateway؛ انتخاب ردیف Action و تعیین عملگر و مقدار ورودی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3624FD98-8853-48F9-ADE1-321B85D7D5F1)
 
 در مثال، دو Action «انصراف» و «تأیید» با عملگر «بزرگ‌تر مساوی باشد» و نوع ورودی «مقدار ثابت» دیده می‌شوند؛ مقادیر به‌ترتیب ۳۰ و ۷۰ هستند. ردیف «تأیید» انتخاب شده است. دکمه «تنظیمات اقدام»، جستجو، فیلتر ستون‌ها، Checkbox انتخاب ردیف، «ذخیره» و «بستن» اجزای همین صفحه‌اند.
 

@@ -3,19 +3,19 @@ id: 1605
 title: "Taskها و Activityها"
 englishTitle: "Tasks & Activities"
 category: "02-process/bpmn-designer/bpmn-elements"
-wikiPath: "1605"
-wikiUrl: "https://wiki.graphbpms.ir/1605"
+wikiPath: "Process/1601/1603/1605"
+wikiUrl: "https://wiki.graphbpms.ir/Process/1601/1603/1605"
 breadcrumbs: ["مدیریت و مدل‌سازی فرآیندها","طراحی و مدل‌سازی فرآیند","اجزای مدل BPMN","Taskها و Activityها"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.073Z"
 ---
 
 # Taskها و Activityها
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت و مدل‌سازی فرآیندها` ❯ `طراحی و مدل‌سازی فرآیند` ❯ `اجزای مدل BPMN` ❯ `Taskها و Activityها`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1605](https://wiki.graphbpms.ir/1605)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Process/1601/1603/1605](https://wiki.graphbpms.ir/Process/1601/1603/1605)
 
 # استودیو — Taskها و Activityها
 
@@ -51,7 +51,7 @@ Task مشخص می‌کند در یک نقطه از فرآیند چه کاری �
 
 Business Rule Task امکان انتخاب DMN موجود یا ایجاد DMN جدید را دارد. پس از انتخاب مدل، Decision، ورودی‌های آن و متغیر خروجی را تعیین کنید. ذخیره پنل به انتخاب DMN، انتخاب Decision، مقداردهی همه پارامترهای ارائه‌شده و انتخاب متغیر خروجی نیاز دارد؛ حالت بدون خروجی را به این گام تعمیم ندهید. مجوز استفاده از مدل DMN نیز لازم است. نتیجه تصمیم به ServiceData تبدیل می‌شود و مسیر خودکار ادامه می‌یابد.
 
-## متغیرها و مسیر خواندن داده
+## متغ��رها و مسیر خواندن داده
 
 ### متغیر را پیش از مصرف تعریف کنید
 
@@ -105,7 +105,7 @@ Business Rule Task امکان انتخاب DMN موجود یا ایجاد DMN ج
 
 نام فیلد را از خروجی واقعی منبع داده یا نام فنی کنترل فرم بردارید. عنوان نمایشی **نام کاربر** ممکن است با نام فنی `UserTitle` یا `FullName` متفاوت باشد. حروف بزرگ و کوچک و املای مسیر را حفظ کنید.
 
-![مسیرهای ساده و پیشرفته داده سرویس در مقدار پیش‌فرض فیلدهای UserTask](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1856FE8D-6503-4AFF-8FAC-0AE740AD0D71)
+![مسیرهای ساده و پیشرفته داده سرویس در مقدار پیش‌فرض فیلدهای UserTask](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4F2E1435-36C8-4964-BEF3-649D821378BA)
 
 *در تنظیم هر فیلد می‌توان سطر و ستون متفاوتی از خروجی یک سرویس را خواند.*
 
@@ -145,7 +145,7 @@ Business Rule Task امکان انتخاب DMN موجود یا ایجاد DMN ج
 
 ## UserTask؛ اتصال فرم و انجام کار انسانی
 
-![نماد User Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C7FF26F1-7C07-4D0F-B86A-BE86C4E0BF6E)
+![نماد User Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=06A4D1B7-DFDC-4F24-95AB-36920BE679C3)
 
 *User Task*
 
@@ -172,7 +172,7 @@ Business Rule Task امکان انتخاب DMN موجود یا ایجاد DMN ج
 
 در این مثال شناسهٔ Record لازم است. اگر قرارداد حالت ساده در محیط شما همین شناسه را برگرداند می‌توان آن را به Id داد؛ برای رفع ابهام، مقدار و مسیر صریح `FormData['Id']` را بررسی کنید. برای گیرندهٔ Lane، شناسهٔ رکورد معمولاً گیرنده نیست و باید فیلد کاربر یا نقش، مانند `FormData['ManagerID']`، خوانده شود.
 
-![انتخاب فرم، حالت ویرایش، خروجی و نحوه نمایش اقدامات در UserTask](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8CDB668D-55DD-4453-B3AD-8477863F9A2C)
+![انتخاب فرم، حالت ویرایش، خروجی و نحوه نمایش اقدامات در UserTask](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=25FF2D12-30D3-454E-ABC4-D43B198E6FAD)
 
 *انتخاب فرم، حالت آن و متغیر خروجی سه تنظیم مستقل‌اند. Id رکورد در پنجره فیلدها تعیین می‌شود.*
 
@@ -190,7 +190,7 @@ Business Rule Task امکان انتخاب DMN موجود یا ایجاد DMN ج
 | فیلتر | در زیر‌فرم‌های قابل فیلتر، ردیف‌هایی را تعیین می‌کند که در این گام به فرم داده می‌شوند. |
 | نمایش در جدول فیلد تو‌در‌تو | حضور فیلد فرزند را در جدول زیر‌فرم کنترل می‌کند. |
 
-![جدول کنترل نمایش، الزام، فقط‌خواندنی و فعال بودن فیلدها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BBBB83AA-8285-4843-9829-A70D8B026ECF)
+![جدول کنترل نمایش، الزام، فقط‌خواندنی و فعال بودن فیلدها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=09102A04-9DB1-44BF-8BFE-1411267D0D57)
 
 *ستون‌های جدول، تنظیم همان گام را نشان می‌دهند. تنظیم فیلد والد زیر‌فرم و ستون‌های فرزند آن جداست.*
 
@@ -210,7 +210,7 @@ Business Rule Task امکان انتخاب DMN موجود یا ایجاد DMN ج
 
 برای مقدار ثابت، **مقدار اولیه ثابت** را انتخاب و مقدار را وارد کنید. برای داده گام قبلی، **متغیر** را انتخاب و مسیر FormData مناسب را بسازید. برای خروجی منبع داده، ServiceData و سطر/ستون یا همه داده‌ها را انتخاب کنید.
 
-![مقداردهی فیلدها از محتوای FormData](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9E8271D4-02DD-43D7-BFDC-0887C1DBC564)
+![مقداردهی فیلدها از محتوای FormData](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=23024B66-AA47-4F5C-AF16-A76B44D52242)
 
 *می‌توان کل FormData، یک فیلد آن یا مقدار ثابت را به فیلدهای مختلف داد. انتخاب Id رکورد در ویرایش و نمایش همچنان تنظیم جداگانه‌ای است.*
 
@@ -236,7 +236,7 @@ Business Rule Task امکان انتخاب DMN موجود یا ایجاد DMN ج
 
 در تنظیم فیلد زیر‌فرم، گزینه‌های مربوط به نمایش جدول، جستجو، خروجی Excel و عملیات درج/ویرایش/حذف را متناسب با نقش همین گام انتخاب کنید. فرم بررسی سابقه لزوماً نباید امکان تغییر سوابق را داشته باشد. اگر در گام دیگری گزارش لازم نیست، نمایش خود زیر‌فرم را در آن گام خاموش کنید.
 
-![انتخاب داده پیش‌فرض و تنظیمات زیر‌فرم در گام انسانی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B454DB1E-EDD3-4DA4-BD8D-572A9D7BB7D5)
+![انتخاب داده پیش‌فرض و تنظیمات زیر‌فرم در گام انسانی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=63D8753F-AFE7-4BF0-812F-4BC984C4B651)
 
 *مقدار اولیه کل زیر‌فرم، امکانات جدول و رفتار فیلدهای آن در پنجره تنظیم همان گام قابل بررسی‌اند.*
 
@@ -255,13 +255,13 @@ Business Rule Task امکان انتخاب DMN موجود یا ایجاد DMN ج
 5.  در گام اول یک عنوان مشخص وارد و اقدام ادامه را اجرا کنید. در گام دوم همان عنوان و شناسهٔ رکورد را کنترل کنید.
 6.  یکی از مقادیر را در گام دوم تغییر دهید. نتیجه باید ویرایش همان رکورد باشد؛ افزایش تعداد رکوردها نشانهٔ بررسی‌نشدن حالت افزودن یا ورودی Id است.
 
-![انتخاب متغیر مقصد در تنظیمات خروجی گام ثبت درخواست](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DF84E009-D765-4460-B09B-459A46F8C960)
+![انتخاب متغیر مقصد در تنظیمات خروجی گام ثبت درخواست](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5F48D221-D7EF-4A8B-8443-E709569B0563)
 
-![مصرف همان متغیر در ورودی شناسهٔ گام بعد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=156CEB88-191F-4327-9DE7-351BA17CCC64)
+![مصرف همان متغیر در ورودی شناسهٔ گام بعد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=603098CC-D028-45EF-A8A6-AF3AA22743E5)
 
-![نمونهٔ آموزشی فرم در گام ثبت با عنوان و تاریخ مشخص](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EB67541D-EEB8-4F1B-B64D-952A20A4F85C)
+![نمونهٔ آموزشی فرم در گام ثبت با عنوان و تاریخ مشخص](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E52903BB-DE20-4EB4-9E1F-CC2B915E2114)
 
-![نمایش دادهٔ ثبت‌شده در گام بعد؛ شناسهٔ رکورد باید جداگانه نیز کنترل شود](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8AF5B363-4399-4E8F-A460-69F75C305A01)
+![نمایش دادهٔ ثبت‌شده در گام بعد؛ شناسهٔ رکورد باید جداگانه نیز کنترل شود](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FFAFF7EE-90A2-4AFD-9CD0-8A0BBEAAFC59)
 
 عنوانی مانند «مشاهدهٔ فرم» در بالای صفحه به‌تنهایی حالت دسترسی را تعیین نمی‌کند؛ حالت نمایش، افزودن یا ویرایش و مجوز فیلدها را از تنظیمات واقعی گام کنترل کنید.
 
@@ -279,15 +279,15 @@ User Task محل تعامل کاربر با Form در گردش Process است. �
 
 Form موردنظر باید برای مصرف در Process ثبت شده باشد. در فهرست فرم‌ساز، عملیات «ثبت فرم در فرآیند» و ستون «ذخیره در فرآیند» وضعیت این آماده‌سازی را نشان می‌دهند. پس از تغییر ساختار Form، هماهنگی تعریف مورد استفاده در Process را کنترل کنید.
 
-![عملیات ثبت Form برای استفاده در Process و ستون وضعیت ذخیره](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FDF4D4D5-9B99-4633-A017-E645AD1635E1)
+![عملیات ثبت Form برای استفاده در Process و ستون وضعیت ذخیره](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=29C679DE-112F-4E23-9462-FD307A275990)
 
 در پنل UserTask، عنوان و توضیحات Node، انتخاب Form و حالت Form را تعیین کنید. دکمه «تنظیمات فیلدها» رفتار فیلدها در همین گام و دکمه «تنظیمات چندزبانه» زبان نمایش را تنظیم می‌کند. خروجی را می‌توان بدون خروجی یا در Variable ثبت کرد.
 
-![نمای کلی پنل UserTask و تنظیمات فرم، خروجی، دسترسی و عملیات](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=305BD6B4-E58A-4CE8-B4F2-EAEA17B654BC)
+![نمای کلی پنل UserTask و تنظیمات فرم، خروجی، دسترسی و عملیات](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E9D1C775-3029-43D1-A8B7-2D1DD2C0916B)
 
-![انتخاب Form مقصد از فهرست فرم‌های قابل استفاده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4A715E0A-5F03-45FC-B6FB-FC7B09F2BDE6)
+![انتخاب Form مقصد از فهرست فرم‌های قابل استفاده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6B5BB947-8651-4B64-AECD-AD952A32F6A0)
 
-![حالت Form در UserTask: جدید، ویرایش یا نمایش](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=082916BB-788B-4FE2-92C8-CC765AAF0A98)
+![حالت Form در UserTask: جدید، ویرایش یا نمایش](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=349B1642-A84E-4A3A-9068-464B0C173EF7)
 
 | حالت | منظور |
 | --- | --- |
@@ -330,7 +330,7 @@ Form موردنظر باید برای مصرف در Process ثبت شده باش
 
 در جدول فیلدها، عنوان و نوع هر فیلد و وضعیت نمایش، اجباری بودن در Form، فقط‌خواندنی، فعال، فیلتر، نمایش در جدول فیلد تو‌در‌تو و مقدار پیش‌فرض دیده می‌شود. ردیف‌های SubForm و فرزندان آن از هم جدا هستند. Checkbox انتخاب ردیف برای اعمال تنظیم بر فیلد یا چند فیلد است.
 
-![جدول کامل تنظیمات فیلدها؛ تفاوت گزینه‌های فیلد عادی، SubForm و کلید Id](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B9ADFBA2-4A56-4CF3-A3C6-E7DC521F4064)
+![جدول کامل تنظیمات فیلدها؛ تفاوت گزینه‌های فیلد عادی، SubForm و کلید Id](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A9A372B9-561A-4B89-B24D-3BBC3AC16A27)
 
 | کنترل | نحوه استفاده |
 | --- | --- |
@@ -343,7 +343,7 @@ Form موردنظر باید برای مصرف در Process ثبت شده باش
 
 در مثال فیلد کلید `Id` مخفی، غیرفعال و فقط‌خواندنی است و اجباری نیست. اینها وضعیت نمونه‌اند؛ فیلد کلید را با فیلد داده معمولی یکسان فرض نکنید.
 
-![تنظیم فیلد Id؛ مقدار اولیه، نمایش، فعال، فقط‌خواندنی و اجباری بودن](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8E593E35-018E-4BE3-804A-733A5481C5CD)
+![تنظیم فیلد Id؛ مقدار اولیه، نمایش، فعال، فقط‌خواندنی و اجباری بودن](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F8518131-A0F9-40AE-AEDE-686AC8998171)
 
 برای مقدار اولیه، چهار حالت «بدون مقدار اولیه و خالی»، «ورود مقدار اولیه از متغیر»، «ورود مقدار اولیه ثابت» و «ورود مقدار اولیه از تابع» وجود دارد. برای روش متغیر، Variable، ساده/پیشرفته، نوع داده و مسیر را مطابق ساختار واقعی انتخاب کنید. «تأیید» تنظیم پنجره و «لغو» انصراف از آن است.
 
@@ -351,19 +351,19 @@ Form موردنظر باید برای مصرف در Process ثبت شده باش
 
 برای فیلد انتخاب‌شده چهار روش مقدار اولیه وجود دارد: بدون مقدار اولیه و خالی، از متغیر، ثابت، و از تابع. نمونهٔ فیلد Bit، مقدار ثابت را با برچسب `null` نشان می‌دهد. آن را با مقدار بولی `false` یکی نگیرید؛ وضعیت مورد انتظار را صریح انتخاب و در اجرای فرم بررسی کنید.
 
-![مقدار اولیهٔ ثابت برای فیلد Bit در پنجرهٔ تنظیمات فیلد؛ کنترل مقدار ثابت در حالت null.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=80C9C788-B301-4A58-B2CA-661336309E99)
+![مقدار اولیهٔ ثابت برای فیلد Bit در پنجرهٔ تنظیمات فیلد؛ کنترل مقدار ثابت در حالت null.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3FE36D81-B3B1-4FC3-B208-71200CF8F25F)
 
 ## مسیر پیشرفته مقدار اولیه و محدودیت اعمال پیش‌فرض
 
 در مقداردهی اولیه از متغیر، حالت «پیشرفته» امکان انتخاب منبع `FormData` و واردکردن مسیر ذخیره‌سازی را می‌دهد. گزینهٔ «همه داده‌ها» جدا از مسیر یک فیلد قرار دارد. هشدار پنجره تصریح می‌کند که مقدار پیش‌فرض تنها وقتی نمایش داده می‌شود که فیلد فرم بدون مقدار باشد. نمونهٔ `['FieldName']` را با نام واقعی فیلد جایگزین کنید.
 
-![مقدار اولیهٔ پیشرفته از FormData همراه مسیر فیلد؛ هشدار اعمال مقدار پیش‌فرض فقط برای فیلد بدون مقدار.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A1832967-916C-4059-B3AA-812B7EAB133C)
+![مقدار اولیهٔ پیشرفته از FormData همراه مسیر فیلد؛ هشدار اعمال مقدار پیش‌فرض فقط برای فیلد بدون مقدار.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=43F98D6A-F3F4-44F5-883C-50ABDA3A2418)
 
 ## SubForm: قابلیت‌های جدول و مقدار اولیه
 
 تنظیمات SubForm علاوه بر ویژگی‌های عمومی، امکانات جدول داخلی را جدا کنترل می‌کند. در مثال نمرات، نمایش، فعال بودن، خروجی Excel، جستجو، فیلتر ستون، درج و ویرایش پنجره‌ای و حذف تکی روشن‌اند؛ ورود از Excel، درج و ویرایش سطری، صفحه‌بندی و حذف چندتایی خاموش‌اند. این وضعیت‌ها انتخاب‌های مدل نمونه هستند و مقدار پیش‌فرض عمومی محصول محسوب نمی‌شوند.
 
-![تنظیم امکانات SubForm نمرات در User Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CE111F01-B149-4713-9B46-1E2BBF31A19B)
+![تنظیم امکانات SubForm نمرات در User Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=86663E6B-93C0-4D86-8F8D-135C35C357C1)
 
 | قابلیت | اثر در جدول SubForm |
 | --- | --- |
@@ -379,21 +379,21 @@ Form موردنظر باید برای مصرف در Process ثبت شده باش
 
 در حالت پیشرفته FormData، مسیر آرایه SubForm مبدأ را وارد کنید. نمونه مسیر `['SubformFieldsThatHasEqualFieldsByTypesAndNames']` است. نام‌ها و نوع فیلدهای داده مبدأ باید با ساختار مقصد تطبیق داده شوند؛ نام نمونه را به عنوان نام ثابت محصول به کار نبرید.
 
-![مقدار اولیه SubForm از مسیر آرایه در FormData متغیر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C51BD952-BDDB-4FAB-987F-1A0E6502DE0F)
+![مقدار اولیه SubForm از مسیر آرایه در FormData متغیر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D2429DB6-9A02-4BBE-BA9D-02FC8ABB4924)
 
 ### مقداردهی از همه ردیف‌های سرویس
 
 اگر داده اولیه از مجموعه ردیف‌های سرویس است، ServiceData و «همه داده‌ها» را انتخاب کنید. در این حالت مسیر خالی و Index غیرفعال نمایش داده می‌شوند و کل داده انتخاب‌شده مبنای مقداردهی است؛ انتخاب ردیف صفر به‌تنهایی همین معنا را ندارد.
 
-![انتخاب ServiceData و همه داده‌ها برای مقدار اولیه SubForm](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4486F386-529F-434F-95C7-CDB41D7E0FAF)
+![انتخاب ServiceData و همه داده‌ها برای مقدار اولیه SubForm](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6EC46FBA-B8D6-4C82-97EB-42CAA73F19E5)
 
 ### فیلتر داده‌های SubForm
 
 نماد قیف روی ردیف SubForm پنجره تنظیمات فیلتر را باز می‌کند. سازنده شرط دارای گروه «و»، علامت + برای افزودن و × برای حذف شرط است. در مثال، «کاربر ثبت‌کننده» برابر `@@CurrentUserID` قرار داده شده است.
 
-![نماد فیلتر در ردیف SubForm](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3B2A9511-4CB4-4ABF-98F9-9676469A3A7C)
+![نماد فیلتر در ردیف SubForm](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F3B5E3A3-A6FB-4C31-AB9B-B0C6696C05E7)
 
-![سازنده فیلتر SubForm با شرط کاربر ثبت‌کننده برابر کاربر جاری](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6915F70C-089D-4CD4-8023-35458739832D)
+![سازنده فیلتر SubForm با شرط کاربر ثبت‌کننده برابر کاربر جاری](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=86C0B4FB-1006-4C39-B647-D072EF84AFCA)
 
 فیلتر داده را با مخفی‌کردن یک ستون اشتباه نگیرید؛ یکی ردیف‌های نمایش‌داده‌شده را محدود می‌کند و دیگری نمایش فیلد را. تنظیم را با «ذخیره» ثبت و سپس در Form اجرایی کنترل کنید.
 
@@ -417,33 +417,33 @@ Form موردنظر باید برای مصرف در Process ثبت شده باش
 
 با جست‌وجوی عنوان یا نام فیلد می‌توان ردیف SubForm و فیلدهای داخلی آن را محدود کرد. ستون «نمایش در جدول فیلد تو‌در‌تو» با نمایش خود فیلد در فرم فرق دارد. ردیف اصلی SubForm کنترل فیلتر دارد و ردیف‌های داخلی نوع‌های Text، Date، Number و Bit را جداگانه نمایش می‌دهند. سلول‌های هاشورخورده در این نما قابل تفسیر به‌عنوان مجوز فعال نیستند.
 
-![جدول تنظیمات فیلدهای یک SubForm در UserTask؛ کنترل نمایش، اجباری‌بودن، فقط‌خواندنی، فعال‌بودن و نمایش ستون‌های تو‌در‌تو.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DA2BD1F3-0FC4-493B-BC7D-00C1F8F3E142)
+![جدول تنظیمات فیلدهای یک SubForm در UserTask؛ کنترل نمایش، اجباری‌بودن، فقط‌خواندنی، فعال‌بودن و نمایش ستون‌های تو‌در‌تو.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A5C4BAAE-63EB-46B2-A028-A0E3C394C27C)
 
 ## انتخاب فیلد شرط در فیلتر SubForm
 
 پنجرهٔ «تنظیمات فیلتر SubForm» شرط را از فیلد، عملگر و مقدار می‌سازد. فهرست فیلدها علاوه بر ستون‌های داده می‌تواند تاریخ ثبت ردیف، کاربر و نقش ثبت‌کننده، تاریخ ویرایش و کاربر و نقش ویرایش‌کننده را داشته باشد. علامت جمع شرط و علامت حذف در همین پنجره قرار دارند.
 
-![تنظیمات فیلتر SubForm؛ انتخاب فیلد شرط از فیلدهای داده و اطلاعات ثبت و ویرایش.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C4703D7A-2277-464A-AFBB-96CF0F8362E6)
+![تنظیمات فیلتر SubForm؛ انتخاب فیلد شرط از فیلدهای داده و اطلاعات ثبت و ویرایش.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=352CB90F-0916-4258-9B9C-C9467E389169)
 
 ## ذخیره شرط SubForm و کنترل نتیجه
 
 پس از انتخاب فیلد، عملگر و مقدار، عبارت کامل را بازبینی کنید. در مثال فیلتر، «تأیید» با مقدار `1` و عملگر «برابر» مقایسه می‌شود. «ذخیره» تنظیم فیلتر را ثبت می‌کند و «بستن» پنجره را می‌بندد. این شرط، شرط نمایش ردیف‌های SubForm است؛ آن را به‌جای شرط انتخاب مسیر Gateway به کار نبرید.
 
-![یک شرط کامل فیلتر SubForm: فیلد تأیید برابر 1، همراه ذخیره و بستن.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6C045708-EF6C-45CE-80F2-5DEE95B066CB)
+![یک شرط کامل فیلتر SubForm: فیلد تأیید برابر 1، همراه ذخیره و بستن.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7FFC957F-4091-4B92-A807-5F5447BDA13D)
 
 ## چندزبانه، Tab Panel و موقعیت دکمه‌ها
 
 در «تنظیمات چندزبانه»، زبان پیش‌فرض، چندزبانه بودن، وابستگی به زبان انتخاب‌شده و امکان تغییر زبان توسط کاربر نهایی کنترل می‌شوند. نمونه زبان پیش‌فرض فارسی است و هر سه کلید روشن‌اند. گزینه‌ها را متناسب با ترجمه‌های آماده Form تنظیم کنید.
 
-![زبان پیش‌فرض و کلیدهای چندزبانه در تنظیم User Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6AADE393-37BC-4FE5-ADE6-6BDC2E107BE0)
+![زبان پیش‌فرض و کلیدهای چندزبانه در تنظیم User Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3F7553F1-8921-4CD7-A417-DCCB621DDE11)
 
 در تنظیم یک Tab Panel، فیلد «تب فعال (زبانه)» تعیین می‌کند کدام زبانه فعال باشد. نمایش، فعال و فقط‌خواندنی نیز برای همین جزء قابل تنظیم‌اند؛ «تأیید» و «لغو» پایین پنجره قرار دارند.
 
-![انتخاب زبانه فعال Tab Panel در تنظیم فیلدهای User Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DCC7EF42-1308-4D78-AD14-11391591CDF8)
+![انتخاب زبانه فعال Tab Panel در تنظیم فیلدهای User Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1E0BDABC-C452-4580-9B91-C5012A4773BF)
 
 گزینه «ثابت بودن دکمه‌های عملیاتی در فرم» تنظیم مستقلی است. فعال‌بودن ثبت موقت، انتخاب Tab Panel اقدامات و ثابت‌بودن دکمه‌ها را جداگانه کنترل کنید؛ یکی جانشین دیگری نیست.
 
-![کلید ثابت بودن دکمه‌های عملیاتی در Form](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=53F75294-055D-401E-8F15-CFDC6BC99955)
+![کلید ثابت بودن دکمه‌های عملیاتی در Form](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0E960ABB-7ED3-45C8-9085-63A8B37282EE)
 
 ## تنظیم ساختار نمایش و زبان برای همین گام
 
@@ -495,7 +495,7 @@ Form موردنظر باید برای مصرف در Process ثبت شده باش
 
 این تنظیم با کادر دریافت شرح تفاوت دارد: ممکن است یک گام توضیح قبلی را نشان دهد و خودش از کاربر توضیح نخواهد؛ گام دیگری هم توضیح دریافتی را نشان دهد و هم هنگام ارسال، توضیح جدید بگیرد.
 
-![تنظیمات نمایش و اعلان شرح ارجاع و امکانات تکمیل گام](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FC1FC06A-2562-4B5C-9B23-F98440CF9BC3)
+![تنظیمات نمایش و اعلان شرح ارجاع و امکانات تکمیل گام](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=549A3254-5DA5-4B4C-84AD-FBF66BD41D70)
 
 *تنظیم شرح دریافتی، شرح ارسالی، ارجاع گروهی و لغو فرآیند مستقل‌اند. وضعیت تصویر نمونه یک پیکربندی است؛ الزام شرح را متناسب با اقدام‌های خود انتخاب کنید.*
 
@@ -534,7 +534,7 @@ Form موردنظر باید برای مصرف در Process ثبت شده باش
 5.  اگر پنجره انتخاب اقدام را ارائه می‌کند، اقدام مورد نظر را انتخاب کنید و توضیحات لازم را وارد کنید.
 6.  ذخیره کنید و تا پایان عملیات منتظر بمانید؛ سپس نتیجه فهرست را بررسی کنید.
 
-![پنجره ارجاع گروهی و شمارش ردیف‌های انتخابی و مجاز](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D50AD4F1-A479-4A92-ADAD-7F4AE0D8FF9E)
+![پنجره ارجاع گروهی و شمارش ردیف‌های انتخابی و مجاز](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DA83BC1F-327C-4C0A-9283-F56A5CD5FA12)
 
 _پنجره تعداد انتخابی و قابل ارجاع و راهنمای_ _انتخاب اقدام الزامی است_ _را نشان می‌دهد. اگر گام انتخاب‌گر اقدام دارد، انتخاب آن را پیش از ثبت کامل کنید._
 
@@ -552,7 +552,7 @@ _پنجره تعداد انتخابی و قابل ارجاع و راهنمای_ 
 4.  در **تنظیمات رونوشت**، رونوشت را فعال کنید.
 5.  اتصال بعد از گام را طراحی و تغییرات را ذخیره کنید.
 
-![پیام الزام حالت نمایش برای رونوشت](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=26D1DF41-52C0-4058-8BC2-E21A8A47CD75)
+![پیام الزام حالت نمایش برای رونوشت](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=67B537B4-6009-4A13-8BAC-B3E9B5B73768)
 
 *فعال‌کردن رونوشت روی فرم با حالت جدید یا ویرایش پذیرفته نمی‌شود.*
 
@@ -592,7 +592,7 @@ _پنجره تعداد انتخابی و قابل ارجاع و راهنمای_ 
 
 در نگاشت معمول متغیر، نامی مانند `@@SavedData` انتخاب می‌شود؛ در قالب عنوان بالا، همان نام پس از `V_` آمده است. نام فنی متغیر و مسیر داخلی را دقیق بنویسید. متن پیرامون عبارت‌ها آزاد است.
 
-![راهنمای واقعی قالب داده در عنوان اختیاری](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1D44F698-0923-4690-9BE0-E2518AAB4578)
+![راهنمای واقعی قالب داده در عنوان اختیاری](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=09247400-0524-47A2-9EB2-EA34E63A5637)
 
 *فرم، سرویس و مقدار ساده قالب مسیر متفاوت دارند؛ نشانه‌های ابتدا و انتهای عبارت را کامل نگه دارید.*
 
@@ -608,7 +608,7 @@ _پنجره تعداد انتخابی و قابل ارجاع و راهنمای_ 
 | ثابت‌بودن دکمه‌های عملیاتی در فرم | تنظیم مربوط به نمایش ثابت مجموعه Actions در فرم. |
 | عنوان دکمه ثبت داده فرم | متن دکمه ثبت را برای همین گام تعیین می‌کند. |
 
-فعال‌کردن تفکیک ارجاع در Lane دارای Start در نسخه مستندشده رد می‌شود. در حالت رونوشت، گزینه لغو فرآیند در پنل مخفی می‌شود. خاموش‌کردن نمایش شرح ارجاع، گزینه نوع شرح و اجباری‌بودن شرح را نیز خاموش می‌کند. نمایش «اولین کاربر از نقش» به مبنای دسترسی Lane وابسته است.
+فعال‌کردن تفکیک ارجاع در Lane دارای Start در نسخه مستندشده رد می‌شود. در حالت رونوشت، گزینه لغو فرآیند در پنل مخفی می‌شود. خاموش‌کردن نمایش شرح ارجاع، گزینه نوع شرح و اجباری‌بودن شرح را نیز خام��ش می‌کند. نمایش «اولین کاربر از نقش» به مبنای دسترسی Lane وابسته است.
 
 تنظیم TabPanel می‌تواند فعال‌بودن Actions و ثبت موقت در تب‌های منتخب و نحوه ثبت موقت را مشخص کند. در یک زمان فقط یک TabPanel برای Actions فعال می‌شود.
 
@@ -616,19 +616,19 @@ _پنجره تعداد انتخابی و قابل ارجاع و راهنمای_ 
 
 با فعال‌کردن «تفکیک ارجاع براساس اقدام»، دو انتخاب «براساس هر اقدام» و «براساس آخرین اقدام» در دسترس است. در حالت آخرین اقدام، کلید «اولین کاربر از نقش» نیز در پنل نمونه نشان داده می‌شود. این تنظیمات بر سناریوهای چندگیرنده اثر دارند و باید با Lane و منطق Gateway هماهنگ شوند.
 
-![انتخاب تفکیک ارجاع براساس هر اقدام یا آخرین اقدام](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F51F1FB5-7FEB-467B-91B3-5597237B8809)
+![انتخاب تفکیک ارجاع براساس هر اقدام یا آخرین اقدام](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5B4B538A-A866-486C-BA73-E84C01CF645C)
 
-![حالت براساس آخرین اقدام و گزینه اولین کاربر از نقش](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E05564CE-F090-425C-AFFE-C995AC93912A)
+![حالت براساس آخرین اقدام و گزینه اولین کاربر از نقش](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=168414A2-0E56-424B-9B6B-B36AF62FC070)
 
 برای شرح ارجاع، دو نیاز را از هم جدا کنید: نمایش شرح دریافتی از گام قبل و دریافت شرح هنگام اقدام جاری. بخش «تنظیمات نمایش شرح ارجاع» نیاز اول و «تنظیمات اعلان شرح ارجاع» نیاز دوم را کنترل می‌کند. در نیاز دوم، نمایش شرح، نمایش نوع شرح و اجباری بودن شرح سه گزینه جدا هستند.
 
-![تنظیم نمایش، نوع و اجباری بودن شرح ارجاع همراه مجوزهای گام](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=24575901-727B-4E42-ADC5-233FCC708EC0)
+![تنظیم نمایش، نوع و اجباری بودن شرح ارجاع همراه مجوزهای گام](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BEAD3B98-AAC9-4E2F-BD83-8F130FE41840)
 
-![نمای اجرایی دریافت نوع شرح و متن توضیحات پیش از انتخاب Action](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=AF4E2FDD-F03C-4E8C-82EB-B08EA12E3A26)
+![نمای اجرایی دریافت نوع شرح و متن توضیحات پیش از انتخاب Action](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B0CCAB03-C872-400E-91C8-D5711232B2D4)
 
-![کلید نمایش شرح ارجاع دریافتی در User Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3756D706-79B7-4660-B0D0-67BC7EB704A2)
+![کلید نمایش شرح ارجاع دریافتی در User Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CAD7BD8E-963E-4743-A5BA-0CC37E8DD8D1)
 
-![نمایش شرح دریافتی به صورت اعلان بالای Form](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8BD2F760-5106-4A68-B675-EA2E9FEE04B5)
+![نمایش شرح دریافتی به صورت اعلان بالای Form](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D80FDACB-CA4A-4B84-B39D-10F46FA014CC)
 
 نمایش متن شرح با رنگ و نوع اعلان آن همراه است؛ متن در بالای فرم می‌تواند توضیح اقدام قبلی باشد. اجباری بودن شرح را به همه Actionها تعمیم ندهید؛ تنظیمات گام و مسیر تصمیم را با هم بخوانید.
 
@@ -640,7 +640,7 @@ _پنجره تعداد انتخابی و قابل ارجاع و راهنمای_ 
 
 در فرم اجرایی، «انتخاب نوع شرح ارجاع» و «توضیحات ارجاع» از اقدام نهایی جدا هستند. نمونهٔ حاضر نوع «اخطار» را نشان می‌دهد و سه دکمهٔ اقدام در بخش «ثبت نهایی» دارد. برای انتخاب مسیر، عنوان اقدام را با تنظیمات اتصال خروجی همان وظیفه تطبیق دهید.
 
-![شرح ارجاع در فرم اجرایی همراه با انتخاب نوع اخطار و سه اقدام تأیید، عدم تأیید و عدم تأیید کامل.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=94C031EE-AA4B-4F63-92F2-B42EEFB18CAD)
+![شرح ارجاع در فرم اجرایی همراه با انتخاب نوع اخطار و سه اقدام تأیید، عدم تأیید و عدم تأیید کامل.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=30B7D5DB-C45A-49B3-B03B-A3B98ADF9E03)
 
 ## هر اقدام یا آخرین اقدام: چه زمانی مسیر ادامه می‌یابد؟
 
@@ -658,7 +658,7 @@ _پنجره تعداد انتخابی و قابل ارجاع و راهنمای_ 
 
 در تنظیمات UserTask، پس از فعال‌کردن «تفکیک ارجاع براساس اقدام»، فهرست روش تفکیک ظاهر می‌شود. دو گزینهٔ قابل مشاهده «براساس هر اقدام» و «براساس آخرین اقدام» هستند. در حالت هر اقدام، ارزیابی ادامه پس از هر پاسخ انجام می‌شود؛ آخرین اقدام تا تکمیل پاسخ‌های لازم منتظر می‌ماند. اگر «اولین کاربر از نقش» فعال باشد، یک پاسخ برای هر نقش کافی است و سایر اعضای همان نقش دیگر سهم جداگانه‌ای ندارند. محاسبهٔ درصد رأی‌ها را با انتخاب آخرین Action یکی ندانید؛ [تنظیم Complex Gateway](PROCESS-03-03-GATEWAYS.html#complex-source-usertask-ui) را همراه [تنظیم ارجاع User Task](#user-reference-ui) بخوانید.
 
-![تفکیک ارجاع براساس اقدام با دو انتخاب «براساس هر اقدام» و «براساس آخرین اقدام».](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C9F9B141-25A4-4570-9457-3E2860826010)
+![تفکیک ارجاع براساس اقدام با دو انتخاب «براساس هر اقدام» و «براساس آخرین اقدام».](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=78EB6ADE-AE43-45BA-80B8-CDB61B9CCA13)
 
 ## User Task مستقیم بعد از Start و مالکیت شروع‌کننده
 
@@ -683,19 +683,19 @@ _پنجره تعداد انتخابی و قابل ارجاع و راهنمای_ 
 
 این جدول پیش‌فرض تنظیم گام را بیان می‌کند. برای استفادهٔ واقعی، کاربر باید مجوز عمومی همان قابلیت را نیز داشته باشد. فعال‌کردن گزینهٔ User Task به‌تنهایی مجوز عمومی سامانه را به کاربر نمی‌دهد.
 
-تاریخچه، رخدادهای مورد را در پنجرهٔ مربوط نشان می‌دهد. روند، همین عبور اجرایی را روی مدل BPMN نمایش می‌دهد تا مسیر طی‌شده مشخص باشد. مجوز این دو مستقل است؛ امکان دیدن تاریخچه را مجوز مشاهدهٔ مدل و روند ندانید.
+تاریخچه، رخدادهای مورد را در پنجرهٔ مربوط نشان می‌دهد. روند، همین عبور اجرایی را روی مدل BPMN نمایش می‌دهد تا مسیر طی‌شده مشخص باشد. ��جوز این دو مستقل است؛ امکان دیدن تاریخچه را مجوز مشاهدهٔ مدل و روند ندانید.
 
 ## ثبت موقت Form و ثبت موقت در Tabها
 
 با فعال بودن «امکان ثبت موقت فرم»، کاربر می‌تواند داده ناتمام را برای ادامه نگه دارد. ثبت موقت به معنی انتخاب Action نهایی و عبور از گام نیست. در نمای Form، «ثبت موقت» و «ذخیره» دو دکمه مجزا هستند و لینک راهنما کنار ثبت موقت دیده می‌شود.
 
-![دکمه ثبت موقت در کنار ذخیره نهایی Form](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A727C215-F340-4EA0-8C6B-A786400725F1)
+![دکمه ثبت موقت در کنار ذخیره نهایی Form](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2FA4C970-8A6E-422A-9EDA-494C36D1A6C9)
 
-![نماد وضعیت ثبت موقت در کارتابل ورودی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A67AF0BD-549C-48FE-AAAC-CEE5CAD01508)
+![نماد وضعیت ثبت موقت در کارتابل ورودی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AA2420FC-A9EA-4860-BA39-D6D2DF9E60CD)
 
 «تنظیم تب‌ها» برای تنظیم ثبت موقت در Tab Panel به کار می‌رود. Tab Panel موردنظر را انتخاب و با «افزودن» وارد تنظیم کنید. کارت آن، عنوان و نام فنی، Icon حذف، تعداد Tabهای فعال و فهرست Tabها را دارد. برای هر زبانه کلید فعال و حالت ثبت موقت تعیین می‌شود؛ در نمونه حالت «تب بعدی» و امکان انتخاب «دکمه» دیده می‌شود.
 
-![تنظیم ثبت موقت برای Tab Panel، فعال‌بودن زبانه‌ها و حالت تب بعدی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=AEC26004-85BC-4BA4-8B85-B2F9889EAF46)
+![تنظیم ثبت موقت برای Tab Panel، فعال‌بودن زبانه‌ها و حالت تب بعدی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6AC4F167-B2EB-4B6D-A313-CAD645A0DBA0)
 
 راهنمای بخش «تب پنل اقدامات» می‌گوید دکمه‌های عملیاتی به‌صورت پیش‌فرض در انتهای Form نمایش داده می‌شوند. پس از تنظیم Tab Panel، محل نمایش اقدامات را کنترل کنید؛ نمونه توضیح می‌دهد اقدامات روی آخرین زبانه فعال Tab Panel انتخاب‌شده نمایش داده می‌شوند. برای هر زبانه غیرفعال، نتیجه را با وضعیت Form اجرایی تطبیق دهید.
 
@@ -713,13 +713,13 @@ _پنجره تعداد انتخابی و قابل ارجاع و راهنمای_ 
 
 وقتی «امکان لغو فرآیند» برای گام فعال باشد، دکمه «لغو فرآیند» در صفحه Form قابل ارائه است. این دکمه با «بازگشت به کارتابل» فرق دارد: بازگشت صرفاً مسیر مشاهده را تغییر می‌دهد؛ لغو، عملیات مربوط به نمونه جاری Process است.
 
-![لغو فرآیند، بازگشت به کارتابل و مشاهده سوابق در بالای Form](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=128E1FF2-74BF-4786-B62F-26946611ED8F)
+![لغو فرآیند، بازگشت به کارتابل و مشاهده سوابق در بالای Form](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2E62DD36-22E8-4958-8ABD-AA01E2DE1374)
 
 پنجره هشدار از کاربر درباره حذف اطلاعات جاری مربوط به Process تأیید می‌گیرد و «بله/خیر» دارد. متن هشدار را پیش از انتخاب بخوانید. پنجره توضیحات لغو نیز برای ثبت دلیل وجود دارد و «ذخیره» و «بستن» دارد.
 
-![هشدار تأیید لغو نمونه جاری Process](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=57B117AF-7796-4736-8A66-D317DEA4F932)
+![هشدار تأیید لغو نمونه جاری Process](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=84445F02-0A94-4116-8E07-A2D8625F0A53)
 
-![توضیحات دلیل لغو Process](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C079D853-7AB8-4FA0-ACEF-A5F220E66172)
+![توضیحات دلیل لغو Process](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9ACA6EC8-8A6C-4378-B588-5C0C01645213)
 
 > [!TIP]
 > حذف یا لغو اطلاعات فرایندی را به حذف همه Recordهای Form یا اثرهای انجام‌شده در سیستم‌های بیرونی تعمیم ندهید؛ دامنه حذف داده‌های فرایندی و داده‌های کسب‌وکار جداست.
@@ -734,7 +734,7 @@ Timerهای میانی و Boundary و کارهای کارتابلی همان ن�
 
 ## ServiceTask؛ اجرای منبع داده
 
-![نماد Service Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=82981143-7634-4EEC-998C-E146AFFAC0A8)
+![نماد Service Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=07F5ED45-9CC4-4A10-AFEE-E8311FF6C9E4)
 
 *Service Task*
 
@@ -751,7 +751,7 @@ ServiceTask منبع داده را در مسیر فرآیند اجرا می‌ک
 7.  اگر نتیجه در ادامه لازم است، خروجی گام را روی متغیر مورد نظر قرار دهید.
 8.  تنظیمات پنجره منبع داده، پنل گام و کل فرآیند را ذخیره کنید.
 
-![منبع داده انتخاب‌شده در ServiceTask](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A6C67DD1-81C5-4640-B8A4-84F352FE5071)
+![منبع داده انتخاب‌شده در ServiceTask](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3244DFE7-2AEF-4BD7-A14A-CDA1416DB744)
 
 *شناسه، عنوان و نوع منبع داده انتخاب‌شده در پنل قابل بررسی است. این شناسه متعلق به منبع همان محیط است و باید از فهرست محیط خود انتخاب شود.*
 
@@ -825,17 +825,17 @@ ServiceTask منبع داده را در مسیر فرآیند اجرا می‌ک
 
 در عیب‌یابی ServiceTask، پنجرهٔ جزئیات خطا می‌تواند نام کلاس، متد یا تابع و شماره خط را نشان دهد. بخش «جزئیات خطای پروایدر» شناسه، نام و نوع Provider را جدا می‌کند؛ جدول پارامترهای ورودی نیز نام ورودی، نوع مقداردهی از فرآیند، مقدار ورودی و متغیر یا مقدار ثابت فرآیند را دارد. خالی‌بودن جدول در این مثال به‌تنهایی ثابت نمی‌کند که Provider در همهٔ اجراها بدون ورودی است.
 
-![جزئیات خطای ServiceTask با کلاس، متد، شماره خط، مشخصات Provider و جدول پارامترهای ورودی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=31EAA99E-B4A3-478A-8A3B-BE7733A26938)
+![جزئیات خطای ServiceTask با کلاس، متد، شماره خط، مشخصات Provider و جدول پارامترهای ورودی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BFA2D78D-DAFC-4D10-9972-CD2C7CF94051)
 
 ## Send Task: مفهوم BPMN و تنظیمات GraphBPMS
 
-![نماد Send Task با پاکت پُر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9536CA36-BC10-4DB3-9CC2-DE58E7950771)
+![نماد Send Task با پاکت پُر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=36BA7985-6AF3-4C52-8E50-0BCAF817C239)
 
 در BPMN 2.0، Send Task برای فرستادن Message به Participant بیرون از Process تعریف می‌شود و با ارسال پیام به پایان می‌رسد. نماد آن Task با گوشه‌های گرد و پاکت پُر است. این تعریف مفهومی استاندارد است؛ تنظیمات اجرایی GraphBPMS باید بر اساس قابلیت‌های خود محصول انجام شود. [مرجع رسمی OMG، BPMN 2.0.2، بخش Send Task](https://www.omg.org/spec/BPMN/2.0.2/PDF).
 
 در GraphBPMS پنل `SendTask` از «مدیریت منبع داده» و «مدیریت پارامترها» استفاده می‌کند. برای این Node، منبع داده مرتبط با عملیات ارسال را انتخاب و پارامترهای موردنیازش را مقداردهی کنید. وجود عنوان Send Task به معنی ارسال خودکار ایمیل، پیامک یا انتخاب خودکار کانال ارتباطی نیست؛ عملیات واقعی را منبع داده تنظیم‌شده تعیین می‌کند.
 
-![پنل اختصاصی SendTask در GraphBPMS با منبع داده، پارامترها و خروجی Variable](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=ADE0497A-331C-466A-801A-3E879C21B1FF)
+![پنل اختصاصی SendTask در GraphBPMS با منبع داده، پارامترها و خروجی Variable](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=44A8E7FE-DA64-4961-A605-F4B2B10DE803)
 
 | تنظیم | شرح |
 | --- | --- |
@@ -859,7 +859,7 @@ ServiceTask منبع داده را در مسیر فرآیند اجرا می‌ک
 
 ## ReceiveTask؛ انتظار برای ادامه از بیرون
 
-![نماد Receive Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=416EEDFE-4068-4A61-93CA-B2D18635EB52)
+![نماد Receive Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=495D4852-B0CF-4059-8D95-FFAEB39859FB)
 
 *Receive Task*
 
@@ -887,7 +887,7 @@ ReceiveTask زمانی مناسب است که کار در فرآیند به نق
 | `RequestDescription` | `@@Req:FormData['ReqDesc']` |
 | `Accepted` | ثابت `0` برای وضعیت اولیه قرارداد این فهرست |
 
-![ثبت شناسه نمونه و گام انتظار در ورودی ReceiveTask](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A74723D0-8B5A-4AAE-8D9E-0B5220DD9A25)
+![ثبت شناسه نمونه و گام انتظار در ورودی ReceiveTask](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9D7281B2-2C29-45D2-82DE-B7BD8CAF4D3E)
 
 *این جدول نمونه یک منبع ثبت درخواست است. Accepted فیلد قراردادی همان فهرست است و وضعیت عمومی همه ReceiveTaskها نیست.*
 
@@ -939,15 +939,15 @@ Receive Task ابتدا Provider را اجرا می‌کند و سپس منتظ�
 
 پنل ServiceTask، منبع داده انتخاب‌شده را با شناسه، عنوان و نوع نشان می‌دهد و بخش جدا برای مدیریت پارامترها دارد. تنظیمات خروجی، عنوان اختیاری، شرح ارجاع و خروجی Null نیز در همین پنل هستند. برای عملیات بدون خروجی، معنای نتیجه Null و گزینه پذیرش آن را با رفتار Provider هماهنگ کنید.
 
-![ServiceTask و تنظیم Provider، پارامترها، Variable خروجی و پذیرش خروجی Null](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=20EB2225-A48B-4937-9B70-61C62D8BE467)
+![ServiceTask و تنظیم Provider، پارامترها، Variable خروجی و پذیرش خروجی Null](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=048CAA7A-58D1-4C59-AF2F-D390398C0995)
 
 ReceiveTask نیز ابتدا Provider و ورودی‌های آن را تنظیم می‌کند و سپس انتظار ادامه بیرونی دارد. پنل آن فیلد «کاربر معتبر» را نشان می‌دهد؛ هویت فراخواننده ادامه باید با قانون انتظار سازگار باشد.
 
-![پنل ReceiveTask با Provider، متغیر خروجی و کاربر معتبر برای ادامه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F7F2315C-DF9F-4685-A01C-E86A863F9F17)
+![پنل ReceiveTask با Provider، متغیر خروجی و کاربر معتبر برای ادامه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A4752A31-52BB-454F-B388-E529F329D716)
 
 برای امکان شناسایی انتظار از بیرون، می‌توان شناسه نمونه و گام جاری را به Provider داد. نمونه جدول پارامترها، `first` را از `@@ProcessCreationID` و `second` را از `@@CurrentSteps` مقداردهی می‌کند. نام‌های first و second متعلق به Provider نمونه‌اند؛ قرارداد Provider واقعی را رعایت کنید.
 
-![ارسال ProcessCreationID و گام جاری به ورودی Provider انتظار](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5EB0863C-94ED-4B0E-9CA5-EAB24D33651A)
+![ارسال ProcessCreationID و گام جاری به ورودی Provider انتظار](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2B28C3BD-B984-40F7-A65A-20C60317A126)
 
 این شناسه‌ها برای ادامه همان انتظار به کار می‌روند. تغییر عنوان Node یا ارسال شناسه Process به جای ProcessCreationID انتظار را شناسایی نمی‌کند. شرح روش‌های ادامه Message در مرجع API آمده است.
 
@@ -961,11 +961,11 @@ Receive Task یک انتظار مستقل در مسیر فرآیند است. Mes
 
 نمونه با رسیدن به Receive Task، Provider آن را اجرا می‌کند و سپس در همان گام می‌ماند تا ادامهٔ بیرونی مجاز دریافت شود. نتیجهٔ Provider می‌تواند در Variable خروجی ذخیره شود، اما موفقیت آن اجرا به‌تنهایی مسیر را جلو نمی‌برد. عنوان اختیاری و شرح ارجاع نیز طبق تنظیمات مشترک قابل تعریف‌اند.
 
-![Provider، پارامترها، Variable خروجی و کاربر معتبر در Receive Task.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F92C8EA8-4EA0-4DA5-8314-5FDD403C86FB)
+![Provider، پارامترها، Variable خروجی و کاربر معتبر در Receive Task.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D7A82FE5-FE5D-4A7D-873E-32B9C92F92F7)
 
 ## ScriptTask؛ محاسبه و تبدیل داده با اسکریپت
 
-![نماد Script Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=71C78E45-67DF-4013-9EE8-A342E6B40CA4)
+![نماد Script Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=242D2468-EFFB-43DF-BF7A-CBA198E829EA)
 
 *Script Task*
 
@@ -981,7 +981,7 @@ ScriptTask امکان نوشتن منطق با JavaScript یا `C#` را فرا�
 6.  متغیر خروجی و زمان مجاز اجرا را تنظیم کنید.
 7.  کد، تنظیمات گام و کل فرآیند را ذخیره کنید.
 
-![تنظیم زبان، زمان اجرا و خروجی ScriptTask](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=50FC80EF-BCDD-4676-B267-F4835A4E5192)
+![تنظیم زبان، زمان اجرا و خروجی ScriptTask](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2F38C360-2EFC-4253-A631-629A3479CD3D)
 
 *زبان، کد، ورودی و خروجی هرکدام باید با کار گام سازگار باشند. عدد زمان در تصویر، تنظیم همان نمونه است.*
 
@@ -1027,7 +1027,7 @@ result = new Date(new Date().getTime() + 60 * 1000);
 
 برای مثال، اگر کد از `args["Amir"]` می‌خواند، همین کلید را با مقدار `1234` در اجرای آزمایشی وارد کنید. نتیجه این اجرا باید همان مقدار آزمایشی باشد، نه لزوماً مقدار `123` که در تنظیم ورودی Task گذاشته‌اید. وجود پارامتر اضافی بدون استفاده، خودبه‌خود به معنای خطا نیست؛ نبودن پارامتری که کد می‌خواند مسئله متفاوتی است.
 
-![پنجره اجرای آزمایشی اسکریپت و مشاهده نتیجه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8F06E288-A7E6-4C98-AE47-C00A02D5431F)
+![پنجره اجرای آزمایشی اسکریپت و مشاهده نتیجه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BAA25A1D-8C43-4909-976B-B3E4EB3B61D4)
 
 *نوع نتیجه و مقدار آن را با کاربرد بعدی مقایسه کنید؛ رشته، عدد، تاریخ و شیء کاربرد یکسانی ندارند.*
 
@@ -1129,7 +1129,7 @@ Script Task کد C# یا JavaScript را در مسیر Process اجرا می‌�
 
 Script Task برای اجرای منطق کدنویسی‌شده در مسیر Process است. ابتدا زبان اجرای اسکریپت را انتخاب کنید، مقادیر ورودی را تعریف کنید، کد را در IDE تنظیم و قرارداد خروجی را مشخص کنید. مقادیر نمونه و داده فرآیند از طریق ورودی‌های صریح به اسکریپت داده می‌شوند.
 
-![جایگاه Script Task در مدل و پنل زبان، Timeout، ورودی‌ها و IDE](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0EA97A64-F657-4779-83F6-657F00DDD6B8)
+![جایگاه Script Task در مدل و پنل زبان، Timeout، ورودی‌ها و IDE](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C4FBB801-98F1-4F98-B7C6-852A07DC9C87)
 
 | کنترل | کاربرد |
 | --- | --- |
@@ -1142,17 +1142,17 @@ Script Task برای اجرای منطق کدنویسی‌شده در مسیر P
 | تنظیمات null بودن خروجی | اجازه یا عدم اجازه ادامه در نتیجه تهی طبق قرارداد Node. |
 | ذخیره تغییرات | ثبت تنظیمات Node پس از تنظیم زبان، کد، ورودی و خروجی. |
 
-![تمام بخش‌های پایین پنل ScriptTask، از خروجی تا پذیرش null](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=91FD9EDD-5ACD-4919-80EB-78F2C59FD0BB)
+![تمام بخش‌های پایین پنل ScriptTask، از خروجی تا پذیرش null](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D47DC607-3B70-48C8-AD26-3B6B2294A467)
 
 ### تعریف پارامتر ورودی
 
 «افزودن/ویرایش پارامتر» عنوان ورودی و روش تولید مقدار را باز می‌کند. مقدار می‌تواند خالی، Variable، ثابت یا حاصل تابع باشد. در روش Variable، ساده یا پیشرفته بودن روش خواندن داده را مشخص کنید. عنوان ورودی مانند MyVariable با نام Variable مبدأ مانند perm یکی نیست؛ عنوان ورودی نامی است که کد مصرف می‌کند.
 
-![ایجاد MyVariable و مقداردهی آن از Variable فرآیندی perm](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C487FCED-B7AF-439C-A7A2-339AED2B30AA)
+![ایجاد MyVariable و مقداردهی آن از Variable فرآیندی perm](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=EDAAFAA8-6FF2-49F2-A4D1-B69EB1CF7115)
 
 پس از ذخیره ردیف، جدول عنوان پارامتر، نوع ورودی و مقدار ورودی را نشان می‌دهد. در نمونه MyVariable از `@@perm` و MyVariable2 از مقدار ثابت `xyx` مقدار می‌گیرند. ذخیره ردیف با «ذخیره و بستن» کل پنجره تفاوت دارد؛ تغییرات نهایی Node را نیز ثبت کنید.
 
-![جدول نهایی پارامترهای Script Task با ورودی Variable و ثابت](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0FD99AC7-D8BB-47A1-87AE-624D022F17B8)
+![جدول نهایی پارامترهای Script Task با ورودی Variable و ثابت](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=487F85DA-B8B9-4D50-9B40-E762AA39ACCE)
 
 نمونه کد، ابزارهای Runtime و تفاوت خروجی در زبان‌های مختلف در [مرجع API و Custom JS](PROCESS-10-API-CUSTOMJS.html) آمده است. شکل خروجی را از نتیجه واقعی کد تعیین کنید؛ یک نمونه Object یا Array را قرارداد همگانی همه اسکریپت‌ها فرض نکنید.
 
@@ -1186,11 +1186,11 @@ CopyVariable برای کپی مقدار از Variable مبدأ به مقصد ب�
 
 ## Business Rule Task و اجرای تصمیم DMN
 
-![نماد Business Rule Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A62BB81C-2010-438B-800F-F701AF11639A)
+![نماد Business Rule Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DB3B15A1-A1D4-48B9-8A76-C98F936FB3C0)
 
 Business Rule Task تصمیم تعریف‌شده در DMN را در مسیر Process اجرا می‌کند. ابتدا DMN را انتخاب یا ایجاد کنید، Decision مقصد را مشخص کنید، ورودی‌های تصمیم را مقداردهی و خروجی را برای استفاده در ادامه مسیر به Variable متصل کنید.
 
-![پنل BusinessRuleTask؛ مدل DMN، Decision، پارامترهای ورودی و Variable خروجی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4758CD29-093E-494A-A24F-7AD987DE5EC0)
+![پنل BusinessRuleTask؛ مدل DMN، Decision، پارامترهای ورودی و Variable خروجی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F13CE163-8D67-45AF-A813-999F8772EFE3)
 
 | کنترل | کاربرد |
 | --- | --- |
@@ -1207,13 +1207,13 @@ Business Rule Task تصمیم تعریف‌شده در DMN را در مسیر Pr
 
 نمای نیازمندی‌های تصمیم، سه ورودی `birthDay`، `birthDayMod` و `gender` را به `ClassifyStudents` متصل می‌کند. پنجره انتخاب تصمیم، شناسه، عنوان، نام خروجی و نوع خروجی را نشان می‌دهد؛ در نمونه نوع `DecisionTable` و خروجی «کلاس» است.
 
-![ورودی‌های DMN و ارتباط آنها با Decision انتخاب‌شده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=89A930F3-3FE3-4911-9F44-B74F63A8EEA0)
+![ورودی‌های DMN و ارتباط آنها با Decision انتخاب‌شده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=544E5C73-AEC8-4DB4-BB17-3B237CF787E8)
 
-![کارت انتخاب Decision با شناسه، عنوان، خروجی و نوع DecisionTable](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9301340C-054D-4014-B09B-24F20C5E9F81)
+![کارت انتخاب Decision با شناسه، عنوان، خروجی و نوع DecisionTable](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=252A9536-1415-4B77-A2F2-5FCEDD8C25BD)
 
 برای بررسی منطق، جدول تصمیم را باز کنید. در نمونه، نوع ورودی‌های روز تولد و زوج/فرد عددی، نوع جنسیت رشته‌ای و خروجی کلاس رشته‌ای است. سیاست اجرا `Collect` انتخاب شده است. Checkbox فعال بودن جدول و فعال بودن هر Rule جدا وجود دارد.
 
-![جدول تصمیم ClassifyStudents با شروط روز، زوج/فرد و جنسیت و خروجی کلاس](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6FBA0A46-61D0-491A-AA03-DA8BC357981E)
+![جدول تصمیم ClassifyStudents با شروط روز، زوج/فرد و جنسیت و خروجی کلاس](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7A962B6E-B6C3-4D33-8F0F-95EC2586AD96)
 
 نوار DMN، بارگذاری فایل DMN، ذخیره فایل DMN، ذخیره و بازگشت را از هم جدا می‌کند. افزودن ردیف و افزودن ستون در خود جدول نیز دیده می‌شود. تغییر این مدل بر نتیجه مصرف‌کننده Process اثر دارد؛ پس از اصلاح، ورودی‌ها و ساختار خروجی را دوباره کنترل کنید.
 
@@ -1221,7 +1221,7 @@ Business Rule Task تصمیم تعریف‌شده در DMN را در مسیر Pr
 
 جدول «پارامترهای ورودی DMN» عنوان پارامتر، نوع ورودی، اجباری و مقدار ورودی دارد. انتخاب ردیف‌ها و «مقداردهی به پارامترها» برای تنظیم یک یا چند ورودی است. جستجو و فیلتر، وضعیت انتخاب‌شده/نشده و گزینه «تنظیم مقدار خالی برای تمامی پارامترها» نیز وجود دارد.
 
-![پارامترهای ورودی DMN با مقدار ثابت و مقدار حاصل از تابع](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=63274AE9-C3C8-40D7-A350-CB93C5ECF80C)
+![پارامترهای ورودی DMN با مقدار ثابت و مقدار حاصل از تابع](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AC150672-63FB-46FF-BBE8-E33377AA72A3)
 
 در نمونه، `birthDay` مقدار ثابت ۱ دارد، `birthDayMod` از تابع با خواندن `@@perm:ServiceData[0]['Mode']` مقدار می‌گیرد و `gender` مقدار ثابت `male` دارد. جدول تصمیم تصویر قبل مقادیر فارسی جنسیت را نشان می‌دهد؛ این دو نمونه را بدون یکسان‌سازی قرارداد ورودی، سناریوی آماده اجرا در نظر نگیرید. مقدار واقعی ورودی باید با نوع و شرط Decision هماهنگ باشد.
 
@@ -1229,7 +1229,7 @@ Business Rule Task تصمیم تعریف‌شده در DMN را در مسیر Pr
 
 راهنمای خروجی، شکل نتیجه تکی و چندتایی را با سیاست تطابق مرتبط می‌کند. نتیجه در ساختار `ServiceData` و Property نمونه `ResultOf` نشان داده شده است.
 
-![راهنمای خروجی Business Rule Task و تفاوت سیاست‌های تطابق Ruleها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E9F44F9D-2159-4C2B-9B36-EE7285E98EF3)
+![راهنمای خروجی Business Rule Task و تفاوت سیاست‌های تطابق Ruleها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1D0E619B-AFE2-44C0-ABDF-BDE0B36F820F)
 
 | سیاست | منطق و نکته نتیجه |
 | --- | --- |
@@ -1284,7 +1284,7 @@ Business Rule Task رابط فرآیند با موتور قواعد GraphBPMS ا
 
 ## Call Activity: اجرای Process فرزند و بازگشت خروجی
 
-![نماد Call Activity](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=12B246D5-31AE-4420-928E-2774BF5F526D)
+![نماد Call Activity](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1986A66E-F508-4D1A-B84E-65E3C6766E75)
 
 Call Activity یک Process فرزند را از داخل Process پدر اجرا می‌کند. Process پدر تا کامل شدن Process فرزند از Call Activity عبور نمی‌کند. بعد از پایان فرزند، خروجی‌های تعریف‌شده دریافت می‌شوند و اجرای پدر ادامه پیدا می‌کند.
 
@@ -1292,7 +1292,7 @@ Call Activity یک Process فرزند را از داخل Process پدر اجرا
 
 در پنل Call Activity، «فرآیند مقصد» و سپس «نقطه شروع» را انتخاب کنید. Process مقصد ممکن است چند Start Node داشته باشد؛ بنابراین انتخاب نام Process برای تعیین نقطه ورود کافی نیست. نقطه شروع انتخاب‌شده، Lane مقصد و در نتیجه محدودیت دسترسی را نیز تعیین می‌کند.
 
-![انتخاب فرآیند مقصد و نقطه شروع، تنظیم ورودی‌ها و خروجی‌ها و عنوان اختیاری Call Activity](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D57C1928-43F8-44B6-BDB6-2778584913A8)
+![انتخاب فرآیند مقصد و نقطه شروع، تنظیم ورودی‌ها و خروجی‌ها و عنوان اختیاری Call Activity](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A41EF14D-6517-45E9-8C29-0E5363C0EBE6)
 
 > [!TIP]
 > Accessهای Lane مربوط به Start Node مقصد باید زیرمجموعه Accessهای Lane جاری Call Activity یا برابر با آن باشند. این محدودیت باید هنگام انتخاب Start Node رعایت شود؛ صرف مجاز بودن یک کاربر برای اجرای Process مقصد جای این قاعده را نمی‌گیرد.
@@ -1308,7 +1308,7 @@ Call Activity یک Process فرزند را از داخل Process پدر اجرا
 
 پنجره ورودی دو ستون «متغیر مقصد» و «مقدار» دارد. دکمه «افزودن/ویرایش متغیر» برای مدیریت نگاشت است. جستجوی کل جدول، فیلتر ستون‌ها، تعداد رکوردهای هر صفحه، «ذخیره» و «بستن» نیز در دسترس‌اند.
 
-![نگاشت متغیرهای پدر به ورودی‌های Process فرزند](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1A095A18-18E3-4BA4-AFC8-A1EE4D71A9B2)
+![نگاشت متغیرهای پدر به ورودی‌های Process فرزند](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4D070677-8A8D-4E09-BFD7-5B0EA889F32B)
 
 در این مثال، `@@CurrentRoleID` به `@@TargetRoleID`، `@@CurrentUserID` به `@@TargetUserID` و `@@FormData:ServiceData[0]['IdOfFormRecord']` به `@@FormResult` داده می‌شود. این نام‌ها نمونه‌اند؛ نام Variable واقعی مقصد و مسیر داده مبدأ باید با مدل شما تطابق داشته باشد.
 
@@ -1316,7 +1316,7 @@ Call Activity یک Process فرزند را از داخل Process پدر اجرا
 
 Variable خروجی در End Event فرزند تعریف می‌شود و در پنجره خروجی Call Activity به Variable پدر نگاشت می‌گردد. جدول خروجی دارای ستون متغیر، متغیر خروجی فرآیند و Iconهای ویرایش و حذف است. دکمه «جدید» یک نگاشت اضافه می‌کند.
 
-![نگاشت خروجی LastNameInChildProcess از فرزند به متغیر FormData در پدر](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2A41A525-1A27-493F-8DB3-5793923FDB29)
+![نگاشت خروجی LastNameInChildProcess از فرزند به متغیر FormData در پدر](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=1FA4A55C-4A97-4712-90B9-02E8B6BD98BE)
 
 در نگاشت نمونه، `LastNameInChildProcess` خروجی Process فرزند و `FormData` Variable پدر است. دریافت خروجی را با انتخاب ورودی فرزند اشتباه نگیرید: ورودی قبل از شروع فرزند و خروجی پس از پایان آن کاربرد دارد.
 
@@ -1324,7 +1324,7 @@ Variable خروجی در End Event فرزند تعریف می‌شود و در �
 
 فرزند Call Activity می‌تواند فرم انسانی، سرویس، اسکریپت، Gateway یا گام انتظار داشته باشد. وجود کار فعال یا انتظار در فرزند به معنی آماده‌شدن گام بعد پدر نیست؛ ادامهٔ پدر به پایان فرزند وابسته است. مراحل انتخاب مقصد، قاعدهٔ دسترسی و نگاشت ورودی/خروجی در بخش تنظیم کامل Call Activity همین مقاله آمده است.
 
-![جایگاه CallActivity میان گام‌های فرآیند والد](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BEFD98B7-5C95-4ED0-BB37-59E14936342E)
+![جایگاه CallActivity میان گام‌های فرآیند والد](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5820F3B6-98C9-4E06-AEEE-752A0CEBCDC1)
 
 *نماد CallActivity نقطه فراخوانی فرآیند دیگر است. گام پس از آن پس از پایان اجرای فرزند در دسترس قرار می‌گیرد.*
 
@@ -1346,7 +1346,7 @@ Variable خروجی در End Event فرزند تعریف می‌شود و در �
 6.  در صورت نیاز، عنوان اختیاری فرآیند مقصد و نگاشت خروجی‌ها را تنظیم کنید.
 7.  تنظیمات گام و فرآیند والد را ذخیره کنید.
 
-![تنظیم مقصد، نقطه شروع و ورودی و خروجی CallActivity](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=0D7C9F00-0A99-46F9-9428-FAB12CD76B82)
+![تنظیم مقصد، نقطه شروع و ورودی و خروجی CallActivity](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0D144420-5DE0-42A6-ACA9-58EE8A448460)
 
 *فرآیند مقصد، Start مقصد، ورودی‌ها، خروجی‌ها و عنوان اجرای فرزند تنظیمات جداگانه دارند.*
 
@@ -1376,7 +1376,7 @@ Variable خروجی در End Event فرزند تعریف می‌شود و در �
 | `IsOk` | ثابت | `1` |
 | `CreatedCustomTitle` | متغیر | `@@CustomTitle` |
 
-![تعریف کلیدهای خروجی در End فرآیند فرزند](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EBD40267-BAED-4393-A76E-2CFD35BA0BB8)
+![تعریف کلیدهای خروجی در End فرآیند فرزند](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E272E177-C15E-40F9-8291-436DF81CC8AF)
 
 *کلید خروجی End با متغیر مقصد در والد یکی نیست؛ والد در مرحله بعد تعیین می‌کند این کلید در کدام متغیر نگه‌داری شود.*
 
@@ -1409,11 +1409,11 @@ CallActivity می‌تواند برای نمونه فرزند عنوان اخت�
 
 در «تنظیمات مقادیر ورودی»، ستون «متغیر مقصد» از ستون «مقدار» جداست. نمونهٔ حاضر `@@CurrentRoleID` را به `@@TargetRoleID` و `@@CurrentUserID` را به `@@TargetUserID` نگاشت می‌کند. فهرست مقدار ورودی، شماره فرآیند، شماره ارجاع، شماره ایجاد فرآیند، سمت و کاربر فعلی، شماره رکورد فعلی فرم، اطلاعات آغاز از سرویس، شماره گام جاری و داده‌های شروع موبایلی را در اختیار می‌گذارد. این نام‌ها باید با قرارداد مقصد تطبیق داده شوند.
 
-![تنظیمات مقادیر ورودی با نگاشت CurrentRoleID و CurrentUserID به متغیرهای مقصد و فهرست متغیرهای سیستمی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=163F92AF-24F9-48AD-BC37-2E0DE3DE37BA)
+![تنظیمات مقادیر ورودی با نگاشت CurrentRoleID و CurrentUserID به متغیرهای مقصد و فهرست متغیرهای سیستمی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0FB74EC7-3314-4137-AF0A-6AC494F466E5)
 
 ## Graph Mobile Task؛ انجام کار محدود همراه در میانه فرآیند
 
-![نماد Graph Mobile Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A9E51CEE-74D1-4CF2-BFFD-00422CFE4CF6)
+![نماد Graph Mobile Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C9BF250F-4ECB-49FA-A93C-F254FCFFD6BE)
 
 *Graph Mobile Task*
 
@@ -1468,7 +1468,7 @@ TaskExplain = @@TaskDetails:FormData['TaskDesc']
 5.  متغیر خروجی داده‌های برگشتی همراه را تعیین کنید.
 6.  گام بعد از اتمام کار همراه را متصل و تنظیمات را ذخیره کنید.
 
-![متغیر حاوی شناسه وظایف همراه در Graph Mobile Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8D3366C3-90B8-4CE6-A1AE-BB680F7D5B60)
+![متغیر حاوی شناسه وظایف همراه در Graph Mobile Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AF272EAF-1F85-4250-A227-A57BB003A9A1)
 
 *متغیر ورودی این گام حامل شناسه وظیفه ساخته‌شده است؛ ساخت وظیفه در مرحله قبل انجام می‌شود.*
 
@@ -1540,19 +1540,19 @@ Graph Mobile Task با شناسه وظایف موبایلی از نوع محدو
 
 یک الگوی عملی، اجرای Provider روال `dbo.TaskCreate` در Service Task است. «مدیریت منبع داده» دو انتخاب دارد: استفاده از منبع داده موجود یا ایجاد منبع جدید. پس از اتصال، کارت منبع شناسه، عنوان و نوع StoredProcedure را نمایش می‌دهد.
 
-![انتخاب منبع داده موجود یا ایجاد Provider برای Service Task سازنده وظیفه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6562E7F8-C889-49D0-A429-EC21D9FF02E4)
+![انتخاب منبع داده موجود یا ایجاد Provider برای Service Task سازنده وظیفه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=78B65168-3DA1-428D-9772-88867EEA2E9C)
 
 صفحه جزئیات Provider، ورودی‌ها و خروجی `TaskID` از نوع `Int32 (Null)` را نشان می‌دهد. نام روال، نام بانک، ورودی‌های دقیق و ستون خروجی را قبل از نگاشت کنترل کنید. مقدار Null در قرارداد خروجی یعنی باید نتیجه واقعی فراخوانی را نیز بررسی کرد؛ وجود ستون به‌تنهایی ایجاد موفق Task را اثبات نمی‌کند.
 
-![جزئیات Provider TaskCreate، روال و ورودی‌ها و خروجی TaskID](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8D713FC2-22AF-4246-920F-86C88318D87C)
+![جزئیات Provider TaskCreate، روال و ورودی‌ها و خروجی TaskID](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FB81BA31-63C0-429D-827B-EB8AA8B23E86)
 
-![نمای نزدیک قرارداد TaskCreate و نوع خروجی TaskID](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DD9095D1-7464-45A7-BF23-5C722621535A)
+![نمای نزدیک قرارداد TaskCreate و نوع خروجی TaskID](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=459C2064-FE64-4BD1-BB33-2B87C0A1B6DE)
 
 ### مقداردهی ورودی‌های TaskCreate
 
 پارامترها در جدول نام، نوع و مقدار نمایش داده می‌شوند. یک یا چند ردیف را انتخاب و «مقداردهی به پارامتر/پارامترها» را بزنید. Search، فیلتر ستون‌ها و صفحه‌بندی برای رسیدن به تمام پارامترها مهم‌اند؛ فقط صفحه اول را بررسی نکنید.
 
-![پنجره مقداردهی ورودی‌های TaskCreate در Service Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=357DBBF4-2489-4F69-852B-90440BA4FCC5)
+![پنجره مقداردهی ورودی‌های TaskCreate در Service Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6A907EC3-BBDE-48B9-9D07-F54EAF6BD06E)
 
 | پارامترها | کاربرد قابل تشخیص و نکته تنظیم |
 | --- | --- |
@@ -1567,25 +1567,25 @@ Graph Mobile Task با شناسه وظایف موبایلی از نوع محدو
 | ModuleId، PageId | شناسه ماژول و صفحه مرتبط. |
 | SeqReg، OrganizationId | پارامترهای تکمیلی صفحه دوم؛ نوع و مقدار را از قرارداد Provider استقرار مقصد تعیین کنید. |
 
-![صفحه اول ورودی‌های TaskCreate با مقادیر ثابت و مقدار Variable برای Regions](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=46EC76FB-B9C0-4583-A007-AC748B13014F)
+![صفحه اول ورودی‌های TaskCreate با مقادیر ثابت و مقدار Variable برای Regions](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=05AF70BC-D8C4-4CDE-86D3-6A10A630514C)
 
-![صفحه دوم ورودی‌ها: SeqReg و OrganizationId](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B5B7641E-A433-41E9-9DBD-525E0484F9A2)
+![صفحه دوم ورودی‌ها: SeqReg و OrganizationId](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0FE76123-905C-4421-97BA-DEAF5F085C06)
 
 ویرایش DefaultData با روش مقدار ثابت، امکان ارسال ساختار JSON فیلدها را می‌دهد. در نمونه، کلیدهای `Name`، `Value`، `ValueType`، `IsVisible`، `IsRequired`، `IsEnabled`، `IsReadOnly`، `IsKey`، `LaneID` و `Label` دیده می‌شوند. نوع مقدارها را مطابق قرارداد کامل موبایل رعایت کنید؛ مقدار رشته‌ای `"true"` را بدون بررسی با Boolean واقعی جایگزین نکنید.
 
-![انتخاب پارامتر DefaultData و مقداردهی JSON ثابت](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C832170C-9A91-4673-8A66-6A0622AC6E90)
+![انتخاب پارامتر DefaultData و مقداردهی JSON ثابت](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=60CE623E-9303-416F-8011-B39B063A2CDE)
 
 ## پارامترهای ساخت وظیفه موبایلی
 
 جدول ایجاد تسک موبایل نام پارامتر، نوع ورودی و مقدار ورودی را جدا می‌کند. نمونهٔ حاضر `Title` و `TaskExplain` را از `@@TaskDetails:FormData` می‌گیرد. پارامترهای دیگرِ قابل مشاهده شامل `FK_FormId`، `DefaultData`، `FromDateTime`، `ToDateTime`، `FromTime`، `ToTime`، `IsActive`، `MandatoryRange`، `IsTemp`، `IsOffline`، `IsLimited`، `MinCountRecord`، `MaxCountRecord`، `Regions`، `UsersList` و `RolesList` است. اعداد و تاریخ‌های مثال، مقدار توصیه‌شده برای محیط عملیاتی نیستند. `IsLimited` برای Task میانی محدود است؛ `MinCountRecord` و `MaxCountRecord` حداقل و سقف رکورد را تعیین می‌کنند. تنظیم محدودهٔ اجباری به `Regions` معتبر نیاز دارد. شناسه‌های گیرنده با کاما جدا می‌شوند و `DefaultData` مطابق قرارداد جاری JSON مقادیر/تنظیمات اولیه است. جدول کامل و صفحه‌های بعدی ورودی‌ها در [ساخت وظیفه محدود](#mobile-task-create-provider) آمده است.
 
-![مدیریت پارامترهای ایجاد تسک موبایل؛ ترکیب مقدار ثابت و مقدار متغیر در یک جدول.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3523B88A-914E-4AB7-B54F-953E21BA790C)
+![مدیریت پارامترهای ایجاد تسک موبایل؛ ترکیب مقدار ثابت و مقدار متغیر در یک جدول.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E3424615-2EBF-471C-93FE-F669EE8D39A8)
 
 ## اتصال TaskID به Graph Mobile Task
 
 در «متغیر حاوی شناسه وظایف کار همراه»، Variable تولیدشده در مرحله قبل را انتخاب کنید. سپس «نوع دسترسی داده» را ساده یا پیشرفته بگذارید و در صورت نیاز Variable خروجی را تعیین کنید. در نمونه ورودی و خروجی هر دو perm هستند؛ برای جلوگیری از ابهام در داده‌های چندمرحله‌ای می‌توان متغیرهای مجزا را مطابق طراحی Process به کار برد.
 
-![انتخاب Variable حاوی TaskID، روش خواندن داده و تنظیم خروجی GraphMobileTask](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=09853973-0B0D-4C28-BB37-9311FC2B52CC)
+![انتخاب Variable حاوی TaskID، روش خواندن داده و تنظیم خروجی GraphMobileTask](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FC86F0B9-82C0-4A20-80CB-430723A5DCAA)
 
 TaskID می‌تواند یکی یا بیشتر باشد. چند شناسه باید در مقدار انتخاب‌شده با کاما مانند `1,2,3,4` جدا شوند. حالت ساده اولین ستون اولین ردیف داده را می‌خواند. در حالت پیشرفته، مسیر دقیق Property حاوی شناسه یا رشته شناسه‌ها را بدهید.
 
@@ -1602,7 +1602,7 @@ TaskID می‌تواند یکی یا بیشتر باشد. چند شناسه با
 
 در سناریوی آغاز از موبایل، «داده‌های ارسالی از طریق شروع موبایلی» در فهرست متغیرهای مقدار اولیه قرار دارد. در این مثال فیلد «شناسه»، روش مقداردهی از متغیر و حالت «ساده» انتخاب شده و فقط‌خواندنی است. دادهٔ شروع موبایلی در `@@MobileRecordData` از نوع `ServiceData` و شامل یک یا چند رکوردِ همان ارسال است. حالت ساده فقط نخستین مقدار را می‌خواند؛ برای فیلد یا ردیف مشخص، مسیر پیشرفته و برای کل مجموعه، «همه داده‌ها» را انتخاب کنید. در قرارداد جاری، برای هر Process متصل، یک ارسال به سرور یک نمونه ایجاد می‌کند. [ساختار داده و شروع موبایلی](PROCESS-03-04-EVENTS.html#mobile-start-data-v02) را ببینید.
 
-![انتخاب داده‌های ارسالی از طریق شروع موبایلی برای مقدار اولیهٔ شناسه در تنظیمات فیلد UserTask.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CB1BFB7C-BBC0-4306-95D1-6330D710998D)
+![انتخاب داده‌های ارسالی از طریق شروع موبایلی برای مقدار اولیهٔ شناسه در تنظیمات فیلد UserTask.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7BE8FD0C-0250-4F59-A00A-6C69010BE1CD)
 
 ## رفع اشکال تنظیمات گام
 

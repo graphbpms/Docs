@@ -3,19 +3,19 @@ id: 208
 title: "آموزش ماژول مکان‌محور (GIS) GraphBPMS"
 englishTitle: "Spatial Analytics & GIS Map Integration"
 category: "08-video-tutorials"
-wikiPath: "208"
-wikiUrl: "https://wiki.graphbpms.ir/208"
+wikiPath: "VideoTraining/GISMap"
+wikiUrl: "https://wiki.graphbpms.ir/VideoTraining/GISMap"
 breadcrumbs: ["فیلم های آموزشی","آموزش ماژول مکان‌محور (GIS) GraphBPMS","آموزش ماژول مکان‌محور (GIS) GraphBPMS"]
 priority: 0
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.467Z"
 ---
 
 # آموزش ماژول مکان‌محور (GIS) GraphBPMS
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فیلم های آموزشی` ❯ `آموزش ماژول مکان‌محور (GIS) GraphBPMS` ❯ `آموزش ماژول مکان‌محور (GIS) GraphBPMS`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/208](https://wiki.graphbpms.ir/208)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/VideoTraining/GISMap](https://wiki.graphbpms.ir/VideoTraining/GISMap)
 
 # آموزش ماژول مکان‌محور (GIS) GraphBPMS
 
@@ -53,7 +53,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   لایه‌های پایه و پوششی را در فرم‌ها و گزارش‌ها مشاهده و مدیریت کنید.
 -   لایه‌های مکانی را از منابع و فرمت‌های مختلف ایجاد کرده و دسترسی و رونوشت آن‌ها را مدیریت کنید.
 -   فیلدهای نقشه را متناسب با نیاز فرم، از جمله لایه‌های قابل انتخاب، نحوه برداشت، محدودیت برداشت و استایل نمایش، پیکربندی کنید.
--   تحلیل‌های مکانی ساده و پیشرفته مانند فاصله، نزدیک‌ترین، مساحت، محیط و مختصات مرکز را انجام دهید.
+-   تحلیل‌های مکانی ساده و پیش��فته مانند فاصله، نزدیک‌ترین، مساحت، محیط و مختصات مرکز را انجام دهید.
 -   قابلیت Tracking را فعال کرده و مسیر حرکت کاربران را ثبت و در گزارش‌های مکانی مشاهده کنید.
 -   گزارش‌های نقشه ایجاد کرده، داده‌های مکانی را روی نقشه نمایش داده و آن‌ها را با فیلترهای مختلف بررسی کنید.
 -   داده‌های مکانی را در فرمت‌های مختلف مانند GeoJSON، KML، KMZ، ShapeFile، WKT، GPX، CSV و DXF خروجی بگیرید.

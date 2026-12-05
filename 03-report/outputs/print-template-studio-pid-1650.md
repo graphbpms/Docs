@@ -3,19 +3,19 @@ id: 1650
 title: "استودیوی خروجی قالب چاپ"
 englishTitle: "Print Template Studio (Stimulsoft)"
 category: "03-report/outputs"
-wikiPath: "1650"
-wikiUrl: "https://wiki.graphbpms.ir/1650"
+wikiPath: "Report/1649/1650"
+wikiUrl: "https://wiki.graphbpms.ir/Report/1649/1650"
 breadcrumbs: ["گزارش ساز پیشرفته","خروجی‌های گزارش","استودیوی خروجی قالب چاپ"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:43.831Z"
 ---
 
 # استودیوی خروجی قالب چاپ
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `گزارش ساز پیشرفته` ❯ `خروجی‌های گزارش` ❯ `استودیوی خروجی قالب چاپ`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1650](https://wiki.graphbpms.ir/1650)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Report/1649/1650](https://wiki.graphbpms.ir/Report/1649/1650)
 
 REPORT-03 REPORT استودیوی خروجی قالب چاپ (Stimulsoft)
 
@@ -31,7 +31,7 @@ REPORT-03 REPORT استودیوی خروجی قالب چاپ (Stimulsoft)
 
 در سامانه‌های مدیریت فرآیندهای کسب‌وکار (BPMS)، داده‌ها از طریق فرم‌های الکترونیک گردآوری و در پایگاه‌داده رابطه‌ای ذخیره می‌شوند. مدیران سازمان علاوه بر مشاهده داده‌ها در قالب جداول پویا، نیازمند صدور **اسناد چاپی رسمی، احکام پرسنلی، قراردادها و مدارک هویتی** هستند که قابلیت امضا، بایگانی فیزیکی یا ارسال رسمی به مراجع ذی‌صلاح را داشته باشند.
 
-![فرم ثبت‌نام کاربران در سامانه به عنوان مبدا داده‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E35027A2-12F5-4778-9B5F-B272F16E6FC6)
+![فرم ثبت‌نام کاربران در سامانه به عنوان مبدا داده‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C358AE4F-CF29-450C-BDB9-4C2D8586E640)
 
 *فرم الکترونیک ثبت‌نام در سامانه — مبدا ورودی داده‌های هویتی، تصویر پرسنلی و جدول تکرارپذیر اعضای خانواده*
 
@@ -99,7 +99,7 @@ Left Join Options O On O.Id = R.Gender
 Where R.NationalCode = @NationalCode
 ```
 
-![کوئری منبع داده والد پرسنل در مدیریت منابع داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=36531500-8917-4F2A-BD1A-5AD1909F6892)
+![کوئری منبع داده والد پرسنل در مدیریت منابع داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F23755D0-60D6-4E20-B329-51BE075D6B1C)
 
 *کوئری SQL منبع والد «اطلاعات کاربر ثبت نامی» — تبدیل تاریخ به شمسی، استخراج تصویر از XML و اتصال به وب‌سرویس آرشیو اسناد*
 
@@ -130,7 +130,7 @@ Left Join Options O On O.Id = F.RelationShip
 Where F.RegisterId = @RegisterId
 ```
 
-![کوئری منبع داده اعضای خانواده در مدیریت منابع داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1E30B64C-573A-4B32-A4B3-96F97CDC8AF4)
+![کوئری منبع داده اعضای خانواده در مدیریت منابع داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C4079906-A0D1-4210-939A-6EE8DE3D92B3)
 
 *کوئری SQL منبع وابسته «اطلاعات اعضای خانواده» — دریافت پارامتر شرطی @RegisterId و جوین با جدول نسبت‌های فامیلی*
 
@@ -150,7 +150,7 @@ Where F.RegisterId = @RegisterId
 
 پیش از ایجاد سند چاپی، ابتدا باید در **استودیوی ساخت گزارش (`ReportBuilderStudio`)** گزارش پایه‌ای ایجاد شده و ارتباط میان دو منبع داده به صورت **منبع وابسته (Dependent Data Source)** تنظیم گردد:
 
-![نگاشت منبع وابسته در استودیوی ساخت گزارش](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6A1B3D86-C272-49D0-BF4B-F3098B6F7675)
+![نگاشت منبع وابسته در استودیوی ساخت گزارش](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8937D22E-7356-4633-9A86-3D89EC865D17)
 
 *استودیوی ساخت گزارش — تنظیم نوع منبع داده «وابسته»، اتصال به منبع والد و نگاشت پارامتر RegisterId*
 
@@ -161,7 +161,7 @@ Where F.RegisterId = @RegisterId
 1.  منبع داده اول (`اطلاعات کاربر ثبت نامی`) به عنوان منبع **مستقل** الصاق می‌شود.
 2.  منبع داده دوم (`اطلاعات اعضای خانواده کاربر ثبت نامی`) اضافه شده و در فیلد کشویی نوع منبع، گزینه **«وابسته»** انتخاب می‌شود.
 3.  در کادر «منبع داده مورد نظر»، منبع والد (`اطلاعات کاربر ثبت نامی`) مشخص می‌گردد.
-4.  در بخش پارامترهای منبع فرزند، پارامتر شرطی `@RegisterId` شناسایی شده و طراح فیلد کلید اصلی یعنی **`Id`** از منبع والد را به عنوان مقدار متصل نگاشت می‌کند.
+4.  در بخش ��ارامترهای منبع فرزند، پارامتر شرطی `@RegisterId` شناسایی شده و طراح فیلد کلید اصلی یعنی **`Id`** از منبع والد را به عنوان مقدار متصل نگاشت می‌کند.
 
 ### ۲. مشخصات و کارکرد نگاشت منبع داده وابسته
 
@@ -176,7 +176,7 @@ Where F.RegisterId = @RegisterId
 
 برای ایجاد یا ویرایش قالب چاپ، از پیشخوان مدیریت گزارش‌ها (`ReportManager`) در سطر گزارش مربوطه بر روی آیکن چاپگر در ستون «قالب‌های گزارش» کلیک می‌کنیم. پنجره مودال **«لیست قالبهای قالب چاپ»** نمایان می‌گردد:
 
-![پنجره مدیریت قالب‌های چاپی در پیشخوان گزارش‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C3C44B14-BEF9-4636-BBA3-763817B95FC2)
+![پنجره مدیریت قالب‌های چاپی در پیشخوان گزارش‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D0B54CE6-A559-4D7C-BDF2-81D25E58CB91)
 
 *پنجره مودال لیست قالب‌های قالب چاپ و دکمه آبی‌رنگ «+ ایجاد خروجی قالب چاپ»*
 
@@ -185,7 +185,7 @@ Where F.RegisterId = @RegisterId
 -   **تب اول: «تنظیمات پارامترها» (Parameter Settings):** پیکربندی مشخصات هویتی قالب، انتخاب منابع داده و تست اولیه مقادیر کوئری.
 -   **تب دوم: «ذخیره موقت و طراحی» (Design & Canvas):** ورود به بوم ویژوال Stimulsoft و ترسیم المان‌های گرافیکی سند چاپی.
 
-![تب تنظیمات پارامترها و الصاق منابع داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=69FBB622-ABDC-49AC-9FBC-A4310FC3384F)
+![تب تنظیمات پارامترها و الصاق منابع داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9D8F6455-F614-42AB-B1C7-EF834E0141EB)
 
 *تب تنظیمات پارامترها در استودیو — نام‌گذاری قالب «قالب چاپ اطلاعات کاربر» و افزودن منابع داده والد و فرزند*
 
@@ -201,7 +201,7 @@ Where F.RegisterId = @RegisterId
 
 پس از افزودن منابع داده، پنل میانی صفحه امکان تست زنده و ارزیابی مقادیر دیتابیس را پیش از ورود به محیط سنگین گرافیکی فراهم می‌سازد:
 
-![گرید بازبینی داده‌ها و تست پارامتر در استودیو](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2B9AAA6C-6567-4FA1-9603-CE6B0F9F40C6)
+![گرید بازبینی داده‌ها و تست پارامتر در استودیو](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CC49CBDC-99FC-43CF-81D7-FEF7FD1AD3F2)
 
 *پنل بازبینی داده‌ها در تب تنظیمات پارامترها — اجرای تستی کوئری با کدملی و مشاهده مقادیر استخراج‌شده*
 
@@ -214,7 +214,7 @@ Where F.RegisterId = @RegisterId
 
 با کلیک بر روی تب **«ذخیره موقت و طراحی»**، محیط حرفه‌ای استودیوی طراحی صنعتی Stimulsoft با بوم سفید و ابزارهای استاندارد صفحه باز می‌شود:
 
-![بوم استودیوی طراحی Stimulsoft و پنل خصوصیات صفحه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3C128A0E-29A5-4AAF-B959-4285C17E6DA5)
+![بوم استودیوی طراحی Stimulsoft و پنل خصوصیات صفحه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BA76D4A1-2AA6-4612-B842-A0CED1CF14A5)
 
 *بوم سفید استودیوی طراحی Stimulsoft — پنل خصوصیات فیزیکی صفحه (قطع A4، حاشیه‌ها و جهت پرتره)*
 
@@ -267,7 +267,7 @@ Where F.RegisterId = @RegisterId
 
 موتور چاپ Stimulsoft برخلاف نرم‌افزارهای واژه‌پرداز نظیر Word، یک موتور پردازش باند-محور (Band-Based Engine) است. در این معماری، عناصر به صورت آزادانه در صفحه رها نمی‌شوند؛ بلکه هر المان باید درون یک **«باند» (Band)** قرار گیرد تا موتور چاپ بداند آن المان چه زمانی، در کجای صفحه و به چه دفعاتی باید تکرار شود:
 
-![درج باندهای PageHeaderBand و DataBand در صفحه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2B8FEF5F-94D3-4CA7-B2CF-6ADD7C02E6A8)
+![درج باندهای PageHeaderBand و DataBand در صفحه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DF90BAAD-DAF3-4C84-9DDB-C2147EECB4F0)
 
 *درج باند سربرگ صفحه (PageHeaderBand) و باند تکرارپذیر داده (DataBand) از منوی Insert ریبون استودیو*
 
@@ -307,13 +307,13 @@ Where F.RegisterId = @RegisterId
 
 در باند سربرگ صفحه (`PageHeaderBand1`)، از منوی `Insert` کامپوننت **Image** را انتخاب کرده و در گوشه سمت چپ بالای سربرگ درج می‌کنیم. در پنجره بازشده، لوگوی رسمی GraphBPMS را بارگذاری نموده و تراز آن را روی `Left` تنظیم می‌کنیم:
 
-![افزودن لوگوی سازمانی در PageHeaderBand1](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2CDAB8AA-E956-4080-8132-C7AEC02DF677)
+![افزودن لوگوی سازمانی در PageHeaderBand1](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A218C67F-738B-4E77-854A-A254B65A3E59)
 
 *درج کامپوننت تصویر برای نمایش لوگوی سازمان در PageHeaderBand1 و تنظیم مشخصات تراز*
 
 سپس با افزودن کامپوننت‌های **Text**، عنوان مرکزی سازمان (مانند **«شرکت گراف»**) و عبارت **«فرم ثبت مشخصات فردی و اعضای خانواده»** را با فونت درشت و بولد در مرکز سربرگ جانمایی می‌کنیم. در سمت راست سربرگ نیز متغیر سیستمی شماره صفحه قرار می‌گیرد:
 
-![عنوان سازمان و متغیر سیستمی شماره صفحه در سربرگ](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F3F71931-5CEE-4615-8AAE-D473E9E4A2FA)
+![عنوان سازمان و متغیر سیستمی شماره صفحه در سربرگ](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D5DC3513-0809-4D6C-81F2-68A66103D9EA)
 
 *قراردهی عنوان سازمان در مرکز سربرگ و متغیر سیستمی شماره صفحه {{PageNumber}} در گوشه صفحه*
 
@@ -321,7 +321,7 @@ Where F.RegisterId = @RegisterId
 
 با دو بار کلیک بر روی هر جعبه متنی، پنجره پیشرفته **Text Editor** گشوده می‌شود. این پنجره شامل سه تب اساسی است:
 
-![پنجره ویرایشگر متن Stimulsoft و تب‌های سه‌گانه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A002823D-F247-4EEB-96DE-531779F551DF)
+![پنجره ویرایشگر متن Stimulsoft و تب‌های سه‌گانه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=79B729EF-7E7A-48C5-9D26-434C663B2FC8)
 
 *پنجره ویرایشگر متن (Text Editor) با دسترسی به تب‌های Expression (فرمول)، Data Column (ستون‌های داده) و System Variables*
 
@@ -333,7 +333,7 @@ Where F.RegisterId = @RegisterId
 
 با ورود به تب `Data Column`، شاخه منبع داده `اطلاعات کاربر ثبت نامی` را باز کرده و فیلدهای مورد نظر نظیر `FirstName`، `LastName`، `NationalCode`، `BirthDate` و `FatherName` را انتخاب می‌کنیم:
 
-![انتخاب فیلدهای هویتی از منبع کاربر ثبت‌نامی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DAAA92B5-FF1E-4FFD-80AE-6C4768D5DD27)
+![انتخاب فیلدهای هویتی از منبع کاربر ثبت‌نامی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6EA4E313-9EFD-4218-BBC9-7F15DE1B3675)
 
 *پوشه منبع داده کاربر و انتخاب فیلدهای FirstName، LastName و NationalCode جهت الصاق به جعبه‌های متن*
 
@@ -341,7 +341,7 @@ Where F.RegisterId = @RegisterId
 
 برای ایجاد ساختاری شبیه به کارت یا فرم‌های هویتی، جعبه‌های متنی برچسب ثابت (مانند «نام»، «نام خانوادگی»، «کد ملی») را در ستون سمت راست و فیلدهای داینامیک دیتابیس (نظیر `{اطلاعات_کاربر_ثبت_نامی.FirstName}`) را در ستون سمت چپ به صورت منظم و هم‌راستا چیدمان می‌کنیم:
 
-![چیدمان متقارن کارت مشخصات هویتی پرسنل](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FEEA02B8-D761-40CB-B66B-EF9C2E9C4924)
+![چیدمان متقارن کارت مشخصات هویتی پرسنل](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4AFB17E7-DCFA-4A5E-B87D-0276D554378C)
 
 *چیدمان منظم کارت مشخصات هویتی با برچسب‌های ثابت در راست و فیلدهای مقید به دیتابیس در چپ*
 
@@ -365,7 +365,7 @@ Where F.RegisterId = @RegisterId
 
 در صورتی که مقدار فیلد Gender در دیتابیس «زن» باشد، حاصل عبارت برابر با `True` شده و علامت تیک در داخل مربع ظاهر می‌گردد؛ در غیر این صورت، مربع خالی چاپ می‌شود:
 
-![تنظیم شرط منطقی در خاصیت Checked کامپوننت چک‌باکس](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B5970374-A302-44BE-B93A-77E03F1BDB33)
+![تنظیم شرط منطقی در خاصیت Checked کامپوننت چک‌باکس](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CBDDDF04-39B1-4B01-AE91-910EE4B6DFF9)
 
 *تنظیم مشخصه Checked کامپوننت چک‌باکس بر مبنای شرط منطقی اطلاعات\_کاربر\_ثبت\_نامی.Gender == 'زن'*
 
@@ -381,7 +381,7 @@ Where F.RegisterId = @RegisterId
     {اطلاعات_کاربر_ثبت_نامی.PersonelImg}
     ```
 
-![اتصال فیلد PersonelImg به Image URL و فعال‌سازی Aspect Ratio](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2719DA95-5334-4482-8C91-496195876B44)
+![اتصال فیلد PersonelImg به Image URL و فعال‌سازی Aspect Ratio](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BB8E1C3F-B5D6-43AF-825D-922AA66EAAD7)
 
 *تعریف کامپوننت Image، الصاق Image URL به فیلد PersonelImg و فعال‌سازی نسبت ابعاد (Aspect Ratio)*
 
@@ -399,7 +399,7 @@ Where F.RegisterId = @RegisterId
 
 ابتدا یک باند **HeaderBand** درج کرده و درون آن یک متن با کادر کامل و زمینه ملایم قرار می‌دهیم: **«اطلاعات اعضای خانواده»** تا مرز میان مشخصات فردی و اقلام زیرمجموعه تفکیک شود:
 
-![درج HeaderBand1 برای تفکیک بخش اعضای خانواده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5F7836EB-07E1-441E-8FD0-862BDD04331B)
+![درج HeaderBand1 برای تفکیک بخش اعضای خانواده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=116F9EDE-2BFC-4F3C-9B56-951B51C7A3FD)
 
 *ایجاد HeaderBand1 با عنوان «اطلاعات اعضای خانواده» و آغاز ساختاردهی سرستون‌های جدول در HeaderBand2*
 
@@ -411,7 +411,7 @@ Where F.RegisterId = @RegisterId
 -   **کد ملی عضو:** مرکزچین با خطوط جداکننده.
 -   **نسبت فامیلی:** مرکزچین (فرزند، همسر، پدر و...).
 
-![چیدمان سرستون‌های متقارن جدول اعضای خانواده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A249C0C6-1C08-41A6-B000-FCC2950D882C)
+![چیدمان سرستون‌های متقارن جدول اعضای خانواده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=EFD3BC8A-E6EB-42EE-AD41-8EE35F82C803)
 
 *تنظیم و چیدمان متقارن سه سرستون جدول با پس‌زمینه رنگی متمایز و کادربندی یکنواخت*
 
@@ -423,7 +423,7 @@ Where F.RegisterId = @RegisterId
 -   سلول دوم: `{اطلاعات_اعضای_خانواده_کاربر_ثبت_نامی.NationalCode}`
 -   سلول سوم: `{اطلاعات_اعضای_خانواده_کاربر_ثبت_نامی.RelationShip}`
 
-![نگاشت فیلدهای اعضای خانواده در DataBand1](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A3A7B8A9-4DD4-487A-87E8-8FEC349223C7)
+![نگاشت فیلدهای اعضای خانواده در DataBand1](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C048B5CF-4907-4D60-B429-73F0C8740E41)
 
 *انتخاب ستون‌های داده اعضای خانواده در پنجره Text Editor و نگاشت به سلول‌های DataBand1*
 
@@ -439,7 +439,7 @@ Where F.RegisterId = @RegisterId
 
 استودیوی Stimulsoft در سامانه GraphBPMS دارای بسته کامل زبان فارسی است. در گوشه سمت راست بالای صفحه با کلیک روی منوی زبان و انتخاب **`FA`**، تمامی ریبون‌ها، نام خواص، دیالوگ‌ها و ابزارها فوراً به فارسی روان تبدیل می‌شوند:
 
-![فارسی‌سازی کامل رابط کاربری استودیو با انتخاب زبان FA](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B7626BF2-23EB-4E9B-B8DA-65C595C84352)
+![فارسی‌سازی کامل رابط کاربری استودیو با انتخاب زبان FA](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B0685E63-5F98-4543-8ECC-5D3802BA589B)
 
 *تغییر زبان استودیو به فارسی (FA) و راست‌به‌چپ شدن کلیه منوها و ابزارهای طراحی*
 
@@ -447,7 +447,7 @@ Where F.RegisterId = @RegisterId
 
 با کلیک بر روی تب **«پیش نمایش» (`Preview`)** در نوار ابزار بالا، کامپایلر Stimulsoft شروع به کار کرده و سند نهایی را با داده‌های واقعی رندر می‌کند:
 
-![پیش‌نمایش نهایی و رندر موفق سند رسمی اداری](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7FE3232C-8D6D-4964-9D53-3EA37F191E8E)
+![پیش‌نمایش نهایی و رندر موفق سند رسمی اداری](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9063A016-E597-4EEE-9AF7-F170F1BBA926)
 
 *پیش‌نمایش نهایی سند رسمی — تایید رندر تصویر پرسنلی، فعال شدن خودکار چک‌باکس جنسیت زن و جدول تکمیل‌شده اعضای خانواده*
 
@@ -481,7 +481,7 @@ Where F.RegisterId = @RegisterId
 
 ## ۱۱. جدول جامع عیب‌یابی، کدهای خطا و راهکارهای تضمینی در استودیوی چاپ
 
-ماتریس زیر حاصل تجربیات استقرار در ده‌ها پروژه بزرگ‌مقیاس اداری و مالی است که رایج‌ترین چالش‌های طراحی قالب چاپ و راهکارهای تضمینی رفع آنها را گردآوری کرده است:
+ماتریس زیر حاصل تجربیات استقرار در ده‌ها پروژه بزرگ‌��قیاس اداری و مالی است که رایج‌ترین چالش‌های طراحی قالب چاپ و راهکارهای تضمینی رفع آنها را گردآوری کرده است:
 
 | ردیف | شرح خطا یا رفتار غیرمنتظره | ریشه فنی در معماری سیستم | راهکار تضمینی برطرف‌سازی |
 | --- | --- | --- | --- |

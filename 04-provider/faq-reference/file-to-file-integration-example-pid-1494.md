@@ -3,19 +3,19 @@ id: 1494
 title: "نمونه Integration برای File → File"
 englishTitle: "End-to-End File-to-File Integration Pattern"
 category: "04-provider/faq-reference"
-wikiPath: "1494"
-wikiUrl: "https://wiki.graphbpms.ir/1494"
+wikiPath: "1450/1492/1494"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1492/1494"
 breadcrumbs: ["مدیریت منابع داده Provider","FAQ و مرجع توسعه‌دهنده","نمونه Integration برای File → File"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.078Z"
 ---
 
 # نمونه Integration برای File → File
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `FAQ و مرجع توسعه‌دهنده` ❯ `نمونه Integration برای File → File`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1494](https://wiki.graphbpms.ir/1494)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1492/1494](https://wiki.graphbpms.ir/1450/1492/1494)
 
 # نمونه Integration برای File → File
 

@@ -3,19 +3,19 @@ id: 198
 title: "فیلم های آموزشی گزارش ساز"
 englishTitle: "Report Studio Comprehensive Course"
 category: "08-video-tutorials"
-wikiPath: "198"
-wikiUrl: "https://wiki.graphbpms.ir/198"
+wikiPath: "VideoTraining/ReportGeneratorTutorial"
+wikiUrl: "https://wiki.graphbpms.ir/VideoTraining/ReportGeneratorTutorial"
 breadcrumbs: ["فیلم های آموزشی","ماژول گزارش ساز","فیلم های آموزشی گزارش ساز"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.569Z"
 ---
 
 # فیلم های آموزشی گزارش ساز
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فیلم های آموزشی` ❯ `ماژول گزارش ساز` ❯ `فیلم های آموزشی گزارش ساز`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/198](https://wiki.graphbpms.ir/198)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/VideoTraining/ReportGeneratorTutorial](https://wiki.graphbpms.ir/VideoTraining/ReportGeneratorTutorial)
 
 # آموزش ماژول گزارش‌ساز GraphBPMS (سری اول)
 

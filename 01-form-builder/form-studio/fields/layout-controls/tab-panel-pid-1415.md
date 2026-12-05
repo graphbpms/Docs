@@ -3,19 +3,19 @@ id: 1415
 title: "TabPanel - تب"
 englishTitle: "TabPanel Layout"
 category: "01-form-builder/form-studio/fields/layout-controls"
-wikiPath: "1415"
-wikiUrl: "https://wiki.graphbpms.ir/1415"
+wikiPath: "Form/1394/1396/1412/1415"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1396/1412/1415"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","فیلدهای فرم","کنترل‌های تعاملی و چیدمان","TabPanel - تب"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.499Z"
 ---
 
 # TabPanel - تب
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `فیلدهای فرم` ❯ `کنترل‌های تعاملی و چیدمان` ❯ `TabPanel - تب`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1415](https://wiki.graphbpms.ir/1415)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1396/1412/1415](https://wiki.graphbpms.ir/Form/1394/1396/1412/1415)
 
 # تب — Tab Panel
 

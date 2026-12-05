@@ -3,19 +3,19 @@ id: 1488
 title: "ایجاد/ویرایش Service Bus، GET/POST و نوع Response"
 englishTitle: "Service Bus Endpoints (GET & POST)"
 category: "04-provider/service-bus-api"
-wikiPath: "1488"
-wikiUrl: "https://wiki.graphbpms.ir/1488"
+wikiPath: "1450/1486/1488"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1486/1488"
 breadcrumbs: ["مدیریت منابع داده Provider","Service Bus و انتشار API","ایجاد/ویرایش Service Bus، GET/POST و نوع Response"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.779Z"
 ---
 
 # ایجاد/ویرایش Service Bus، GET/POST و نوع Response
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `Service Bus و انتشار API` ❯ `ایجاد/ویرایش Service Bus، GET/POST و نوع Response`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1488](https://wiki.graphbpms.ir/1488)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1486/1488](https://wiki.graphbpms.ir/1450/1486/1488)
 
 # ایجاد/ویرایش Service Bus، GET/POST و نوع Response
 
@@ -34,7 +34,7 @@ updatedAt: "2026-11-22T14:11:08"
 | نام لاتین | نام Endpoint و شناسه قابل استفاده در URL |
 | فعال | فعال/غیرفعال بودن سرویس |
 | Anonymous | اجازه اجرای سرویس بدون Login/Token |
-| کاربران مجاز | در حالت غیر Anonymous، فهرست Userهایی که Token آن‌ها اجازه اجرای سرویس دارد |
+| کاربران مجاز | در حالت غیر Anonymous، فهرست Userهایی که Token آن‌ها اجازه اجرای سرو��س دارد |
 | Request Method | انتخاب `GET` یا `POST` |
 | Response Content Type | انتخاب `application/json` یا `text/plain` |
 | توضیحات | متن توضیحی که در سند تولیدشده نمایش داده می‌شود |

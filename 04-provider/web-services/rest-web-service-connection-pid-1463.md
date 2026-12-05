@@ -3,19 +3,19 @@ id: 1463
 title: "WSDL Parser و WSDL Provider"
 englishTitle: "REST Web Service Connections"
 category: "04-provider/web-services"
-wikiPath: "1463"
-wikiUrl: "https://wiki.graphbpms.ir/1463"
+wikiPath: "1450/1462/1463"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1462/1463"
 breadcrumbs: ["مدیریت منابع داده Provider","اتصال به Web Service","WSDL Parser و WSDL Provider"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.763Z"
 ---
 
 # WSDL Parser و WSDL Provider
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `اتصال به Web Service` ❯ `WSDL Parser و WSDL Provider`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1463](https://wiki.graphbpms.ir/1463)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1462/1463](https://wiki.graphbpms.ir/1450/1462/1463)
 
 # WSDL Parser و WSDL Provider
 
@@ -122,22 +122,22 @@ OutResult
 
 ## 13.11. تصاویر کامل مسیر WSDL
 
-![مسیر دسترسی به ماژول «تفسیرگر WSDL» از منوی مدیریت منابع اطلاعاتی. این بخش مستقل از ساخت Provider است و باید ابتدا در آن سرویس WSDL را ثبت و مدیریت کرد.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2F36CD07-DA7E-4E67-BB9C-0408E1F7173F)
+![مسیر دسترسی به ماژول «تفسیرگر WSDL» از منوی مدیریت منابع اطلاعاتی. این بخش مستقل از ساخت Provider است و باید ابتدا در آن سرویس WSDL را ثبت و مدیریت کرد.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5C4C69F0-8AA4-4AC1-96FC-178E1766F146)
 
-![صفحه لیست WSDLها؛ از دکمه «ایجاد وب سرویس» می‌توان سرویس جدید تعریف کرد و سرویس‌های ثبت‌شده در جدول مشاهده و انتخاب می‌شوند.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=648EF509-2BC1-49DC-8A59-B3C8CB801343)
+![صفحه لیست WSDLها؛ از دکمه «ایجاد وب سرویس» می‌توان سرویس جدید تعریف کرد و سرویس‌های ثبت‌شده در جدول مشاهده و انتخاب می‌شوند.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=31A60E23-10A8-4E1B-AA38-3EE7C18DEC58)
 
-![فرم ایجاد/ویرایش وب‌سرویس در WSDL Parser؛ فیلدهای نام سرویس، آدرس وب سرویس، نام کاربری اعتبارسنجی، توضیحات، آدرس پروکسی، بروزرسانی ساختار سرویس و وضعیت فعال در این صفحه تنظیم می‌شوند.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=188D46C8-9B96-4B76-B524-E33198C5B8A9)
+![فرم ایجاد/ویرایش وب‌سرویس در WSDL Parser؛ فیلدهای نام سرویس، آدرس وب سرویس، نام کاربری اعتبارسنجی، توضیحات، آدرس پروکسی، بروزرسانی ساختار سرویس و وضعیت فعال در این صفحه تنظیم می‌شوند.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=026D8384-D61A-4969-B685-6383B70B1233)
 
-![پس از تعریف WSDL، در مدیریت منبع داده نوع منبع «Wsdl» انتخاب می‌شود و لیست سرویس‌های ثبت‌شده برای انتخاب نمایش داده می‌شود.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=54D7D38C-BE08-4F16-B9C5-A93571B4E7CC)
+![پس از تعریف WSDL، در مدیریت منبع داده نوع منبع «Wsdl» انتخاب می‌شود و لیست سرویس‌های ثبت‌شده برای انتخاب نمایش داده می‌شود.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AA6E25CC-9A00-449D-935E-388B038395BD)
 
-![بعد از انتخاب سرویس WSDL، عنوان منبع داده تکمیل می‌شود و همان سرویس از لیست سرویس‌ها برای استفاده در Provider انتخاب می‌گردد.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F1A85F6A-4E4F-4E69-B501-245091C3BB0B)
+![بعد از انتخاب سرویس WSDL، عنوان منبع داده تکمیل می‌شود و همان سرویس از لیست سرویس‌ها برای استفاده در Provider انتخاب می‌گردد.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D974083E-DF9E-4A3B-8FDE-FBB4DA80D40B)
 
-![در گام «مدیریت WebService» متدهای استخراج‌شده از WSDL نمایش داده می‌شوند؛ در نمونه حاضر متدهای Add و Subtract توسط Parser شناسایی شده‌اند.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EC200C3B-8F1A-4829-A142-37A0C3EA8313)
+![در گام «مدیریت WebService» متدهای استخراج‌شده از WSDL نمایش داده می‌شوند؛ در نمونه حاضر متدهای Add و Subtract توسط Parser شناسایی شده‌اند.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B61F19C0-D670-4560-BF41-4B2934017549)
 
-![در گام «لیست پارامترها» پارامترهای متد انتخابی نمایش داده می‌شوند. برای متد Add دو پارامتر a و b وجود دارد و امکان تست سرویس نیز در همین مرحله فراهم است.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C116FADF-6B31-4465-82AF-4C919417F566)
+![در گام «لیست پارامترها» پارامترهای متد انتخابی نمایش داده می‌شوند. برای متد Add دو پارامتر a و b وجود دارد و امکان تست سرویس نیز در همین مرحله فراهم است.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=47207859-777D-4C35-B919-FF35A70715CB)
 
-![در گام «لیست فیلدها» فیلدهای خروجی Provider از سرویس انتخابی نمایش داده می‌شوند. در مثال حاضر خروجی با نام OutResult شناسایی شده است.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EC28BA36-3128-4B04-B8A2-5FAA99988217)
+![در گام «لیست فیلدها» فیلدهای خروجی Provider از سرویس انتخابی نمایش داده می‌شوند. در مثال حاضر خروجی با نام OutResult شناسایی شده است.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=C021A831-3E6A-4D37-9BBF-6AACDE6CBD0E)
 
-![صفحه نهایی جزئیات Provider از نوع WSDL؛ عنوان منبع، نوع منبع، متد انتخابی، پارامترهای ورودی و فیلدهای خروجی پیش از ذخیره نمایش داده می‌شوند.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3AB3A14C-CF53-4766-AC07-A98F5497E536)
+![صفحه نهایی جزئیات Provider از نوع WSDL؛ عنوان منبع، نوع منبع، متد انتخابی، پارامترهای ورودی و فیلدهای خروجی پیش از ذخیره نمایش داده می‌شوند.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=487742B7-F1A1-4FE0-9BA2-10EDD8B567EB)
 
 **جمع‌بندی:** برای کار با WSDL باید ابتدا سرویس در «تفسیرگر WSDL» تعریف و Parse شود. بعد از آن به «مدیریت منبع داده» بازمی‌گردید و Provider از نوع `Wsdl` را می‌سازید. سرویس‌های قابل انتخاب در این Provider همان سرویس‌هایی هستند که قبلاً در WSDL Parser ایجاد کرده‌اید. سپس Method، پارامترها و خروجی‌ها بر اساس Contract همان سرویس در Wizard بارگذاری می‌شوند.

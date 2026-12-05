@@ -3,19 +3,19 @@ id: 1498
 title: "Custom JavaScript و تنظیمات سفارشی"
 englishTitle: "Custom JavaScript & Extension"
 category: "01-form-builder/form-studio/custom-development"
-wikiPath: "1423"
-wikiUrl: "https://wiki.graphbpms.ir/1423"
+wikiPath: "Form/1394/1422"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1422"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","توسعه و سفارشی‌سازی","Custom JavaScript و تنظیمات سفارشی"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.550Z"
 ---
 
 # Custom JavaScript و تنظیمات سفارشی
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `توسعه و سفارشی‌سازی` ❯ `Custom JavaScript و تنظیمات سفارشی`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1423](https://wiki.graphbpms.ir/1423)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1422](https://wiki.graphbpms.ir/Form/1394/1422)
 
 # تنظیمات سفارشی فرم در GraphBPMS
 
@@ -47,7 +47,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 تب **تنظیمات سفارشی** در استدیو فرم ساز سه مسیر اصلی برای توسعه رفتار و ظاهر فرم در اختیار شما قرار می‌دهد: اسکریپت سمت سرور C#، اسکریپت سمت کلاینت JavaScript و استایل سفارشی CSS. هر بخش با Switch مربوط فعال می‌شود و از طریق دکمه **IDE** به محیط ویرایش کد همان بخش دسترسی دارید.
 
-![سه بخش تنظیمات سفارشی شامل C#، JavaScript و CSS در استدیو فرم ساز](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BF4EECFE-B884-469E-8B11-1AF97055D55C)
+![سه بخش تنظیمات سفارشی شامل C#، JavaScript و CSS در استدیو فرم ساز](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2E6CB3A1-2DDF-4D6C-830F-A38B30D435A4)
 
 *سه بخش اصلی تب تنظیمات سفارشی: اسکریپت سمت سرور، Custom JS و Custom CSS.*
 
@@ -57,7 +57,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 ساختار کلاس، متدهای چرخه اجرا و نمونه‌های این بخش در فصل [اسکریپت سمت سرور C#](#server-csharp) همین مقاله توضیح داده شده است.
 
-![محیط IDE اسکریپت سمت سرور C# در استدیو فرم ساز](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D026DE13-031A-4F2D-9174-3EEE710AB54A)
+![محیط IDE اسکریپت سمت سرور C# در استدیو فرم ساز](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5CEB09D6-546E-425B-B9C2-9490C62289FD)
 
 *محیط ویرایش C# Script در استدیو فرم ساز.*
 
@@ -67,7 +67,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 در ادامه، ساختار `viewModel`، داده و وضعیت فیلدها، `_Instance`، Eventها، Hookها، Providerها و Helperهای مورد استفاده در این محیط به‌صورت کامل بررسی می‌شوند.
 
-![محیط IDE مربوط به Custom JavaScript در استدیو فرم ساز](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=100C7D10-640B-4402-B4F1-18B02917D485)
+![محیط IDE مربوط به Custom JavaScript در استدیو فرم ساز](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=7831B291-961B-40C6-90F5-F03ABA6AA4CC)
 
 *محیط ویرایش Custom JS در استدیو فرم ساز.*
 
@@ -77,7 +77,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 با توجه به قابلیت درج Attribute و Class برای المان‌ها و کنترل‌های فرم‌ساز، می‌توانید همان Classها را در Custom CSS هدف قرار دهید و ظاهر کنترل‌ها یا بخش‌های مختلف فرم را تغییر دهید.
 
-![محیط IDE مربوط به Custom CSS در استدیو فرم ساز](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=4EC0F2D4-A2D8-4B57-A57F-D7E80186EA4B)
+![محیط IDE مربوط به Custom CSS در استدیو فرم ساز](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9055325F-8C0D-46DA-8113-6E37232B3470)
 
 *محیط ویرایش Custom CSS در استدیو فرم ساز.*
 
@@ -162,7 +162,7 @@ export const beforeSubmit = function(viewModel) {
 }
 ```
 
-![نتیجه تأیید قبل از ارسال فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6215CF83-7DE2-4127-9639-1C8CF35D852B&download=true)
+![نتیجه تأیید قبل از ارسال فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D0A70E8C-DA62-4321-89F9-1CA25E718C32&download=true)
 
 ### `onSubmitSuccess`
 
@@ -190,7 +190,7 @@ export const onSubmitSuccess = function(viewModel) {
 }
 ```
 
-![نتیجه هدایت کاربر بعد از ثبت موفق فرم](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=430B734A-3782-4AB7-A519-CE6C0DF7F246&download=true)
+![نتیجه هدایت کاربر بعد از ثبت موفق فرم](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3409D9D9-3E9D-46BE-A53B-88120DDCACBE&download=true)
 
 ### `onSubmitFailed`
 
@@ -314,7 +314,7 @@ export const onTabLoad = function (tabPanelName, tabPanelItemName, viewModel) {
 }
 ```
 
-![نتیجه اجرای onTabLoad و Focus روی فیلد داخل تب](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D5638AB6-B312-4560-9FD4-0082656F971D&download=true)
+![نتیجه اجرای onTabLoad و Focus روی فیلد داخل تب](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=33665600-67E7-482D-BA2D-10CB18F068F4&download=true)
 
 #### `onTabNext`
 
@@ -353,7 +353,7 @@ export const onTabNext = function (tabPanelName, currentTabPanelItemName, target
 }
 ```
 
-![نتیجه جلوگیری از رفتن به تب بعدی تا زمان پذیرش قوانین](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7C09E5A9-0248-462E-B189-344751A070F6&download=true)
+![نتیجه جلوگیری از رفتن به تب بعدی تا زمان پذیرش قوانین](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=2282C36B-F06F-456F-8CAE-6E7070684A61&download=true)
 
 #### `onTabPrevious`
 
@@ -424,7 +424,7 @@ export const onButtonFieldClick = function (buttonName, viewModel, record) {
 }
 ```
 
-![نتیجه کنترل نام کاربری پیش از اجرای عملیات دکمه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8C34EDA8-3AF8-4E7B-938D-B7B95CC85A91&download=true)
+![نتیجه کنترل نام کاربری پیش از اجرای عملیات دکمه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4A57D9B6-6093-4C1B-96C4-18BC0627AC7D&download=true)
 
 پارامترها:
 
@@ -435,13 +435,13 @@ export const onButtonFieldClick = function (buttonName, viewModel, record) {
 
 پیش از بررسی Hookهای اکشن، محل استفاده آن را در تجربه کاربر نهایی در نظر بگیرید. زمانی که یک فرم برای کاربر نهایی به‌صورت **رونوشت** در دسترس قرار می‌گیرد، کاربر آن فرم را از منوی **لیست فرم‌ها (فرم‌های من)** مشاهده می‌کند.
 
-![منوی لیست فرم‌ها و فرم‌های در دسترس کاربر نهایی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=43323DED-E7AB-4928-A5DA-BEB4F4F2170C)
+![منوی لیست فرم‌ها و فرم‌های در دسترس کاربر نهایی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CDE85895-80E5-40DA-B4BB-FCB8CD55CA78)
 
 *فرم‌های رونوشت‌شده در بخش «لیست فرم‌ها» در دسترس کاربر نهایی قرار می‌گیرند.*
 
 اگر فرم دارای جدول باشد، با باز کردن فرم، لیست داده‌های ثبت‌شده آن نمایش داده می‌شود.
 
-![نمای لیست داده‌های یک فرم دارای جدول در GraphBPMS](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=876227C1-76D8-4636-8430-4EB9DD2FBEC9)
+![نمای لیست داده‌های یک فرم دارای جدول در GraphBPMS](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B2DBA65A-CD49-459F-B87B-F98B053B3E0F)
 
 *لیست داده‌های ثبت‌شده برای یک فرم دارای جدول.*
 
@@ -573,7 +573,7 @@ viewModel.data().UserFullName('Mahdi Hamedi')
 
 این الگو فقط مخصوص فیلد متنی نیست و برای فیلدهای دیگر مانند SubForm و فیلد عددی نیز به همین صورت استفاده می‌شود.
 
-![کار با data فرم از طریق getViewModel در Console](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2AD1D232-D88F-44F4-AE8F-171E122D5563&download=true)
+![کار با data فرم از طریق getViewModel در Console](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6DDC0D8D-8D29-45F2-8BC2-BC85EC5B49A6&download=true)
 
 ### Property `fields`
 
@@ -586,7 +586,7 @@ viewModel.data().UserFullName('Mahdi Hamedi')
 
 برای دسترسی، نام فیلد در ابتدای این نام‌ها قرار می‌گیرد.
 
-![نمونه مقادیر ساخته‌شده برای فیلد NumberField](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FDDD1FFC-41EF-43A9-B576-682DFE755CBB&download=true)
+![نمونه مقادیر ساخته‌شده برای فیلد NumberField](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=318047CE-C67F-44FD-91B1-3ECB99F987A6&download=true)
 
 مثال پنهان کردن `NumberField`:
 
@@ -600,7 +600,7 @@ viewModel.fields.NumberField_Visibility(false);
 viewModel.fields.MySubForm.MyNumberField_Visibility(false);
 ```
 
-![نمونه دسترسی به فیلد داخل SubForm](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C475597A-8F12-448A-96C4-D2B9D57D7750&download=true)
+![نمونه دسترسی به فیلد داخل SubForm](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=41401C3A-2D31-4EA5-B8CF-239DC765A377&download=true)
 
 ### Property `events`
 
@@ -612,7 +612,7 @@ viewModel.fields.MySubForm.MyNumberField_Visibility(false);
 viewModel.events.MyButtonField();
 ```
 
-![اجرای دستی رویداد فیلد دکمه](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=AB388604-452F-4BE8-B8DB-D6211EC88A11&download=true)
+![اجرای دستی رویداد فیلد دکمه](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BB4F60B4-2D88-4F68-A9C3-5413C9D2E13E&download=true)
 
 اگر دکمه داخل SubForm باشد، باید رکورد SubForm را نیز پاس دهید. برای مثال:
 
@@ -1720,7 +1720,7 @@ mySubForm__dataGridInstance.option('columns[0].visible', false);
 
 ### FileUpload: محدودیت فایل، پیام‌ها و رویدادها
 
-![نمای کلی فیلد FileUpload](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E947B575-94B4-47B5-9A43-56A714AFE81A.png)
+![نمای کلی فیلد FileUpload](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=668E222E-78FE-4792-AB81-1F792F2D366A.png)
 
 برای کارهای مربوط به UI فیلد فایل، از `viewModel.fields.FIELD_NAME_Instance` استفاده کنید. در API پایه `dxFileUploader` می‌توان محدودیت نوع و اندازه فایل، انتخاب چندفایلی، متن‌های رابط و Eventهای انتخاب/شروع Upload را کنترل کرد.
 
@@ -2603,11 +2603,11 @@ absoluteMethodHelper
 
 **ResourceId :** شناسه منبع استفاده شده در گزارش ، این شناسه در پنل مشاهده گزارش و در بالای صفحه pop up قابل مشاهده می باشد
 
-![محل نمایش ResourceId در گزارش](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=08CA4A9D-69DC-4BD1-A7D3-33D367B341CB.png)
+![محل نمایش ResourceId در گزارش](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A1FE787B-94F6-4641-8121-5AAD218038E7.png)
 
 در صورتی که گزارش دارای چند منبع داده باشد همانند تصویر زیر ResourceId در کنار عنوان هر منبع داده درج شده است
 
-![نمایش ResourceId برای گزارش دارای چند منبع داده](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=AA871A9A-9FF0-4E61-9ACB-690E95990E90.png)
+![نمایش ResourceId برای گزارش دارای چند منبع داده](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=ADC102B7-E74D-407A-8EF1-4B48F197D8AC.png)
 
 **مثال :**
 

@@ -3,19 +3,19 @@ id: 1608
 title: "Sequence Flow و Actionها"
 englishTitle: "Sequence Flows & Actions"
 category: "02-process/bpmn-designer/bpmn-elements"
-wikiPath: "1608"
-wikiUrl: "https://wiki.graphbpms.ir/1608"
+wikiPath: "Process/1601/1603/1608"
+wikiUrl: "https://wiki.graphbpms.ir/Process/1601/1603/1608"
 breadcrumbs: ["مدیریت و مدل‌سازی فرآیندها","طراحی و مدل‌سازی فرآیند","اجزای مدل BPMN","Sequence Flow و Actionها"]
 priority: 5
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.437Z"
 ---
 
 # Sequence Flow و Actionها
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت و مدل‌سازی فرآیندها` ❯ `طراحی و مدل‌سازی فرآیند` ❯ `اجزای مدل BPMN` ❯ `Sequence Flow و Actionها`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1608](https://wiki.graphbpms.ir/1608)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Process/1601/1603/1608](https://wiki.graphbpms.ir/Process/1601/1603/1608)
 
 # استودیو — Sequence Flow و Actionها
 
@@ -29,7 +29,7 @@ Sequence Flow مسیر حرکت اجرای Process از یک Node به Node بع
 4.  برای تغییر Action انتخاب‌شده از «ویرایش اقدام» استفاده کنید؛ عنوان اقدام، رنگ و Icon را تنظیم و ذخیره کنید.
 5.  پس از بستن ویرایشگر Action، تنظیمات مسیر و مدل را طبق روش ذخیره استودیو ثبت کنید.
 
-![تعریف Action «ادامه» برای Sequence Flow؛ ویرایش عنوان، رنگ و Icon در همان پنل](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3E010916-B8C1-4ABE-8AB1-F91360CC63A5)
+![تعریف Action «ادامه» برای Sequence Flow؛ ویرایش عنوان، رنگ و Icon در همان پنل](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=48A7CB76-7948-4527-BBE6-71EBC2EBE779)
 
 | کنترل | کاربرد و جزئیات |
 | --- | --- |
@@ -49,7 +49,7 @@ Sequence Flow مسیر حرکت اجرای Process از یک Node به Node بع
 
 وجود User Task قبل از Gateway به‌تنهایی دلیل حذف هر نوع شرط در همه مدل‌ها نیست؛ این توضیح مربوط به سناریوی مشخصی است که تصمیم را Action کاربر می‌گیرد و Condition مستقل مسیرها تعریف نشده است. برای سناریوی Condition Based، تنظیمات شروط Gateway را جداگانه انجام دهید.
 
-![گزینه‌های نوع نمایش اقدامات در User Task: لیست انتخابی، تک‌انتخابی و لیستی از دکمه‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=45EA9ED1-FB9F-446C-B89A-0BAD96D77B62)
+![گزینه‌های نوع نمایش اقدامات در User Task: لیست انتخابی، تک‌انتخابی و لیستی از دکمه‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5825821B-7F21-4CC2-B26B-4439F98EDB26)
 
 | نوع نمایش | رفتار در User Task |
 | --- | --- |
@@ -61,9 +61,9 @@ Sequence Flow مسیر حرکت اجرای Process از یک Node به Node بع
 
 در صفحه تنظیم یک خروجی، نام Action انتخاب‌شده به عنوان آن خروجی نمایش داده می‌شود؛ در نبود Action، شناسه Sequence خروجی ملاک نمایش است. پنل خروجی بخش «تنظیمات شروط» و بخش «تنظیمات اعلان شرح ارجاع» دارد. در حالت Action Based نشان‌داده‌شده، سازنده شرط خالی است.
 
-![تنظیمات مسیر «پایان» با Condition خالی و بخش مستقل شرح ارجاع](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=40431660-0F92-4F20-9EAC-239830984AB6)
+![تنظیمات مسیر «پایان» با Condition خالی و بخش مستقل شرح ارجاع](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E14519C8-D62F-41DF-B73C-9ECBC2135798)
 
-![مسیر «ارسال پیامک» با تنظیم مستقل شرح ارجاع سفارشی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=976DF7F3-9E69-47A7-A025-5E2CBBAF40E4)
+![مسیر «ارسال پیامک» با تنظیم مستقل شرح ارجاع سفارشی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CFB48EBC-FC6C-4D3F-A771-4AAC5ECB412F)
 
 برای شرح ارجاع سفارشی، کلید مربوط را فعال کنید، نوع شرح ارجاع را انتخاب و متن را وارد کنید. فعال بودن این قابلیت و مقدار متن به همان تنظیم مسیر وابسته است. «ذخیره» تغییرات را ثبت می‌کند و «بستن» پنجره را می‌بندد.
 
@@ -71,7 +71,7 @@ Sequence Flow مسیر حرکت اجرای Process از یک Node به Node بع
 
 در سناریوی Action Based، تنظیم «بازگشت بدون ثبت اطلاعات فرم» روی Sequence Flow مشخص می‌کند کلیک روی Action همان مسیر چه اثری بر ثبت Form داشته باشد. این تنظیم برای خروجی‌ای مانند «عدم تأیید» یا مسیر بازگشت به کار می‌رود و باید روی همان مسیر فعال شود.
 
-![فعال بودن «بازگشت بدون ثبت اطلاعات فرم» برای Action «عدم تأیید» در خروجی Exclusive Gateway](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=6CA02740-5A43-455E-93E8-16EB1C487662)
+![فعال بودن «بازگشت بدون ثبت اطلاعات فرم» برای Action «عدم تأیید» در خروجی Exclusive Gateway](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8710551D-A0E0-40C9-98ED-1FE604E36015)
 
 اگر کاربر روی Action این Sequence Flow کلیک کند، User Task در حالت `Add` یا `Edit` باشد و Form از نوع `Tableless` نباشد، با فعال بودن این گزینه Variable Log مربوط انجام می‌شود ولی اطلاعات Form ذخیره نمی‌شوند.
 
@@ -97,7 +97,7 @@ Sequence Flow مسیر حرکت اجرای Process از یک Node به Node بع
 
 **تفاوت نسخه:** تصویر، تنظیم قدیمی فیلد `@@SavedData:FormData['IsOk']` با مقدار `true` را نشان می‌دهد. در قرارداد فعلی تنظیم شروط Gateway، مقادیر `True` و `False` پذیرفته نمی‌شوند؛ به‌جای آن‌ها از `1` و `0` استفاده کنید. مقدار `true` تصویر را در شرط جاری کپی نکنید.
 
-![تنظیم قدیمی شرح ارجاع سفارشی روی مسیر تأیید؛ مقدار true در این تصویر برای قرارداد فعلی قابل کپی نیست و شرط باید با ۰/۱ تنظیم شود.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3530E081-7206-4387-A179-CF73A3299FAE)
+![تنظیم قدیمی شرح ارجاع سفارشی روی مسیر تأیید؛ مقدار true در این تصویر برای قرارداد فعلی قابل کپی نیست و شرط باید با ۰/۱ تنظیم شود.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B3E3DFF2-F893-43FD-AFD9-AFAF16D104DA)
 
 ## نوع اعلان شرح ارجاع مسیر
 
@@ -105,7 +105,7 @@ Sequence Flow مسیر حرکت اجرای Process از یک Node به Node بع
 
 **تفاوت نسخه:** مقدار Boolean نمای قدیمی تصویر، الگوی قابل کپی برای قرارداد فعلی نیست؛ شرط فعلی Gateway را با `0` یا `1` تنظیم کنید.
 
-![فهرست نوع شرح ارجاع سفارشی روی مسیر: موفقیت‌آمیز، هشدار و خطا؛ شرط Boolean قدیمی تصویر باید در قرارداد فعلی با ۰/۱ نوشته شود.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5D995A7C-C3A6-422C-9B49-7D0D3AF1D83E)
+![فهرست نوع شرح ارجاع سفارشی روی مسیر: موفقیت‌آمیز، هشدار و خطا؛ شرط Boolean قدیمی تصویر باید در قرارداد فعلی با ۰/۱ نوشته شود.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DA49E4CB-1A23-4DFD-99AC-ED8CDE7AE960)
 
 ## Action مشترک و ترتیب نمایش
 

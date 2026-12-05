@@ -3,19 +3,19 @@ id: 1453
 title: "انواع Provider"
 englishTitle: "Provider Types & Engines"
 category: "04-provider/core-concepts"
-wikiPath: "1453"
-wikiUrl: "https://wiki.graphbpms.ir/1453"
+wikiPath: "1450/1451/1453"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1451/1453"
 breadcrumbs: ["مدیریت منابع داده Provider","آشنایی و شروع کار","انواع Provider"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.792Z"
 ---
 
 # انواع Provider
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `آشنایی و شروع کار` ❯ `انواع Provider`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1453](https://wiki.graphbpms.ir/1453)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1451/1453](https://wiki.graphbpms.ir/1450/1451/1453)
 
 # انواع Provider
 

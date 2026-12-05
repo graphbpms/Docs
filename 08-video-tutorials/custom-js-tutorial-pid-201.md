@@ -3,19 +3,19 @@ id: 201
 title: "آموزش CustomJs"
 englishTitle: "Enterprise JavaScript & SDK Scripting"
 category: "08-video-tutorials"
-wikiPath: "201"
-wikiUrl: "https://wiki.graphbpms.ir/201"
+wikiPath: "VideoTraining/CustomJs"
+wikiUrl: "https://wiki.graphbpms.ir/VideoTraining/CustomJs"
 breadcrumbs: ["فیلم های آموزشی","آموزش CustomJs","آموزش CustomJs"]
 priority: 0
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.472Z"
 ---
 
 # آموزش CustomJs
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فیلم های آموزشی` ❯ `آموزش CustomJs` ❯ `آموزش CustomJs`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/201](https://wiki.graphbpms.ir/201)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/VideoTraining/CustomJs](https://wiki.graphbpms.ir/VideoTraining/CustomJs)
 
 # آموزش Custom JS در فرم‌ساز GraphBPMS
 

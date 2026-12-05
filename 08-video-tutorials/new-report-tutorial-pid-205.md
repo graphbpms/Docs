@@ -3,19 +3,19 @@ id: 205
 title: "فیلم های آموزش گزارش ساز دوره جدید"
 englishTitle: "Modern Business Intelligence Walkthrough"
 category: "08-video-tutorials"
-wikiPath: "205"
-wikiUrl: "https://wiki.graphbpms.ir/205"
+wikiPath: "VideoTraining/ReportGeneratorTutorialNew"
+wikiUrl: "https://wiki.graphbpms.ir/VideoTraining/ReportGeneratorTutorialNew"
 breadcrumbs: ["فیلم های آموزشی","آشنایی با ماژول گزارش ساز (دوره جدید)","فیلم های آموزش گزارش ساز دوره جدید"]
 priority: 0
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.462Z"
 ---
 
 # فیلم های آموزش گزارش ساز دوره جدید
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فیلم های آموزشی` ❯ `آشنایی با ماژول گزارش ساز (دوره جدید)` ❯ `فیلم های آموزش گزارش ساز دوره جدید`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/205](https://wiki.graphbpms.ir/205)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/VideoTraining/ReportGeneratorTutorialNew](https://wiki.graphbpms.ir/VideoTraining/ReportGeneratorTutorialNew)
 
 # آموزش گزارش‌ساز - سری ۲ (سناریوهای عملی و پیشرفته)
 
@@ -56,12 +56,12 @@ updatedAt: "2026-11-22T14:11:08"
 
 | عنوان جلسه | پیوست | لینک |
 | --- | --- | --- |
-| جلسه اول: آشنایی با ماژول گزارش ساز و انواع خروجی های گزارش | [📎 دانلود مستندات و پیوست‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=688E4665-6F61-696C-32DE-24AEA38DBC40&download=true) | [مشاهده ویدئو](https://aparat.com/v/bsk498q) |
-| جلسه دوم: نحوه جمع آوری داده (ارتباط گزارش ساز با فرمساز و منبع داده) | [📎 دانلود مستندات و پیوست‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CEDC58A3-6C74-3E53-D636-2016A795E1D3&download=true) | [مشاهده ویدئو](https://aparat.com/v/bxjqb21) |
-| جلسه سوم: ایجاد اولین گزارش جدولی | [📎 دانلود مستندات و پیوست‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=87C86754-C177-9B29-ABA2-AE51157054D3&download=true) | [مشاهده ویدئو](https://aparat.com/v/mso7z7t) |
-| جلسه چهارم: فیلتر، مرتب‌سازی، و گروه‌بندی داده گزارش | [📎 دانلود مستندات و پیوست‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D6DA56A6-3173-C1D8-A2D9-23C57CD23C8F&download=true) | [مشاهده ویدئو](https://aparat.com/v/umzd6mx) |
-| جلسه پنجم: همه چیز در مورد قالب نموداری | [📎 دانلود مستندات و پیوست‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=799A6089-A986-B5A6-AF2C-4EC7C541370B&download=true) | [مشاهده ویدئو](https://aparat.com/v/cvj35h3) |
-| جلسه ششم: همه چیز در مورد قالب نقشه | [📎 دانلود مستندات و پیوست‌ها](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=92D23F19-D5F2-7970-EA92-AE0AB6729A9A&download=true) | [مشاهده ویدئو](https://aparat.com/v/yacr97e) |
+| جلسه اول: آشنایی با ماژول گزارش ساز و انواع خروجی های گزارش | [📎 دانلود مستندات و پیوست‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=53F05528-9D68-40D9-BAD3-7825C8E2B2A5&download=true) | [مشاهده ویدئو](https://aparat.com/v/bsk498q) |
+| جلسه دوم: نحوه جمع آوری داده (ارتباط گزارش ساز با فرمساز و منبع داده) | [📎 دانلود مستندات و پیوست‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BFF22394-246F-4816-91E2-B2B28E0377B1&download=true) | [مشاهده ویدئو](https://aparat.com/v/bxjqb21) |
+| جلسه سوم: ایجاد اولین گزارش جدولی | [📎 دانلود مستندات و پیوست‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3DEC9FD3-5A74-41B0-82AB-71AACF143CD3&download=true) | [مشاهده ویدئو](https://aparat.com/v/mso7z7t) |
+| جلسه چهارم: فیلتر، مرتب‌سازی، و گروه‌بندی داده گزارش | [📎 دانلود مستندات و پیوست‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=406B4483-48F8-4B81-A5E4-6956271CA0DB&download=true) | [مشاهده ویدئو](https://aparat.com/v/umzd6mx) |
+| جلسه پنجم: همه چیز در مورد قالب نموداری | [📎 دانلود مستندات و پیوست‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=067702F7-DB3F-4913-A2E3-0DC80A879B5A&download=true) | [مشاهده ویدئو](https://aparat.com/v/cvj35h3) |
+| جلسه ششم: همه چیز در مورد قالب نقشه | [📎 دانلود مستندات و پیوست‌ها](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=FEBEE2AB-9C99-4301-A0A6-A07316972999&download=true) | [مشاهده ویدئو](https://aparat.com/v/yacr97e) |
 | جلسه هفتم: همه چیز در مورد قالب گالری تصویر |  | [مشاهده ویدئو](https://aparat.com/v/ntkr91y) |
 | جلسه هشتم: همه چیز در مورد قالب چاپ |  | [مشاهده ویدئو](https://aparat.com/v/wrg7000) |
 | جلسه نهم: تعریف دسترسی و رونوشت به کاربران |  | [مشاهده ویدئو](https://aparat.com/v/iid6p5c) |

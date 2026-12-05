@@ -3,19 +3,19 @@ id: 1464
 title: "REST Provider — ساختار Wizard و Rest Service"
 englishTitle: "SOAP Web Service (WSDL) Connections"
 category: "04-provider/web-services"
-wikiPath: "1464"
-wikiUrl: "https://wiki.graphbpms.ir/1464"
+wikiPath: "1450/1462/1464"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1462/1464"
 breadcrumbs: ["مدیریت منابع داده Provider","اتصال به Web Service","REST Provider — ساختار Wizard و Rest Service"]
 priority: 2
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:45.788Z"
 ---
 
 # REST Provider — ساختار Wizard و Rest Service
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `اتصال به Web Service` ❯ `REST Provider — ساختار Wizard و Rest Service`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1464](https://wiki.graphbpms.ir/1464)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1462/1464](https://wiki.graphbpms.ir/1450/1462/1464)
 
 # REST Provider — ساختار Wizard و Rest Service
 
@@ -37,13 +37,13 @@ Provider از نوع REST برای اتصال به APIهای مبتنی بر HTT
 
 در اولین گام، نوع منبع داده روی `Rest` قرار می‌گیرد و عنوان منبع داده تعیین می‌شود. این عنوان نام داخلی Provider در سامانه است و در مصرف‌های بعدی مانند Form، Service Bus یا Custom JS با همین هویت قابل شناسایی خواهد بود.
 
-![شروع ایجاد Provider از نوع Rest در «مدیریت منبع داده». در این مرحله نوع منبع داده روی Rest قرار می‌گیرد و عنوان منبع داده ثبت می‌شود.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=26194352-DCB3-487A-934A-86F59CB02A3D)
+![شروع ایجاد Provider از نوع Rest در «مدیریت منبع داده». در این مرحله نوع منبع داده روی Rest قرار می‌گیرد و عنوان منبع داده ثبت می‌شود.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=033C5698-B446-4CE8-A1FB-C3941C4A9892)
 
-![گام «مدیریت Rest Service»: نمونه تنظیم آدرس سرویس، متد ارسال، Raw Body، نوع محتوای قابل پذیرش (accept) و Allow auto redirect برای یک سرویس REST.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=56799B68-A812-478E-8BFF-50ACCBC9A2E7)
+![گام «مدیریت Rest Service»: نمونه تنظیم آدرس سرویس، متد ارسال، Raw Body، نوع محتوای قابل پذیرش (accept) و Allow auto redirect برای یک سرویس REST.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6D30611D-EA30-444E-BE7D-E16FF01B0476)
 
-![فهرست متدهای قابل انتخاب در Request Method. بسته به نسخه/استقرار، متدهایی مانند GET، POST، PUT، DELETE و HEAD در دسترس هستند.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=55278C0A-3CB0-42CE-A9F6-FDE9E6A70EE5)
+![فهرست متدهای قابل انتخاب در Request Method. بسته به نسخه/استقرار، متدهایی مانند GET، POST، PUT، DELETE و HEAD در دسترس هستند.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F5C409A7-C37B-420E-A3E9-3D02E66BD956)
 
-![فهرست مقادیر قابل انتخاب برای Accept Header؛ از جمله application/json، application/json; charset=utf-8 و application/xml.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=57183A03-DAE4-44F7-8425-677528613F86)
+![فهرست مقادیر قابل انتخاب برای Accept Header؛ از جمله application/json، application/json; charset=utf-8 و application/xml.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0EF0DAF3-BB1C-44B2-9034-6E5EC8817393)
 
 ## 14.2. گام «مدیریت Rest Service» و فیلدهای آن
 

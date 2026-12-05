@@ -3,19 +3,19 @@ id: 1467
 title: "Test و Provider Details"
 englishTitle: "Complex Nested JSON Response Parsing"
 category: "04-provider/web-services"
-wikiPath: "1467"
-wikiUrl: "https://wiki.graphbpms.ir/1467"
+wikiPath: "1450/1462/1467"
+wikiUrl: "https://wiki.graphbpms.ir/1450/1462/1467"
 breadcrumbs: ["مدیریت منابع داده Provider","اتصال به Web Service","Test و Provider Details"]
 priority: 5
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.443Z"
 ---
 
 # Test و Provider Details
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت منابع داده Provider` ❯ `اتصال به Web Service` ❯ `Test و Provider Details`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1467](https://wiki.graphbpms.ir/1467)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1450/1462/1467](https://wiki.graphbpms.ir/1450/1462/1467)
 
 # Test و Provider Details
 
@@ -35,9 +35,9 @@ updatedAt: "2026-11-22T14:11:08"
 
 در مرحله نهایی، جمع‌بندی تنظیمات Provider نمایش داده می‌شود: عنوان منبع داده، نوع منبع داده، لیست پارامترها و لیست فیلدهای خروجی. این صفحه آخرین فرصت برای مرور تنظیمات قبل از ذخیره نهایی است.
 
-![گام «تست وب سرویس». اگر سرویس پارامتر ورودی نداشته باشد، سامانه پیام مناسب نمایش می‌دهد و امکان تست مستقیم فراهم می‌شود.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=69155F77-847E-4191-807E-91D580F47470)
+![گام «تست وب سرویس». اگر سرویس پارامتر ورودی نداشته باشد، سامانه پیام مناسب نمایش می‌دهد و امکان تست مستقیم فراهم می‌شود.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=10B2F3C9-0554-456B-BCF0-F0C2077CAA9F)
 
-![صفحه نهایی جزئیات Provider از نوع Rest شامل عنوان منبع داده، نوع منبع، لیست پارامترها و لیست فیلدهای خروجی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=AACE45FF-C3D8-478F-AFC2-41E21E8B1649)
+![صفحه نهایی جزئیات Provider از نوع Rest شامل عنوان منبع داده، نوع منبع، لیست پارامترها و لیست فیلدهای خروجی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=CB5579B9-0A49-487B-8D26-12A33B4637E5)
 
 ## 14.11. جمع‌بندی بخش REST
 

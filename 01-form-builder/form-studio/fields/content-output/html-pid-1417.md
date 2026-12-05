@@ -3,19 +3,19 @@ id: 1417
 title: "HTML - محتوای HTML"
 englishTitle: "HTML Content"
 category: "01-form-builder/form-studio/fields/content-output"
-wikiPath: "1417"
-wikiUrl: "https://wiki.graphbpms.ir/1417"
+wikiPath: "Form/1394/1396/1416/1417"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1396/1416/1417"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","فیلدهای فرم","محتوا و خروجی","HTML - محتوای HTML"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.501Z"
 ---
 
 # HTML - محتوای HTML
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `فیلدهای فرم` ❯ `محتوا و خروجی` ❯ `HTML - محتوای HTML`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1417](https://wiki.graphbpms.ir/1417)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1396/1416/1417](https://wiki.graphbpms.ir/Form/1394/1396/1416/1417)
 
 # بلاک HTML
 

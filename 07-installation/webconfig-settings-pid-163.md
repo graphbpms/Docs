@@ -3,19 +3,19 @@ id: 163
 title: "تنظیمات WebConfig"
 englishTitle: "Web.config Enterprise Hardening"
 category: "07-installation"
-wikiPath: "163"
-wikiUrl: "https://wiki.graphbpms.ir/163"
+wikiPath: "modules/install"
+wikiUrl: "https://wiki.graphbpms.ir/modules/install"
 breadcrumbs: ["نصب و بروزرسانی سامانه","تنظیمات WebConfig"]
 priority: 4
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:46.664Z"
 ---
 
 # تنظیمات WebConfig
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `نصب و بروزرسانی سامانه` ❯ `تنظیمات WebConfig`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/163](https://wiki.graphbpms.ir/163)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/modules/install](https://wiki.graphbpms.ir/modules/install)
 
 # تنظیمات Web.Config سامانه گراف
 

@@ -3,25 +3,25 @@ id: 1408
 title: "TreeList - لیست درختی"
 englishTitle: "TreeList Field"
 category: "01-form-builder/form-studio/fields/advanced"
-wikiPath: "1408"
-wikiUrl: "https://wiki.graphbpms.ir/1408"
+wikiPath: "Form/1394/1396/1407/1408"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1396/1407/1408"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","فیلدهای فرم","فیلدهای پیشرفته","TreeList - لیست درختی"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.386Z"
 ---
 
 # TreeList - لیست درختی
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `فیلدهای فرم` ❯ `فیلدهای پیشرفته` ❯ `TreeList - لیست درختی`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1408](https://wiki.graphbpms.ir/1408)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1396/1407/1408](https://wiki.graphbpms.ir/Form/1394/1396/1407/1408)
 
 # لیست درختی — TreeList
 
 فیلد **لیست درختی (TreeList)** در Form Builder GraphBPMS برای نمایش داده‌های یک **Provider** به‌صورت سلسله‌مراتبی استفاده می‌شود. طراح فرم می‌تواند منبع داده، ستون شناسه و والد، مدل نمایش، ستون‌های قابل نمایش، صفحه‌بندی، نحوه انتخاب، جستجو و در صورت نیاز عملیات درج، ویرایش و حذف را تنظیم کند. مدل نمایش نیز می‌تواند به‌صورت جدول داخل فرم یا به شکل **SelectBox** با جدول در Popup باشد.
 
-![محیط Form Builder با فیلد TreeList روی فرم و پنل تنظیمات اختصاصی در سمت چپ.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D449975D-838F-47EE-B952-5337E4FE0298)
+![محیط Form Builder با فیلد TreeList روی فرم و پنل تنظیما�� اختصاصی در سمت چپ.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D376F7E2-15BA-4A83-862B-7B55F7732F3B)
 
 *نمای کلی فیلد TreeList در Form Builder و پنل تنظیمات اختصاصی آن.*
 
@@ -35,7 +35,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **انتخاب ستون شناسه:** یکی از ستون‌های Provider به‌عنوان شناسه هر آیتم انتخاب می‌شود.
 -   **انتخاب ستون والد:** ستونی انتخاب می‌شود که شناسه پدر هر آیتم را نگه می‌دارد تا آیتم‌ها به‌صورت زیرمجموعه‌ای نمایش داده شوند.
 
-![تنظیمات اتصال داده TreeList پس از انتخاب Provider شامل شرط اجرا، ستون شناسه، ستون والد و مدل نمایشی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F0535068-9B1C-4554-BC3D-61D824289B80)
+![تنظیمات اتصال داده TreeList پس از انتخاب Provider شامل شرط اجرا، ستون شناسه، ستون والد و مدل نمایشی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=67D0046A-8B75-4CC2-87CA-47411C106BB7)
 
 *تنظیم شرط اجرا، ستون شناسه، ستون والد و مدل نمایشی پس از انتخاب Provider.*
 
@@ -57,7 +57,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **اندازه ستون:** یک مقدار عددی برای عرض ستون. واحد اندازه‌گیری در فیلد بعدی انتخاب می‌شود. مقدار 0 به معنی **Auto** است.
 -   **قابلیت HTML Render:** اگر فعال باشد، محتوای ستون به‌صورت HTML رندر می‌شود؛ در حالت غیرفعال، HTML Render انجام نمی‌شود.
 
-![پنل تنظیمات ستون‌های TreeList شامل عنوان ستون، ستون منبع داده، اندازه ستون، واحد اندازه‌گیری و HTML Render.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2D4DE74F-0482-444F-BBCB-EDE67523638F)
+![پنل تنظیمات ستون‌های TreeList شامل عنوان ستون، ستون منبع داده، اندازه ستون، واحد اندازه‌گیری و HTML Render.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=5C1FC5F5-7D07-4714-8275-F64BFB4374F6)
 
 *تعریف عنوان ستون، ستون منبع داده، عرض و قابلیت HTML Render.*
 
@@ -68,7 +68,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **صفحه‌بندی:** مشخص می‌کند صفحه‌بندی جدول نمایشی فعال باشد یا خیر.
 -   **تعداد در صفحه:** تعداد آیتم‌هایی را تعیین می‌کند که در هر صفحه نمایش داده می‌شوند. این گزینه فقط زمانی نمایش داده می‌شود که **صفحه‌بندی** فعال باشد.
 
-![پنل تنظیمات صفحه‌بندی TreeList شامل گزینه صفحه‌بندی و تعداد در صفحه.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=94530B37-5887-4D39-BD9F-BB6DDAF2AD9A)
+![پنل تنظیمات صفحه‌بندی TreeList شامل گزینه صفحه‌بندی و تعداد در صفحه.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=554A6EB6-FB26-4E10-8B43-702FB2825D19)
 
 *تنظیم صفحه‌بندی و تعداد آیتم‌های قابل نمایش در هر صفحه.*
 
@@ -78,7 +78,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   **آیتم‌ها به طور پیش‌فرض باز باشند:** به‌طور پیش‌فرض همه آیتم‌های لیست درختی بسته‌اند. با فعال کردن این گزینه، همه آیتم‌ها باز نمایش داده می‌شوند.
 -   **امکان جستجو در گرید:** با فعال کردن این گزینه، یک Search Box در TreeList نمایش داده می‌شود تا کاربر بتواند در لیست جستجو کند.
 
-![پنل تنظیمات TreeList شامل onChangeValue، Selection، ارتفاع، باز بودن پیش‌فرض آیتم‌ها و امکان جستجو.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C5AE8480-EF6A-4110-A4DA-7123F633FB7C)
+![پنل تنظیمات TreeList شامل onChangeValue، Selection، ارتفاع، باز بودن پیش‌فرض آیتم‌ها و امکان جستجو.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=072238E8-9479-4847-8942-9E39CAC3CC15)
 
 *تنظیمات تغییر مقدار، Selection، ارتفاع، باز بودن آیتم‌ها و جستجو.*
 
@@ -90,7 +90,7 @@ updatedAt: "2026-11-22T14:11:08"
     -   **تکی:** کاربر می‌تواند یک آیتم را انتخاب کند.
     -   **چندتایی:** کاربر می‌تواند چند آیتم را انتخاب کند.
 
-![فهرست بازشده تنظیمات Selection با گزینه‌های غیرفعال، تکی و چندتایی.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F4BEFD9B-AAFF-4585-96D5-C26042BE4004)
+![فهرست بازشده تنظیمات Selection با گزینه‌های غیرفعال، تکی و چندتایی.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=197B74E1-8A05-4F04-8FFA-E91DE39CEB52)
 
 *حالت‌های Selection برای غیرفعال، انتخاب تکی و انتخاب چندتایی.*
 
@@ -101,7 +101,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 در بخش **تنظیمات افزودن آیتم جدید** می‌توان مشخص کرد دکمه‌های درج، ویرایش و حذف برای آیتم‌های TreeList نمایش داده شوند یا خیر.
 
-![پنل تنظیمات افزودن آیتم جدید شامل درج، ویرایش، حذف، حذف Recursive، فرم، کلید و فیلد Parent.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=BCC4DA9C-7FF3-4121-AA6D-E083444665C0)
+![پنل تنظیمات افزودن آیتم جدید شامل درج، ویرایش، حذف، حذف Recursive، فرم، کلید و فیلد Parent.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E99EE631-2B3B-4197-A434-7506BB9AFFF2)
 
 *گزینه‌های درج، ویرایش، حذف، حذف Recursive و اتصال عملیات به فرم.*
 
@@ -138,7 +138,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   horizontalSmall
 -   verticalkMeduim
 
-![پنل تنظیمات نمایش Popup با اندازه سفارشی غیرفعال و فیلد اندازه نمایش.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=62DECEE0-D156-4710-8482-45F62421F26F)
+![پنل تنظیمات نمایش Popup با اندازه سفارشی غیرفعال و فیلد اندازه نمایش.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=16718337-9D88-4280-9375-039B399BF8DF)
 
 *انتخاب اندازه آماده برای Popup در حالت غیرفعال بودن اندازه سفارشی.*
 
@@ -149,7 +149,7 @@ updatedAt: "2026-11-22T14:11:08"
 -   px
 -   %
 
-![پنل تنظیمات نمایش Popup با اندازه سفارشی فعال و فیلدهای عرض، ارتفاع و واحد اندازه‌گیری.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9DE6B503-7BAA-4BFC-9616-CA13CF253FAA)
+![پنل تنظیمات نمایش Popup با اندازه سفارشی فعال و فیلدهای عرض، ارتفاع و واحد اندازه‌گیری.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=026876C3-D4D8-4B14-AA52-EAE5B2660EDA)
 
 *تعریف عرض و ارتفاع Popup در حالت فعال بودن اندازه سفارشی.*
 

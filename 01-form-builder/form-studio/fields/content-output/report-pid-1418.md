@@ -3,19 +3,19 @@ id: 1418
 title: "Report - گزارش"
 englishTitle: "Report Viewer Control"
 category: "01-form-builder/form-studio/fields/content-output"
-wikiPath: "1418"
-wikiUrl: "https://wiki.graphbpms.ir/1418"
+wikiPath: "Form/1394/1396/1416/1418"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1396/1416/1418"
 breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","فیلدهای فرم","محتوا و خروجی","Report - گزارش"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.503Z"
 ---
 
 # Report - گزارش
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `فیلدهای فرم` ❯ `محتوا و خروجی` ❯ `Report - گزارش`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1418](https://wiki.graphbpms.ir/1418)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1396/1416/1418](https://wiki.graphbpms.ir/Form/1394/1396/1416/1418)
 
 # گزارش — Report
 

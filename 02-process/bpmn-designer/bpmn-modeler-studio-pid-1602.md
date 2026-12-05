@@ -3,25 +3,25 @@ id: 1602
 title: "استودیوی فرآیند و BPMN Modeler"
 englishTitle: "Process Studio & BPMN Modeler"
 category: "02-process/bpmn-designer"
-wikiPath: "1602"
-wikiUrl: "https://wiki.graphbpms.ir/1602"
+wikiPath: "Process/1601/1602"
+wikiUrl: "https://wiki.graphbpms.ir/Process/1601/1602"
 breadcrumbs: ["مدیریت و مدل‌سازی فرآیندها","طراحی و مدل‌سازی فرآیند","استودیوی فرآیند و BPMN Modeler"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-11-22T14:11:08"
+updatedAt: "2026-12-05T09:13:44.125Z"
 ---
 
 # استودیوی فرآیند و BPMN Modeler
 
 > [!NOTE]
 > 🧭 **سلسله‌مراتب موضوعی:** `مدیریت و مدل‌سازی فرآیندها` ❯ `طراحی و مدل‌سازی فرآیند` ❯ `استودیوی فرآیند و BPMN Modeler`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/1602](https://wiki.graphbpms.ir/1602)
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Process/1601/1602](https://wiki.graphbpms.ir/Process/1601/1602)
 
 # استودیوی فرآیند و BPMN Modeler
 
 استودیو محل ساخت مدل اجرایی فرآیند است. روی بوم، اجزای مسیر را قرار می‌دهید، آن‌ها را به هم متصل می‌کنید و تنظیمات هر جزء را می‌نویسید. شکل مدل مسیر کار را نشان می‌دهد؛ رفتار آن از تنظیمات گام‌ها، متغیرها، دسترسی‌ها و مسیرهای خروجی به دست می‌آید.
 
-![بوم واقعی استودیو با یک مسیر ساده آغاز تا پایان](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B4FF458C-F999-44E0-88BE-B4315C3CE5C6)
+![بوم واقعی استودیو با یک مسیر ساده آغاز تا پایان](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E444F454-7E32-455C-99F9-D2DCE0C096CF)
 
 *نمونه‌ای از بوم استودیو؛ شکل‌ها، پیکان جهت مسیر و محدوده Lane در مدل دیده می‌شوند.*
 
@@ -83,7 +83,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 ## سفارشی‌سازی نوار ابزار و ابزارهای قابل نمایش
 
-![نمای پیوستهٔ نوار ابزار استودیو؛ جای دکمه‌های فایل، ذخیره، بزرگ‌نمایی، متغیرها، تست، گام بعدی، جست‌وجو و منوی بیشتر را در کنار هم نشان می‌دهد.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=34E23882-6F8C-4F9F-A2F4-630E61F7FA49)
+![نمای پیوستهٔ نوار ابزار استودیو؛ جای دکمه‌های فایل، ذخیره، بزرگ‌نمایی، متغیرها، تست، گام بعدی، جست‌وجو و منوی بیشتر را در کنار هم نشان می‌دهد.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6533E5C4-AC47-46E2-9571-DEEB5F989A0D)
 
 «تنظیمات نوار ابزار» پنجره «سفارشی‌سازی نوار ابزار» را باز می‌کند. کلید روشن یا خاموش هر کارت تعیین می‌کند آن ابزار در نوار نمایش داده شود. پس از انتخاب‌ها «اعمال تغییرات» را بزنید؛ «بازگشت به تنظیمات پیش‌فرض» چیدمان نمایش ابزارها را به تنظیم پیش‌فرض برمی‌گرداند. مخفی‌بودن ابزار با نبود قابلیت یکسان نیست.
 
@@ -118,13 +118,13 @@ updatedAt: "2026-11-22T14:11:08"
 | فاصله افقی یکسان | قرار دادن عناصر با فاصله‌های مساوی به صورت افقی |
 | فاصله عمودی یکسان | قرار دادن عناصر با فاصله‌های مساوی به صورت عمودی |
 
-![دکمه «تنظیمات نوار ابزار» در ابتدای نوار برای تعیین ابزارهای قابل نمایش.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=3D51594D-BBED-4706-9BBC-6DDD6B5539A9)
+![دکمه «تنظیمات نوار ابزار» در ابتدای نوار برای تعیین ابزارهای قابل نمایش.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=66FB73E1-6006-47D8-830F-B5AE8682A2A2)
 
-![بخش بالایی سفارشی‌سازی نوار ابزار: فایل، ذخیره، متغیر، اقدام، تست، گام بعدی و نمایش.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=10B90753-521A-4A0D-8ADB-DECC3FD8ACAC)
+![بخش بالایی سفارشی‌سازی نوار ابزار: فایل، ذخیره، متغیر، اقدام، تست، گام بعدی و نمایش.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F16D11C5-DF0A-4650-91C7-677624E6B847)
 
-![ادامه کارت‌های نوار ابزار: بازگردانی، تغییرات فرآیند، انواع چینش و فاصله‌های یکسان.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=7F33779C-4534-4FE9-B786-804EE7836FA5)
+![ادامه کارت‌های نوار ابزار: بازگردانی، تغییرات فرآیند، انواع چینش و فاصله‌های یکسان.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=9AC1112F-61C4-4DBB-AE8F-217CE76AB1DA)
 
-![راهنمای دکمه «ایجاد محیط جدید» در نوار ابزار استودیو.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=89D36234-0BA2-4375-B8F0-86DD2BBC3AD5)
+![راهنمای دکمه «ایجاد محیط جدید» در نوار ابزار استودیو.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8C594DAF-6B25-43A8-BC2F-FF01055F4BA0)
 
 «ذخیره فایل»، «دریافت خروجی»، «ذخیره موقت» و «ذخیره نهایی» عنوان‌های جدا در رابط‌اند. برای ثبت نسخه فرآیند در سامانه، فرمان مربوط به ذخیره در پایگاه داده را از صرف دریافت فایل جدا نگه دارید. اثر دقیق دریافت خروجی در برابر ذخیره فایل بر نوع محتوا یا نام فایل، باید با نتیجه فرمان همان نسخه کنترل شود.
 
@@ -132,7 +132,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 از تنظیمات نوار ابزار می‌توانید مشخص کنید کدام ابزارها در Toolbar دیده شوند. پنجرهٔ سفارشی‌سازی، آیکن و توضیح هر ابزار را کنار کلید روشن/خاموش آن نشان می‌دهد؛ این تنظیم ظاهر نوار را کنترل می‌کند و مجوز اجرایی تازه‌ای به کاربر نمی‌دهد. بعضی گزینه‌های وابسته به حالت تست در محیط طراحی صرفاً قابل مشاهده‌اند.
 
-![فهرست ابزارها همراه توضیح و کلید نمایش در پنجرهٔ سفارشی‌سازی Toolbar.](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=671B317E-C5CF-436A-815B-8BEC740BAB37)
+![فهرست ابزارها همراه توضیح و کلید نمایش در پنجرهٔ سفارشی‌سازی Toolbar.](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=E944EAB5-419B-4709-A917-8CCA0A4F3C02)
 
 «بازگشت به تنظیمات پیش‌فرض» چیدمان پیش‌فرض ابزارهای سامانه را برمی‌گرداند. «ایجاد محیط جدید» بوم و Elementهای محیط طراحی را به وضعیت یک مدل جدید برمی‌گرداند؛ آن را با حذف تعریفِ ذخیره‌شدهٔ Process از پایگاه داده یکی نگیرید. پیش از شروع شبیه‌سازی، خطاهای اعتبارسنجی مدل را رفع کنید؛ دکمهٔ Play راه عبور از مدل نامعتبر نیست.
 
@@ -170,7 +170,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 برای انتقال نتیجهٔ یک گام، یک عنوان خوانا و یک نام یکتا تعیین کنید؛ عنوان و نام تکراری پذیرفته نمی‌شود. در مثال آموزشی نام متغیر `@@SavedData` است. پیشوندی را که کنترل نام متغیر خودکار اضافه می‌کند دوباره وارد نکنید. وقتی مقدار در زمان اجرا از خروجی گام تأمین می‌شود، مقدار اولیهٔ ساختگی لازم نیست.
 
-![تعریف عنوان و نام متغیر برای نگهداری خروجی فرم گام اول](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C7A588B0-3B91-4ECB-8B59-6AD252576B9E)
+![تعریف عنوان و نام متغیر برای نگهداری خروجی فرم گام اول](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AACB6CC2-105C-45FF-813B-9E46BA9A2F30)
 
 ## فایل، پیش‌نویس و ثبت نسخه
 
@@ -199,7 +199,7 @@ updatedAt: "2026-11-22T14:11:08"
 
 ### بازیابی پیش‌نویس و کار با چند تب
 
-تنظیم ذخیره خودکار موقت در نوار استودیو قرار دارد. بازه را از گزینه‌های محیط انتخاب کنید یا ذخیره خودکار را خاموش کنید. هنگام بازگشایی طراحی، اگر پیش‌نویس قابل بازیابی وجود داشته باشد، انتخاب بازیابی را با نسخه‌ای که قصد ادامه‌دادن آن را دارید تطبیق دهید.
+تنظیم ذخیره خودکار موقت در نوار استودیو قرار د��رد. بازه را از گزینه‌های محیط انتخاب کنید یا ذخیره خودکار را خاموش کنید. هنگام بازگشایی طراحی، اگر پیش‌نویس قابل بازیابی وجود داشته باشد، انتخاب بازیابی را با نسخه‌ای که قصد ادامه‌دادن آن را دارید تطبیق دهید.
 
 زمان آخرین ذخیره را بررسی کنید، خصوصاً اگر یک فرآیند را در چند تب باز کرده‌اید. همگام‌شدن اطلاعات ذخیره با ادغام خودکار دو طراحی متفاوت برابر نیست؛ برای جلوگیری از ابهام، تغییر یک نسخه را در تب مشخص ادامه دهید و پیش از بستن، نتیجه ذخیره را ببینید.
 
@@ -223,9 +223,9 @@ updatedAt: "2026-11-22T14:11:08"
 
 ذخیرهٔ تنظیمات یک عنصر، ذخیرهٔ موقت مرورگر، خروجی فایل مدل و ثبت نسخهٔ فرآیند چهار کار جدا هستند. پس از تغییر فرم، دسترسی یا خروجی یک گام، تنظیمات همان عنصر را ثبت کنید؛ سپس مدل را در نسخهٔ مورد نظر ذخیره کنید. ثبت فرم در زمان اجرای درخواست نیز دادهٔ همان درخواست را ذخیره می‌کند و جای ثبت طراحی فرآیند را نمی‌گیرد.
 
-![هشدار ثبت تغییرات عنصر هنگام خروج از تنظیمات](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=1E221904-F994-4C5F-ACDA-3AC6FC9B2629)
+![هشدار ثبت تغییرات عنصر هنگام خروج از تنظیمات](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D9E8A29E-EF43-4007-9039-206D1C710BFD)
 
-![ثبت مدل در گروه فرآیندی تازه یا خانوادهٔ موجود و انتخاب وضعیت اجرایی](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=ACC9316C-04DA-4BFC-AC7D-3F84F435AB1B)
+![ثبت مدل در گروه فرآیندی تازه یا خانوادهٔ موجود و انتخاب وضعیت اجرایی](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=72121B85-D116-4C30-BFBC-393206D52E75)
 
 اگر پس از ذخیره، پاسخ دارای شناسهٔ مثبت و هم‌زمان خطاهای اعتبارسنجی است، خطاها را جداگانه بررسی کنید. ایجاد شناسه به‌تنهایی به معنی آماده‌بودن تمام تنظیمات برای اجرا نیست.
 
@@ -262,157 +262,157 @@ updatedAt: "2026-11-22T14:11:08"
 
 نماد هر Node به تشخیص نوع کار یا رویداد کمک می‌کند. تنظیم Runtime هر نماد در مقاله مربوط توضیح داده شده است؛ برای تنظیم جزئیات، روی نام راهنما بروید.
 
-![نماد User Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=8131549E-2048-461E-9BDA-B5E17B95E3A0)
+![نماد User Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8C086CE1-0994-42B7-95BA-099720E8E0EF)
 
 *User Task*
 
 [راهنمای User Task](PROCESS-03-02-TASKS.html)
 
-![نماد Service Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D0DF957E-1EAD-42B0-B27B-7FD5055326BA)
+![نماد Service Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=BE36B8C7-3FEB-414A-AEE2-644BE26AB6F1)
 
 *Service Task*
 
 [راهنمای Service Task](PROCESS-03-02-TASKS.html)
 
-![نماد Send Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=791EA429-562A-4466-A7F6-62115BDF6AB7)
+![نماد Send Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=8BEFCFBB-7594-4DAF-B013-94B88CCD910F)
 
 *Send Task*
 
 [راهنمای Send Task](PROCESS-03-02-TASKS.html)
 
-![نماد Receive Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=15F03E3C-84AB-4D9B-88A1-32C189A10019)
+![نماد Receive Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A462CFF0-1327-4A85-BCDB-CB3AABB5C5D5)
 
 *Receive Task*
 
 [راهنمای Receive Task](PROCESS-03-02-TASKS.html)
 
-![نماد Script Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=FFFBCA0E-78D5-4C33-8EFF-E930A74FA4A4)
+![نماد Script Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=82D59755-B3E6-48AA-984A-0BE88B887F83)
 
 *Script Task*
 
 [راهنمای Script Task](PROCESS-03-02-TASKS.html)
 
-![نماد Business Rule Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B3908293-DA97-42DB-86E0-FB6456391C6B)
+![نماد Business Rule Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=49DF4A47-4DC1-497A-8EBF-0B7254B17D79)
 
 *Business Rule Task*
 
 [راهنمای Business Rule Task](PROCESS-03-02-TASKS.html)
 
-![نماد Call Activity](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=B73C420A-8DD4-4037-B788-44674F870AE1)
+![نماد Call Activity](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3DDE73A1-91BA-4F5A-B704-7E1E3E97FEC9)
 
 *Call Activity*
 
 [راهنمای Call Activity](PROCESS-03-02-TASKS.html)
 
-![نماد Graph Mobile Task](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9D9BFFA1-41A8-447B-9EAD-A7D59E6ADFCC)
+![نماد Graph Mobile Task](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=3CFBB595-A24F-4690-9021-168BC0B57EB1)
 
 *Graph Mobile Task*
 
 [راهنمای Graph Mobile Task](PROCESS-03-02-TASKS.html)
 
-![نماد Exclusive Gateway](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=2454E72C-90E4-449C-8FE6-12F264420595)
+![نماد Exclusive Gateway](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D52B7095-56BE-4994-9001-A1EE894F8F77)
 
 *Exclusive Gateway*
 
 [راهنمای Exclusive Gateway](PROCESS-03-03-GATEWAYS.html)
 
-![نماد Parallel Gateway](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C9E61D92-81E6-494C-9A5B-5D6BFB00FF35)
+![نماد Parallel Gateway](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=AED00BBA-6358-4539-9B6D-137D9679C6F6)
 
 *Parallel Gateway*
 
 [راهنمای Parallel Gateway](PROCESS-03-03-GATEWAYS.html)
 
-![نماد Inclusive Gateway](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5A61C08D-E140-49E0-8F23-AAA585D41F18)
+![نماد Inclusive Gateway](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=D4807B3C-17F8-41DC-8A9C-18CF75F19C25)
 
 *Inclusive Gateway*
 
 [راهنمای Inclusive Gateway](PROCESS-03-03-GATEWAYS.html)
 
-![نماد Complex Gateway](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=D651D217-D03D-470B-8930-D0FA0A6503B9)
+![نماد Complex Gateway](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=54A64913-78F9-4E27-99C9-13147FE7BEE7)
 
 *Complex Gateway*
 
 [راهنمای Complex Gateway](PROCESS-03-03-GATEWAYS.html)
 
-![نماد Start Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=65C8CCBD-8BD0-478A-8F57-EE645D00AE62)
+![نماد Start Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B86A8AEF-AEAB-4742-B104-06212ED56181)
 
 *Start Event*
 
 [راهنمای Start Event](PROCESS-03-04-EVENTS.html)
 
-![نماد Timer Start Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5509F3CE-C12A-4016-8F45-C4B37D633258)
+![نماد Timer Start Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=40E285E4-3D4E-4BE7-BC33-E8E7456F09FD)
 
 *Timer Start Event*
 
 [راهنمای Timer Start Event](PROCESS-03-04-EVENTS.html)
 
-![نماد Message Start Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=E910CA86-2C58-4A0D-B225-24BC25390D2C)
+![نماد Message Start Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=F86361A2-9606-4937-A7EC-436CCBB06D4C)
 
 *Message Start Event*
 
 [راهنمای Message Start Event](PROCESS-03-04-EVENTS.html)
 
-![نماد Signal Start Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=9B7D3BC1-C1EE-4FD0-BDE9-233CE74322F0)
+![نماد Signal Start Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=0A09CD9B-6DC8-4E96-AD37-ACBFB8EB1890)
 
 *Signal Start Event*
 
 [راهنمای Signal Start Event](PROCESS-03-04-EVENTS.html)
 
-![نماد Graph Mobile Start Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=5EC6A17B-2E77-46C3-9D47-374EFFEA7E58)
+![نماد Graph Mobile Start Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6599C96B-E78B-4411-ACAE-BC6F60D69C24)
 
 *Graph Mobile Start Event*
 
 [راهنمای Graph Mobile Start Event](PROCESS-03-04-EVENTS.html)
 
-![نماد End Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=EFEF6099-7038-4FB3-930E-C7D8F45D8D7B)
+![نماد End Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=A749BCFB-7CCE-4BD3-8886-028946BB0A74)
 
 *End Event*
 
 [راهنمای End Event](PROCESS-03-04-EVENTS.html)
 
-![نماد End Throw Signal Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=A0ADB792-B2D1-46F3-8434-82257CBFB3F2)
+![نماد End Throw Signal Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=DBF1351E-C4BA-47C4-ACB9-2C94A22B36D1)
 
 *End Throw Signal Event*
 
 [راهنمای End Throw Signal Event](PROCESS-03-04-EVENTS.html)
 
-![نماد Intermediate Catch Signal Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=CBD96E2F-530B-485E-B860-727C28073396)
+![نماد Intermediate Catch Signal Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=29AD038F-5174-47E0-A03F-3951F3FF0129)
 
 *Intermediate Catch Signal Event*
 
 [راهنمای Intermediate Catch Signal Event](PROCESS-03-04-EVENTS.html)
 
-![نماد Intermediate Throw Signal Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=54E09685-28ED-476A-B312-E21D721B0053)
+![نماد Intermediate Throw Signal Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=4809651E-0E2B-4BB2-9709-D7F1D284281C)
 
 *Intermediate Throw Signal Event*
 
 [راهنمای Intermediate Throw Signal Event](PROCESS-03-04-EVENTS.html)
 
-![نماد Intermediate Timer Catch Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=F6FC57B6-6C2B-4D16-9A94-A4E827D70E47)
+![نماد Intermediate Timer Catch Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=006CD0F7-0799-478B-AF06-4F57DAC8F516)
 
 *Intermediate Timer Catch Event*
 
 [راهنمای Intermediate Timer Catch Event](PROCESS-03-04-EVENTS.html)
 
-![نماد Timer Boundary Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=07DFC505-A117-4C40-99D3-6F81BC038022)
+![نماد Timer Boundary Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=6D41A101-F435-4AFC-87D3-DE1B308E7E02)
 
 *Timer Boundary Event*
 
 [راهنمای Timer Boundary Event](PROCESS-03-04-EVENTS.html)
 
-![نماد Message Boundary Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=DA71336E-8773-4371-9499-CA2D4D8510E7)
+![نماد Message Boundary Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=EB9ED2C9-C703-4292-89FE-0996741D0B59)
 
 *Message Boundary Event*
 
 [راهنمای Message Boundary Event](PROCESS-03-04-EVENTS.html)
 
-![نماد Error Boundary Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=C4A6584F-A42F-4A0E-97E6-02B1FBBB79A4)
+![نماد Error Boundary Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=B4D1E123-D525-4BC4-8409-36F6A2D96519)
 
 *Error Boundary Event*
 
 [راهنمای Error Boundary Event](PROCESS-03-04-EVENTS.html)
 
-![نماد Notification Intermediate Throw Event](https://portal.graphbpms.ir/Archive/GetFileAnonymous?id=82991DF9-91CE-419B-80B2-57609E6D9A3D)
+![نماد Notification Intermediate Throw Event](https://panel.graphbpms.com/Archive/GetFileAnonymous?id=25D0D296-8A5F-40C5-B6AC-1780F6DF17DD)
 
 *Notification Intermediate Throw Event*
 
