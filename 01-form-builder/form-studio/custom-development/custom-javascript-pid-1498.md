@@ -1,21 +1,21 @@
 ---
 id: 1498
-title: "Custom JavaScript و تنظیمات سفارشی"
+title: "توسعه و سفارشی سازی (Custom js، C#, css )"
 englishTitle: "Custom JavaScript & Extension"
 category: "01-form-builder/form-studio/custom-development"
-wikiPath: "Form/1394/1422"
-wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1422"
-breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","توسعه و سفارشی‌سازی","Custom JavaScript و تنظیمات سفارشی"]
+wikiPath: "Form/1394/1422/1423"
+wikiUrl: "https://wiki.graphbpms.ir/Form/1394/1422/1423"
+breadcrumbs: ["فرم‌ساز پیشرفته","استودیوی فرم‌ساز","توسعه و سفارشی‌سازی","توسعه و سفارشی سازی (Custom js، C#, css )"]
 priority: 1
 isCanonical: true
-updatedAt: "2026-12-05T09:13:46.550Z"
+updatedAt: "2026-12-19T23:30:14.489Z"
 ---
 
-# Custom JavaScript و تنظیمات سفارشی
+# توسعه و سفارشی سازی (Custom js، C#, css )
 
 > [!NOTE]
-> 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `توسعه و سفارشی‌سازی` ❯ `Custom JavaScript و تنظیمات سفارشی`  
-> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1422](https://wiki.graphbpms.ir/Form/1394/1422)
+> 🧭 **سلسله‌مراتب موضوعی:** `فرم‌ساز پیشرفته` ❯ `استودیوی فرم‌ساز` ❯ `توسعه و سفارشی‌سازی` ❯ `توسعه و سفارشی سازی (Custom js، C#, css )`  
+> 🔗 **نسخه برخط در سامانه دانشنامه:** [https://wiki.graphbpms.ir/Form/1394/1422/1423](https://wiki.graphbpms.ir/Form/1394/1422/1423)
 
 # تنظیمات سفارشی فرم در GraphBPMS
 
