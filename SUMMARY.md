@@ -203,3 +203,9 @@
 
 * [موتور قواعد کسب و کار](10-business-rules/README.md)
 * [راهنمای جامع موتور قواعد (DMN و قواعد کسب‌وکار)](10-business-rules/dmn-business-rules-pid-1002620.md)
+
+## 12-graphbpmsmcp
+
+* [راهنمای اتصال به سرویس MCP](12-graphbpmsmcp/README.md)
+* [راهنمای اتصال به سرویس MCP](12-graphbpmsmcp/graphbpmsmcp-pid-1002967.md)
+* [File - فایل](12-graphbpmsmcp/graphbpmsmcp-pid-1509.md)
