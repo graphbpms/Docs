@@ -169,7 +169,9 @@
 ## 07-installation
 
 * [نصب و بروزرسانی سامانه](07-installation/README.md)
-* [نصب و پیکربندی نسخه core](07-installation/core-appsettings-pid-1002985.md)
+* [تنظیمات کلیدهای نگارش Core (appsettings.json)](07-installation/core-appsettings-pid-1002985.md)
+* [نصب نگارش Core روی سرور](07-installation/core/core-pid-1002993.md)
+* [نصب و پیکربندی نسخه core](07-installation/core-pid-1002994.md)
 * [نصب سامانه گراف](07-installation/system-installation-pid-53.md)
 * [بروزرسانی سامانه گراف](07-installation/system-update-pid-63.md)
 * [قابلیت Compression](07-installation/compression-feature-pid-98.md)
